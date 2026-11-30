@@ -1,15 +1,15 @@
 {
   "snapshot_start": "20260317",
-  "snapshot_end": "20261127",
-  "snapshot_count": 178,
-  "candidate_rows": 3097,
+  "snapshot_end": "20261130",
+  "snapshot_count": 179,
+  "candidate_rows": 3283,
   "weeks": [
     1,
     2,
     3,
     4
   ],
-  "latest_snapshot_pending": "20261127",
+  "latest_snapshot_pending": "20261130",
   "groups": {
     "ma2060_early_all": {
       "variant": "ma2060",
@@ -18,30 +18,30 @@
       "screen_style_label": "早期起漲",
       "scope": "all",
       "scope_label": "全部候選",
-      "sample_count_max": 2487,
+      "sample_count_max": 2636,
       "1w": {
-        "count": 2487,
-        "avg_return_pct": 2.66,
-        "median_return_pct": -0.29,
-        "win_rate_pct": 48.01
+        "count": 2636,
+        "avg_return_pct": 2.46,
+        "median_return_pct": -0.31,
+        "win_rate_pct": 47.57
       },
       "2w": {
-        "count": 2482,
-        "avg_return_pct": 4.4,
-        "median_return_pct": 0.61,
-        "win_rate_pct": 51.65
+        "count": 2631,
+        "avg_return_pct": 4.15,
+        "median_return_pct": 0.5,
+        "win_rate_pct": 51.27
       },
       "3w": {
-        "count": 2473,
-        "avg_return_pct": 6.68,
-        "median_return_pct": 1.45,
-        "win_rate_pct": 54.1
+        "count": 2618,
+        "avg_return_pct": 6.48,
+        "median_return_pct": 1.44,
+        "win_rate_pct": 53.86
       },
       "4w": {
-        "count": 2467,
-        "avg_return_pct": 7.28,
-        "median_return_pct": 1.2,
-        "win_rate_pct": 52.49
+        "count": 2616,
+        "avg_return_pct": 7.05,
+        "median_return_pct": 1.09,
+        "win_rate_pct": 52.37
       }
     },
     "ma2060_early_focus": {
@@ -51,30 +51,30 @@
       "screen_style_label": "早期起漲",
       "scope": "focus",
       "scope_label": "Focus",
-      "sample_count_max": 1028,
+      "sample_count_max": 1593,
       "1w": {
-        "count": 1028,
-        "avg_return_pct": 1.04,
-        "median_return_pct": 0.0,
-        "win_rate_pct": 49.51
+        "count": 1593,
+        "avg_return_pct": 0.48,
+        "median_return_pct": -0.44,
+        "win_rate_pct": 46.45
       },
       "2w": {
-        "count": 1026,
-        "avg_return_pct": 3.07,
-        "median_return_pct": 0.78,
-        "win_rate_pct": 52.14
+        "count": 1592,
+        "avg_return_pct": 1.88,
+        "median_return_pct": 0.0,
+        "win_rate_pct": 49.43
       },
       "3w": {
-        "count": 1021,
-        "avg_return_pct": 5.41,
-        "median_return_pct": 1.69,
-        "win_rate_pct": 56.51
+        "count": 1581,
+        "avg_return_pct": 3.59,
+        "median_return_pct": 0.7,
+        "win_rate_pct": 52.37
       },
       "4w": {
-        "count": 1018,
-        "avg_return_pct": 6.59,
-        "median_return_pct": 1.96,
-        "win_rate_pct": 54.03
+        "count": 1581,
+        "avg_return_pct": 4.42,
+        "median_return_pct": 0.17,
+        "win_rate_pct": 50.16
       }
     },
     "ma2060_continuation_all": {
@@ -84,30 +84,30 @@
       "screen_style_label": "強勢續攻",
       "scope": "all",
       "scope_label": "全部候選",
-      "sample_count_max": 505,
+      "sample_count_max": 506,
       "1w": {
-        "count": 505,
+        "count": 506,
         "avg_return_pct": 0.83,
-        "median_return_pct": -0.59,
-        "win_rate_pct": 45.94
+        "median_return_pct": -0.56,
+        "win_rate_pct": 46.05
       },
       "2w": {
-        "count": 505,
-        "avg_return_pct": 2.28,
-        "median_return_pct": 0.36,
-        "win_rate_pct": 52.28
+        "count": 506,
+        "avg_return_pct": 2.29,
+        "median_return_pct": 0.41,
+        "win_rate_pct": 52.37
       },
       "3w": {
-        "count": 503,
+        "count": 504,
         "avg_return_pct": 4.9,
-        "median_return_pct": 2.73,
-        "win_rate_pct": 57.06
+        "median_return_pct": 2.63,
+        "win_rate_pct": 57.14
       },
       "4w": {
-        "count": 503,
-        "avg_return_pct": 4.62,
-        "median_return_pct": 2.11,
-        "win_rate_pct": 53.68
+        "count": 504,
+        "avg_return_pct": 4.61,
+        "median_return_pct": 2.07,
+        "win_rate_pct": 53.57
       }
     },
     "ma2060_continuation_focus": {
@@ -117,30 +117,30 @@
       "screen_style_label": "強勢續攻",
       "scope": "focus",
       "scope_label": "Focus",
-      "sample_count_max": 362,
+      "sample_count_max": 412,
       "1w": {
-        "count": 362,
-        "avg_return_pct": 0.36,
-        "median_return_pct": -0.74,
-        "win_rate_pct": 45.86
+        "count": 412,
+        "avg_return_pct": 0.19,
+        "median_return_pct": -1.07,
+        "win_rate_pct": 44.17
       },
       "2w": {
-        "count": 362,
-        "avg_return_pct": 1.63,
-        "median_return_pct": 0.49,
-        "win_rate_pct": 53.04
+        "count": 412,
+        "avg_return_pct": 1.46,
+        "median_return_pct": 0.3,
+        "win_rate_pct": 51.21
       },
       "3w": {
-        "count": 360,
-        "avg_return_pct": 4.56,
-        "median_return_pct": 3.1,
-        "win_rate_pct": 58.33
+        "count": 410,
+        "avg_return_pct": 3.67,
+        "median_return_pct": 1.58,
+        "win_rate_pct": 55.12
       },
       "4w": {
-        "count": 360,
-        "avg_return_pct": 4.72,
-        "median_return_pct": 2.53,
-        "win_rate_pct": 55.0
+        "count": 410,
+        "avg_return_pct": 3.67,
+        "median_return_pct": 1.19,
+        "win_rate_pct": 51.46
       }
     },
     "ma1854_early_all": {
@@ -150,30 +150,30 @@
       "screen_style_label": "早期起漲",
       "scope": "all",
       "scope_label": "全部候選",
-      "sample_count_max": 2417,
+      "sample_count_max": 2578,
       "1w": {
-        "count": 2417,
-        "avg_return_pct": 2.19,
+        "count": 2578,
+        "avg_return_pct": 2.06,
         "median_return_pct": 0.0,
-        "win_rate_pct": 49.44
+        "win_rate_pct": 49.15
       },
       "2w": {
-        "count": 2414,
-        "avg_return_pct": 3.74,
+        "count": 2574,
+        "avg_return_pct": 3.57,
         "median_return_pct": 0.85,
-        "win_rate_pct": 53.02
+        "win_rate_pct": 52.8
       },
       "3w": {
-        "count": 2402,
+        "count": 2559,
         "avg_return_pct": 6.09,
-        "median_return_pct": 2.16,
-        "win_rate_pct": 56.33
+        "median_return_pct": 2.13,
+        "win_rate_pct": 56.12
       },
       "4w": {
-        "count": 2397,
-        "avg_return_pct": 6.74,
-        "median_return_pct": 1.77,
-        "win_rate_pct": 53.69
+        "count": 2556,
+        "avg_return_pct": 6.72,
+        "median_return_pct": 1.67,
+        "win_rate_pct": 53.64
       }
     },
     "ma1854_early_focus": {
@@ -183,30 +183,30 @@
       "screen_style_label": "早期起漲",
       "scope": "focus",
       "scope_label": "Focus",
-      "sample_count_max": 1041,
+      "sample_count_max": 1590,
       "1w": {
-        "count": 1041,
-        "avg_return_pct": 1.35,
-        "median_return_pct": 0.19,
-        "win_rate_pct": 50.53
+        "count": 1590,
+        "avg_return_pct": 0.86,
+        "median_return_pct": -0.29,
+        "win_rate_pct": 47.55
       },
       "2w": {
-        "count": 1040,
-        "avg_return_pct": 3.03,
-        "median_return_pct": 1.04,
-        "win_rate_pct": 53.94
+        "count": 1589,
+        "avg_return_pct": 1.99,
+        "median_return_pct": 0.33,
+        "win_rate_pct": 50.79
       },
       "3w": {
-        "count": 1035,
-        "avg_return_pct": 5.55,
-        "median_return_pct": 2.12,
-        "win_rate_pct": 57.97
+        "count": 1577,
+        "avg_return_pct": 4.0,
+        "median_return_pct": 1.39,
+        "win_rate_pct": 54.41
       },
       "4w": {
-        "count": 1032,
-        "avg_return_pct": 6.73,
-        "median_return_pct": 2.38,
-        "win_rate_pct": 55.04
+        "count": 1577,
+        "avg_return_pct": 4.69,
+        "median_return_pct": 0.47,
+        "win_rate_pct": 51.05
       }
     },
     "ma1854_continuation_all": {
@@ -216,30 +216,30 @@
       "screen_style_label": "強勢續攻",
       "scope": "all",
       "scope_label": "全部候選",
-      "sample_count_max": 405,
+      "sample_count_max": 406,
       "1w": {
-        "count": 405,
+        "count": 406,
         "avg_return_pct": -0.51,
-        "median_return_pct": -1.55,
-        "win_rate_pct": 40.99
+        "median_return_pct": -1.52,
+        "win_rate_pct": 41.13
       },
       "2w": {
-        "count": 405,
+        "count": 406,
         "avg_return_pct": 1.67,
-        "median_return_pct": -0.3,
-        "win_rate_pct": 47.9
+        "median_return_pct": -0.27,
+        "win_rate_pct": 48.03
       },
       "3w": {
-        "count": 403,
-        "avg_return_pct": 3.9,
-        "median_return_pct": 1.32,
-        "win_rate_pct": 53.85
+        "count": 404,
+        "avg_return_pct": 3.89,
+        "median_return_pct": 1.31,
+        "win_rate_pct": 53.96
       },
       "4w": {
-        "count": 403,
-        "avg_return_pct": 3.5,
-        "median_return_pct": 0.42,
-        "win_rate_pct": 50.37
+        "count": 404,
+        "avg_return_pct": 3.49,
+        "median_return_pct": 0.34,
+        "win_rate_pct": 50.25
       }
     },
     "ma1854_continuation_focus": {
@@ -249,30 +249,30 @@
       "screen_style_label": "強勢續攻",
       "scope": "focus",
       "scope_label": "Focus",
-      "sample_count_max": 276,
+      "sample_count_max": 328,
       "1w": {
-        "count": 276,
-        "avg_return_pct": -0.26,
-        "median_return_pct": -1.14,
-        "win_rate_pct": 43.84
+        "count": 328,
+        "avg_return_pct": -0.72,
+        "median_return_pct": -1.52,
+        "win_rate_pct": 41.16
       },
       "2w": {
-        "count": 276,
-        "avg_return_pct": 1.51,
-        "median_return_pct": -0.28,
-        "win_rate_pct": 48.19
+        "count": 328,
+        "avg_return_pct": 0.96,
+        "median_return_pct": -0.72,
+        "win_rate_pct": 46.04
       },
       "3w": {
-        "count": 274,
-        "avg_return_pct": 4.6,
-        "median_return_pct": 2.38,
-        "win_rate_pct": 56.57
+        "count": 326,
+        "avg_return_pct": 3.09,
+        "median_return_pct": 0.85,
+        "win_rate_pct": 52.15
       },
       "4w": {
-        "count": 274,
-        "avg_return_pct": 4.5,
-        "median_return_pct": 1.91,
-        "win_rate_pct": 53.28
+        "count": 326,
+        "avg_return_pct": 2.92,
+        "median_return_pct": -0.28,
+        "win_rate_pct": 48.77
       }
     }
   }

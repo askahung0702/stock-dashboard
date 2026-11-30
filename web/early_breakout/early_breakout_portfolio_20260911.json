@@ -1,6 +1,6 @@
 {
   "snapshot_date": "20260911",
-  "latest_track_date": "20261127",
+  "latest_track_date": "20261130",
   "stock_count": 23,
   "groups": {
     "all": [
@@ -378,6 +378,14 @@
         "stock_count": 23,
         "avg_return_pct": -22.27,
         "median_return_pct": -19.79,
+        "win_rate_pct": 8.7
+      },
+      {
+        "track_date": "20261130",
+        "days_since_buy": 80,
+        "stock_count": 23,
+        "avg_return_pct": -17.56,
+        "median_return_pct": -19.45,
         "win_rate_pct": 8.7
       }
     ],
@@ -757,6 +765,14 @@
         "avg_return_pct": -12.03,
         "median_return_pct": -8.23,
         "win_rate_pct": 0.0
+      },
+      {
+        "track_date": "20261130",
+        "days_since_buy": 80,
+        "stock_count": 3,
+        "avg_return_pct": -9.58,
+        "median_return_pct": -8.1,
+        "win_rate_pct": 0.0
       }
     ],
     "continuation_focus": [
@@ -1134,6 +1150,14 @@
         "stock_count": 3,
         "avg_return_pct": -12.03,
         "median_return_pct": -8.23,
+        "win_rate_pct": 0.0
+      },
+      {
+        "track_date": "20261130",
+        "days_since_buy": 80,
+        "stock_count": 3,
+        "avg_return_pct": -9.58,
+        "median_return_pct": -8.1,
         "win_rate_pct": 0.0
       }
     ],
@@ -1513,6 +1537,14 @@
         "avg_return_pct": -23.81,
         "median_return_pct": -26.24,
         "win_rate_pct": 10.0
+      },
+      {
+        "track_date": "20261130",
+        "days_since_buy": 80,
+        "stock_count": 20,
+        "avg_return_pct": -18.75,
+        "median_return_pct": -21.81,
+        "win_rate_pct": 10.0
       }
     ],
     "early_focus": [
@@ -1890,6 +1922,14 @@
         "stock_count": 16,
         "avg_return_pct": -19.29,
         "median_return_pct": -22.06,
+        "win_rate_pct": 12.5
+      },
+      {
+        "track_date": "20261130",
+        "days_since_buy": 80,
+        "stock_count": 16,
+        "avg_return_pct": -14.24,
+        "median_return_pct": -18.81,
         "win_rate_pct": 12.5
       }
     ]

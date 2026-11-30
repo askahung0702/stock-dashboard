@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "date": "20261127",
-  "evaluatedAt": "2026-11-29T13:00:35.114472+00:00",
-  "evaluationDate": "2026-11-29",
+  "date": "20261130",
+  "evaluatedAt": "2026-11-30T06:36:04.300080+00:00",
+  "evaluationDate": "2026-11-30",
   "universeCount": 1981,
-  "reviewRequiredCount": 34,
+  "reviewRequiredCount": 35,
   "fetchedSourceCount": 6,
   "sourceCount": 6,
   "sources": {
     "twse_disposal": {
       "status": "received",
-      "fetchedAt": "2026-11-29T13:00:33.492396+00:00",
-      "lastAttemptAt": "2026-11-29T13:00:33.492396+00:00",
+      "fetchedAt": "2026-11-30T06:35:54.526776+00:00",
+      "lastAttemptAt": "2026-11-30T06:35:54.526776+00:00",
       "url": "https://openapi.twse.com.tw/v1/announcement/punish",
       "error": null,
       "sha256": "b536bdb44babbf32fb2b8bf95657622d41b3f9b6b6bbb6854d46ff47cd8dcda7",
@@ -22,8 +22,8 @@
     },
     "twse_attention": {
       "status": "received_empty",
-      "fetchedAt": "2026-11-29T13:00:33.742604+00:00",
-      "lastAttemptAt": "2026-11-29T13:00:33.742604+00:00",
+      "fetchedAt": "2026-11-30T06:35:54.780110+00:00",
+      "lastAttemptAt": "2026-11-30T06:35:54.780110+00:00",
       "url": "https://openapi.twse.com.tw/v1/announcement/notice",
       "error": null,
       "sha256": "4bd0ac94f01d8731e1e4407c90af24f3d16d4ff24e13e09b9247e92e5160e216",
@@ -34,8 +34,8 @@
     },
     "twse_halt": {
       "status": "received",
-      "fetchedAt": "2026-11-29T13:00:33.938319+00:00",
-      "lastAttemptAt": "2026-11-29T13:00:33.938319+00:00",
+      "fetchedAt": "2026-11-30T06:35:54.939475+00:00",
+      "lastAttemptAt": "2026-11-30T06:35:54.939475+00:00",
       "url": "https://openapi.twse.com.tw/v1/exchangeReport/TWTAWU",
       "error": null,
       "sha256": "14ee8e4457fbc9e9c69635cc576a3341dec33159138721ddaf98ec0da7327f3d",
@@ -46,20 +46,20 @@
     },
     "tpex_disposal": {
       "status": "received",
-      "fetchedAt": "2026-11-29T13:00:34.181331+00:00",
-      "lastAttemptAt": "2026-11-29T13:00:34.181331+00:00",
+      "fetchedAt": "2026-11-30T06:35:55.189512+00:00",
+      "lastAttemptAt": "2026-11-30T06:35:55.189512+00:00",
       "url": "https://www.tpex.org.tw/openapi/v1/tpex_disposal_information",
       "error": null,
-      "sha256": "da0bf7cf03f652c494a68b9a75ed151feb6dd510c40d55298e8519315055cc5d",
+      "sha256": "aa1fa3cb094184e6865b2a27a30f25dea4ffb30fe0c877983e6f816e8404e4f3",
       "label": "櫃買中心處置公告",
       "market": "TPEX",
-      "eventCount": 29,
-      "latestAnnouncementDate": "2026-11-26"
+      "eventCount": 24,
+      "latestAnnouncementDate": "2026-11-27"
     },
     "tpex_attention": {
       "status": "received",
-      "fetchedAt": "2026-11-29T13:00:34.407947+00:00",
-      "lastAttemptAt": "2026-11-29T13:00:34.407947+00:00",
+      "fetchedAt": "2026-11-30T06:35:58.028985+00:00",
+      "lastAttemptAt": "2026-11-30T06:35:58.028985+00:00",
       "url": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
       "error": null,
       "sha256": "6fea1bf17531070567a6e42932414852729d4b4d5fb1aea7e67208f05a763d10",
@@ -70,14 +70,14 @@
     },
     "tpex_halt": {
       "status": "received",
-      "fetchedAt": "2026-11-29T13:00:34.609469+00:00",
-      "lastAttemptAt": "2026-11-29T13:00:34.609469+00:00",
+      "fetchedAt": "2026-11-30T06:36:00.946663+00:00",
+      "lastAttemptAt": "2026-11-30T06:36:00.946663+00:00",
       "url": "https://www.tpex.org.tw/openapi/v1/tpex_spendi_history",
       "error": null,
-      "sha256": "a8ccd9e3832f35d8f4d5b9cdfe5a2b9149050d3093862b6be7c22c00e21ee005",
+      "sha256": "c2e2f10a078cb203b0069faf14424f13354d5f81b8e7be33851bf64f37d54b7b",
       "label": "櫃買中心停復牌公告",
       "market": "TPEX",
-      "eventCount": 366,
+      "eventCount": 367,
       "latestAnnouncementDate": null
     }
   },
@@ -1663,7 +1663,7 @@
           "source": "tpex_disposal",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_disposal_information",
           "id": "51ba07cd6fe55a4844d9815e9c6ac8b2dd9a8b4bacab3c2b23d8b46f68d07b1e",
-          "payloadFirstSeenAt": "2026-11-28T13:00:30.714009+00:00",
+          "payloadFirstSeenAt": "2026-11-30T06:35:55.189512+00:00",
           "sourceFresh": true,
           "phase": "announced_period"
         }
@@ -2428,7 +2428,7 @@
           "source": "tpex_halt",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_spendi_history",
           "id": "184692b494fa70fea8163a0fe3b6eff520fdce8e1e6dd8857db2814905638adb",
-          "payloadFirstSeenAt": "2026-11-16T06:43:42.074664+00:00",
+          "payloadFirstSeenAt": "2026-11-30T06:36:00.946663+00:00",
           "sourceFresh": true
         }
       ],
@@ -2488,7 +2488,7 @@
           "source": "tpex_halt",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_spendi_history",
           "id": "01ae1d415ea817aacc038798ec3522a40f932dfa9e9f948f2c325d2e344dce71",
-          "payloadFirstSeenAt": "2026-11-16T06:43:42.074664+00:00",
+          "payloadFirstSeenAt": "2026-11-30T06:36:00.946663+00:00",
           "sourceFresh": true
         }
       ],
@@ -7202,7 +7202,7 @@
           "source": "tpex_disposal",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_disposal_information",
           "id": "2e6f28431fc72d5cdb3dd48f4fe5b0a8e68b800cda36256de7578f55e5c03044",
-          "payloadFirstSeenAt": "2026-11-28T13:00:30.714009+00:00",
+          "payloadFirstSeenAt": "2026-11-30T06:35:55.189512+00:00",
           "sourceFresh": true,
           "phase": "announced_period"
         }
@@ -7507,7 +7507,7 @@
           "source": "tpex_disposal",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_disposal_information",
           "id": "60e827b40d8b0fc8d27e90258ba340da8f748d610983663052da40ddef6d7095",
-          "payloadFirstSeenAt": "2026-11-28T13:00:30.714009+00:00",
+          "payloadFirstSeenAt": "2026-11-30T06:35:55.189512+00:00",
           "sourceFresh": true,
           "phase": "announced_period"
         }
@@ -7777,7 +7777,7 @@
           "source": "tpex_halt",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_spendi_history",
           "id": "53c2e806e37832b526f3115dc7fe460e531498194ef6d6001e2ed4c9a6afdfe4",
-          "payloadFirstSeenAt": "2026-11-16T06:43:42.074664+00:00",
+          "payloadFirstSeenAt": "2026-11-30T06:36:00.946663+00:00",
           "sourceFresh": true
         }
       ],
@@ -7916,7 +7916,7 @@
           "source": "tpex_disposal",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_disposal_information",
           "id": "fdf0ba3d32c2e1a8975a03f26d74cf1701e32ad48adbecf6dde7720d35ad555d",
-          "payloadFirstSeenAt": "2026-11-28T13:00:30.714009+00:00",
+          "payloadFirstSeenAt": "2026-11-30T06:35:55.189512+00:00",
           "sourceFresh": true,
           "phase": "announced_period"
         }
@@ -8045,7 +8045,7 @@
           "source": "tpex_disposal",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_disposal_information",
           "id": "9d59d3744cff8ec60ada8dfac982632b7338a94b7df452ef0b34b98acdb1348c",
-          "payloadFirstSeenAt": "2026-11-28T13:00:30.714009+00:00",
+          "payloadFirstSeenAt": "2026-11-30T06:35:55.189512+00:00",
           "sourceFresh": true,
           "phase": "announced_period"
         }
@@ -8361,7 +8361,7 @@
           "source": "tpex_disposal",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_disposal_information",
           "id": "4600c04164e8046d344e9cff433b20bd052bb704d486cb5a389b8931bda6a8d6",
-          "payloadFirstSeenAt": "2026-11-28T13:00:30.714009+00:00",
+          "payloadFirstSeenAt": "2026-11-30T06:35:55.189512+00:00",
           "sourceFresh": true,
           "phase": "announced_period"
         }
@@ -8435,7 +8435,7 @@
           "source": "tpex_disposal",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_disposal_information",
           "id": "c47bcfb09ab19d353566bab18c6e785bfa104cc5ef5602067110049b0cac42e5",
-          "payloadFirstSeenAt": "2026-11-28T13:00:30.714009+00:00",
+          "payloadFirstSeenAt": "2026-11-30T06:35:55.189512+00:00",
           "sourceFresh": true,
           "phase": "announced_period"
         }
@@ -8872,24 +8872,8 @@
           "source": "tpex_halt",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_spendi_history",
           "id": "1a302c234d98f99427382bb0ac6257d8d72bce731d01f327d27bed5f84c1cc66",
-          "payloadFirstSeenAt": "2026-11-16T06:43:42.074664+00:00",
+          "payloadFirstSeenAt": "2026-11-30T06:36:00.946663+00:00",
           "sourceFresh": true
-        },
-        {
-          "kind": "disposal",
-          "announcedDate": "2026-11-18",
-          "startDate": "2026-11-19",
-          "endDate": "2026-11-27",
-          "detail": "* 公布日期：115/11/18* 證券代號：3491* 證券名稱：昇達科技股份有限公司* 處置原因：連續5個營業日達本中心「公布注意交易資訊」標準，且該連續期間曾達沖銷標準。* 處置起訖期間：自115年11月19日起7個營業日(115年11月19日至115年11月27日)，如遇：(1)有價證券最後交易日在處置期間，僅處置至其最後交易日；(2)休市、有價證券停止買賣、全日暫停交易，則順延執行。* 處置措施：(1)以人工管制之撮合終端機執行撮合作業(約每2分鐘撮合一次)；(2)證券商應就投資人每日已委託買賣該有價證券之數量單筆達10交易單位或多筆累積達30交易單位以上時，向該投資人收取全部之買進價金或賣出證券；(3)信用交易部分，則收足融資自備款或融券保證金。但信用交易了結及違約專戶委託買賣該有價證券時，不在此限。",
-          "code": "3491",
-          "name": "昇達科",
-          "market": "TPEX",
-          "source": "tpex_disposal",
-          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_disposal_information",
-          "id": "c268939e2e562a4d9c7394e25f1768fcc385c649a04424e90283e4ea512033fc",
-          "payloadFirstSeenAt": "2026-11-28T13:00:30.714009+00:00",
-          "sourceFresh": true,
-          "phase": "announced_period_elapsed"
         }
       ],
       "issues": [
@@ -9462,7 +9446,7 @@
           "source": "tpex_halt",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_spendi_history",
           "id": "780e685ac2fc9aeb67bd5fcdca7a897bc3c96acaa089c5f28854d5e359577b37",
-          "payloadFirstSeenAt": "2026-11-16T06:43:42.074664+00:00",
+          "payloadFirstSeenAt": "2026-11-30T06:36:00.946663+00:00",
           "sourceFresh": true
         }
       ],
@@ -10034,7 +10018,7 @@
           "source": "tpex_disposal",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_disposal_information",
           "id": "188ae35e649d375b047dc56399c59d6534850008b6a8cb871f62710842d6c303",
-          "payloadFirstSeenAt": "2026-11-28T13:00:30.714009+00:00",
+          "payloadFirstSeenAt": "2026-11-30T06:35:55.189512+00:00",
           "sourceFresh": true,
           "phase": "announced_period"
         }
@@ -10436,7 +10420,7 @@
           "source": "tpex_halt",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_spendi_history",
           "id": "cb422b126d12c9fc5b000f08188501b460fa6219aa1501747e6ca8482029b14a",
-          "payloadFirstSeenAt": "2026-11-16T06:43:42.074664+00:00",
+          "payloadFirstSeenAt": "2026-11-30T06:36:00.946663+00:00",
           "sourceFresh": true
         }
       ],
@@ -10723,12 +10707,14 @@
     },
     "4174": {
       "fetchHealthy": true,
-      "assessment": "unknown",
-      "flags": [],
+      "assessment": "review_required",
+      "flags": [
+        "halt_requires_confirmation"
+      ],
       "events": [
         {
-          "kind": "resume",
-          "effectiveDate": "2026-11-16",
+          "kind": "halt",
+          "effectiveDate": "2026-11-30",
           "effectiveTime": "08:00:00",
           "announcedDate": null,
           "detail": "",
@@ -10737,8 +10723,8 @@
           "market": "TPEX",
           "source": "tpex_halt",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_spendi_history",
-          "id": "dc746f4f618040e3e82a58d5844827a8a56df6878fa1da35b42b0c53c61bf360",
-          "payloadFirstSeenAt": "2026-11-16T06:43:42.074664+00:00",
+          "id": "6f70c47b8d02c7966ec2cb866abf02716e6f779e83b5626009d82d65c945356f",
+          "payloadFirstSeenAt": "2026-11-30T06:36:00.946663+00:00",
           "sourceFresh": true
         }
       ],
@@ -10875,7 +10861,7 @@
           "source": "tpex_halt",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_spendi_history",
           "id": "5e135a28887d8d5b7d337ea2802fa8bf66494e0326eeb0a83508cf4a3510655a",
-          "payloadFirstSeenAt": "2026-11-16T06:43:42.074664+00:00",
+          "payloadFirstSeenAt": "2026-11-30T06:36:00.946663+00:00",
           "sourceFresh": true
         }
       ],
@@ -11607,22 +11593,6 @@
       "events": [
         {
           "kind": "disposal",
-          "announcedDate": "2026-11-20",
-          "startDate": "2026-11-23",
-          "endDate": "2026-11-27",
-          "detail": "* 公布日期：115/11/20* 證券代號：4577* 證券名稱：達航科技股份有限公司* 處置原因：最近10個營業日內有6個營業日達本中心「公布注意交易資訊」標準，且最近30個營業日內曾發布處置。* 處置起訖期間：自115年11月23日起5個營業日(115年11月23日至115年11月27日)，如遇：(1)有價證券最後交易日在處置期間，僅處置至其最後交易日；(2)休市、有價證券停止買賣、全日暫停交易，則順延執行。* 處置措施：(1)以人工管制之撮合終端機執行撮合作業(約每2分鐘撮合一次)；(2)證券商應就投資人每日已委託買賣該有價證券，向該投資人收取全部之買進價金或賣出證券；(3)信用交易部分，則收足融資自備款或融券保證金。但信用交易了結及違約專戶委託買賣該有價證券時，不在此限。",
-          "code": "4577",
-          "name": "達航科技",
-          "market": "TPEX",
-          "source": "tpex_disposal",
-          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_disposal_information",
-          "id": "bb6e50c23b014847006779976188a7e76db30eb79b4d62ab286384ef2cd94999",
-          "payloadFirstSeenAt": "2026-11-28T13:00:30.714009+00:00",
-          "sourceFresh": true,
-          "phase": "announced_period_elapsed"
-        },
-        {
-          "kind": "disposal",
           "announcedDate": "2026-11-25",
           "startDate": "2026-11-26",
           "endDate": "2026-12-02",
@@ -11633,7 +11603,7 @@
           "source": "tpex_disposal",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_disposal_information",
           "id": "9f8ca2d53d278339c7f8999f25bbdb8d4690803ccd7a312a64e28b2c5d3100ba",
-          "payloadFirstSeenAt": "2026-11-28T13:00:30.714009+00:00",
+          "payloadFirstSeenAt": "2026-11-30T06:35:55.189512+00:00",
           "sourceFresh": true,
           "phase": "announced_period"
         },
@@ -11830,7 +11800,7 @@
           "source": "tpex_disposal",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_disposal_information",
           "id": "f80391d420ba36af7fe4840a16bfb18841284c3373951fadd6ce8b126024d716",
-          "payloadFirstSeenAt": "2026-11-28T13:00:30.714009+00:00",
+          "payloadFirstSeenAt": "2026-11-30T06:35:55.189512+00:00",
           "sourceFresh": true,
           "phase": "announced_period"
         }
@@ -12766,6 +12736,7 @@
       "fetchHealthy": true,
       "assessment": "review_required",
       "flags": [
+        "disposal",
         "recent_attention"
       ],
       "events": [
@@ -12781,6 +12752,22 @@
           "id": "7ae602634fa2593d260609b28b0a2119c564874266e18211592debf175de8ff3",
           "payloadFirstSeenAt": "2026-11-28T13:00:31.020490+00:00",
           "sourceFresh": true
+        },
+        {
+          "kind": "disposal",
+          "announcedDate": "2026-11-27",
+          "startDate": "2026-11-30",
+          "endDate": "2026-12-04",
+          "detail": "* 公布日期：115/11/27* 證券代號：5013* 證券名稱：強新工業股份有限公司* 處置原因：連續3個營業日達本中心「公布注意交易資訊」標準。* 處置起訖期間：自115年11月30日起5個營業日(115年11月30日至115年12月4日)，如遇：(1)有價證券最後交易日在處置期間，僅處置至其最後交易日；(2)休市、有價證券停止買賣、全日暫停交易，則順延執行。* 處置措施：(1)以人工管制之撮合終端機執行撮合作業(約每2分鐘撮合一次)；(2)證券商應就投資人每日已委託買賣該有價證券之數量單筆達10交易單位或多筆累積達30交易單位以上時，向該投資人收取全部之買進價金或賣出證券；(3)信用交易部分，則收足融資自備款或融券保證金。但信用交易了結及違約專戶委託買賣該有價證券時，不在此限。",
+          "code": "5013",
+          "name": "強新",
+          "market": "TPEX",
+          "source": "tpex_disposal",
+          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_disposal_information",
+          "id": "248bd3c7be2944a52a9fd4653ec710df6e62e9f7003f9726a3ddccdda0868821",
+          "payloadFirstSeenAt": "2026-11-30T06:35:55.189512+00:00",
+          "sourceFresh": true,
+          "phase": "announced_period"
         }
       ],
       "issues": [
@@ -13114,7 +13101,7 @@
           "source": "tpex_halt",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_spendi_history",
           "id": "c2fbfbe92cf1540701594e7ba4197c4c8260d53c8c695bea0323b16312ef3ff3",
-          "payloadFirstSeenAt": "2026-11-16T06:43:42.074664+00:00",
+          "payloadFirstSeenAt": "2026-11-30T06:36:00.946663+00:00",
           "sourceFresh": true
         }
       ],
@@ -13377,7 +13364,7 @@
           "source": "tpex_halt",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_spendi_history",
           "id": "3f2903d3ecb545af1a1c4ca94219ff7bb49662fedf29968f99f4249e171af2c4",
-          "payloadFirstSeenAt": "2026-11-16T06:43:42.074664+00:00",
+          "payloadFirstSeenAt": "2026-11-30T06:36:00.946663+00:00",
           "sourceFresh": true
         }
       ],
@@ -16609,7 +16596,7 @@
           "source": "tpex_halt",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_spendi_history",
           "id": "95d8e9b4482d0ea8014e54b745701842384c763173cb67c19dc1e6b79f3ad9dc",
-          "payloadFirstSeenAt": "2026-11-16T06:43:42.074664+00:00",
+          "payloadFirstSeenAt": "2026-11-30T06:36:00.946663+00:00",
           "sourceFresh": true
         }
       ],
@@ -16964,24 +16951,7 @@
       "fetchHealthy": true,
       "assessment": "unknown",
       "flags": [],
-      "events": [
-        {
-          "kind": "disposal",
-          "announcedDate": "2026-11-20",
-          "startDate": "2026-11-23",
-          "endDate": "2026-11-27",
-          "detail": "* 公布日期：115/11/20* 證券代號：6538* 證券名稱：倉和股份有限公司* 處置原因：連續3個營業日達本中心「公布注意交易資訊」標準。* 處置起訖期間：自115年11月23日起5個營業日(115年11月23日至115年11月27日)，如遇：(1)有價證券最後交易日在處置期間，僅處置至其最後交易日；(2)休市、有價證券停止買賣、全日暫停交易，則順延執行。* 處置措施：(1)以人工管制之撮合終端機執行撮合作業(約每2分鐘撮合一次)；(2)證券商應就投資人每日已委託買賣該有價證券之數量單筆達10交易單位或多筆累積達30交易單位以上時，向該投資人收取全部之買進價金或賣出證券；(3)信用交易部分，則收足融資自備款或融券保證金。但信用交易了結及違約專戶委託買賣該有價證券時，不在此限。",
-          "code": "6538",
-          "name": "倉和",
-          "market": "TPEX",
-          "source": "tpex_disposal",
-          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_disposal_information",
-          "id": "cc3ec0b8011318e0408ccce75de0a325124f23908bc8c2503cffafb32769c91b",
-          "payloadFirstSeenAt": "2026-11-28T13:00:30.714009+00:00",
-          "sourceFresh": true,
-          "phase": "announced_period_elapsed"
-        }
-      ],
+      "events": [],
       "issues": [
         "櫃買中心注意公告：尚未取得今日注意公告，不能判定今日沒有注意股票"
       ],
@@ -17898,7 +17868,7 @@
           "source": "tpex_disposal",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_disposal_information",
           "id": "95ab47bebc23489b24c22031bec0e1d78a62f7489592a5b10347badb1fc40457",
-          "payloadFirstSeenAt": "2026-11-28T13:00:30.714009+00:00",
+          "payloadFirstSeenAt": "2026-11-30T06:35:55.189512+00:00",
           "sourceFresh": true,
           "phase": "announced_period"
         }
@@ -19516,24 +19486,7 @@
       "fetchHealthy": true,
       "assessment": "unknown",
       "flags": [],
-      "events": [
-        {
-          "kind": "disposal",
-          "announcedDate": "2026-11-20",
-          "startDate": "2026-11-23",
-          "endDate": "2026-11-27",
-          "detail": "* 公布日期：115/11/20* 證券代號：7584* 證券名稱：樂意傳播股份有限公司* 處置原因：連續3個營業日達本中心「公布注意交易資訊」標準。* 處置起訖期間：自115年11月23日起5個營業日(115年11月23日至115年11月27日)，如遇：(1)有價證券最後交易日在處置期間，僅處置至其最後交易日；(2)休市、有價證券停止買賣、全日暫停交易，則順延執行。* 處置措施：(1)以人工管制之撮合終端機執行撮合作業(約每2分鐘撮合一次)；(2)證券商應就投資人每日已委託買賣該有價證券之數量單筆達10交易單位或多筆累積達30交易單位以上時，向該投資人收取全部之買進價金或賣出證券；(3)信用交易部分，則收足融資自備款或融券保證金。但信用交易了結及違約專戶委託買賣該有價證券時，不在此限。",
-          "code": "7584",
-          "name": "樂意",
-          "market": "TPEX",
-          "source": "tpex_disposal",
-          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_disposal_information",
-          "id": "b62ca9427676df6506d8ef2fe0aaf6335ffbe15410adac69ee115e542e8dcd92",
-          "payloadFirstSeenAt": "2026-11-28T13:00:30.714009+00:00",
-          "sourceFresh": true,
-          "phase": "announced_period_elapsed"
-        }
-      ],
+      "events": [],
       "issues": [
         "櫃買中心注意公告：尚未取得今日注意公告，不能判定今日沒有注意股票"
       ],
@@ -20559,7 +20512,7 @@
           "source": "tpex_disposal",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_disposal_information",
           "id": "ce2917e52492142c5177651c9b957da2b655a5edd0068bff2176133fa7406c0b",
-          "payloadFirstSeenAt": "2026-11-28T13:00:30.714009+00:00",
+          "payloadFirstSeenAt": "2026-11-30T06:35:55.189512+00:00",
           "sourceFresh": true,
           "phase": "announced_period"
         }
@@ -20631,7 +20584,7 @@
           "source": "tpex_halt",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_spendi_history",
           "id": "5515f23a4a0055e9022963cef5c6967f4bfa8749f2bd70e122a2be1776f7d032",
-          "payloadFirstSeenAt": "2026-11-16T06:43:42.074664+00:00",
+          "payloadFirstSeenAt": "2026-11-30T06:36:00.946663+00:00",
           "sourceFresh": true
         }
       ],
@@ -21664,7 +21617,7 @@
           "source": "tpex_halt",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_spendi_history",
           "id": "5dea48533dd240bfda23f5e77f21024e6a69e4ca766d3fedabee3723a5f17190",
-          "payloadFirstSeenAt": "2026-11-16T06:43:42.074664+00:00",
+          "payloadFirstSeenAt": "2026-11-30T06:36:00.946663+00:00",
           "sourceFresh": true
         }
       ],
@@ -22788,7 +22741,7 @@
           "source": "tpex_halt",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_spendi_history",
           "id": "cf81cf6bcb25091f78dfaf6fcb5b8816272a15c68b988ec9f0fcc62c1f100e5b",
-          "payloadFirstSeenAt": "2026-11-16T06:43:42.074664+00:00",
+          "payloadFirstSeenAt": "2026-11-30T06:36:00.946663+00:00",
           "sourceFresh": true
         }
       ],
