@@ -1,6 +1,6 @@
 {
   "snapshot_date": "20260910",
-  "latest_track_date": "20261130",
+  "latest_track_date": "20261201",
   "stock_count": 29,
   "groups": {
     "all": [
@@ -395,6 +395,14 @@
         "avg_return_pct": -26.27,
         "median_return_pct": -23.25,
         "win_rate_pct": 3.45
+      },
+      {
+        "track_date": "20261201",
+        "days_since_buy": 82,
+        "stock_count": 29,
+        "avg_return_pct": -22.82,
+        "median_return_pct": -21.67,
+        "win_rate_pct": 6.9
       }
     ],
     "continuation": [
@@ -788,6 +796,14 @@
         "stock_count": 2,
         "avg_return_pct": -22.61,
         "median_return_pct": -22.61,
+        "win_rate_pct": 0.0
+      },
+      {
+        "track_date": "20261201",
+        "days_since_buy": 82,
+        "stock_count": 2,
+        "avg_return_pct": -17.11,
+        "median_return_pct": -17.11,
         "win_rate_pct": 0.0
       }
     ],
@@ -1183,6 +1199,14 @@
         "avg_return_pct": -22.61,
         "median_return_pct": -22.61,
         "win_rate_pct": 0.0
+      },
+      {
+        "track_date": "20261201",
+        "days_since_buy": 82,
+        "stock_count": 2,
+        "avg_return_pct": -17.11,
+        "median_return_pct": -17.11,
+        "win_rate_pct": 0.0
       }
     ],
     "early": [
@@ -1577,6 +1601,14 @@
         "avg_return_pct": -26.54,
         "median_return_pct": -23.25,
         "win_rate_pct": 3.7
+      },
+      {
+        "track_date": "20261201",
+        "days_since_buy": 82,
+        "stock_count": 27,
+        "avg_return_pct": -23.24,
+        "median_return_pct": -21.67,
+        "win_rate_pct": 7.41
       }
     ],
     "early_focus": [
@@ -1970,6 +2002,14 @@
         "stock_count": 17,
         "avg_return_pct": -21.6,
         "median_return_pct": -18.72,
+        "win_rate_pct": 5.88
+      },
+      {
+        "track_date": "20261201",
+        "days_since_buy": 82,
+        "stock_count": 17,
+        "avg_return_pct": -18.09,
+        "median_return_pct": -13.75,
         "win_rate_pct": 5.88
       }
     ]

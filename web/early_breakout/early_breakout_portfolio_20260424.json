@@ -1,6 +1,6 @@
 {
   "snapshot_date": "20260424",
-  "latest_track_date": "20261130",
+  "latest_track_date": "20261201",
   "stock_count": 33,
   "groups": {
     "all": [
@@ -1163,6 +1163,14 @@
         "avg_return_pct": -7.2,
         "median_return_pct": -17.3,
         "win_rate_pct": 33.33
+      },
+      {
+        "track_date": "20261201",
+        "days_since_buy": 221,
+        "stock_count": 33,
+        "avg_return_pct": -3.75,
+        "median_return_pct": -12.7,
+        "win_rate_pct": 39.39
       }
     ],
     "continuation": [
@@ -2325,6 +2333,14 @@
         "avg_return_pct": 5.87,
         "median_return_pct": -6.39,
         "win_rate_pct": 41.67
+      },
+      {
+        "track_date": "20261201",
+        "days_since_buy": 221,
+        "stock_count": 12,
+        "avg_return_pct": 9.46,
+        "median_return_pct": -2.64,
+        "win_rate_pct": 50.0
       }
     ],
     "continuation_focus": [
@@ -3487,6 +3503,14 @@
         "avg_return_pct": 9.97,
         "median_return_pct": -0.91,
         "win_rate_pct": 50.0
+      },
+      {
+        "track_date": "20261201",
+        "days_since_buy": 221,
+        "stock_count": 8,
+        "avg_return_pct": 13.77,
+        "median_return_pct": 2.65,
+        "win_rate_pct": 62.5
       }
     ],
     "early": [
@@ -4649,6 +4673,14 @@
         "avg_return_pct": -14.67,
         "median_return_pct": -27.93,
         "win_rate_pct": 28.57
+      },
+      {
+        "track_date": "20261201",
+        "days_since_buy": 221,
+        "stock_count": 21,
+        "avg_return_pct": -11.3,
+        "median_return_pct": -26.08,
+        "win_rate_pct": 33.33
       }
     ],
     "early_focus": [
@@ -5810,6 +5842,14 @@
         "stock_count": 11,
         "avg_return_pct": -15.15,
         "median_return_pct": -27.93,
+        "win_rate_pct": 27.27
+      },
+      {
+        "track_date": "20261201",
+        "days_since_buy": 221,
+        "stock_count": 11,
+        "avg_return_pct": -13.7,
+        "median_return_pct": -26.08,
         "win_rate_pct": 27.27
       }
     ]

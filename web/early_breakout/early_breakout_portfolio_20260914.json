@@ -1,6 +1,6 @@
 {
   "snapshot_date": "20260914",
-  "latest_track_date": "20261130",
+  "latest_track_date": "20261201",
   "stock_count": 15,
   "groups": {
     "all": [
@@ -378,6 +378,14 @@
         "stock_count": 15,
         "avg_return_pct": -19.1,
         "median_return_pct": -17.9,
+        "win_rate_pct": 13.33
+      },
+      {
+        "track_date": "20261201",
+        "days_since_buy": 78,
+        "stock_count": 15,
+        "avg_return_pct": -15.13,
+        "median_return_pct": -15.11,
         "win_rate_pct": 13.33
       }
     ],
@@ -757,6 +765,14 @@
         "avg_return_pct": -11.43,
         "median_return_pct": -11.43,
         "win_rate_pct": 0.0
+      },
+      {
+        "track_date": "20261201",
+        "days_since_buy": 78,
+        "stock_count": 2,
+        "avg_return_pct": -4.46,
+        "median_return_pct": -4.46,
+        "win_rate_pct": 0.0
       }
     ],
     "continuation_focus": [
@@ -1134,6 +1150,14 @@
         "stock_count": 2,
         "avg_return_pct": -11.43,
         "median_return_pct": -11.43,
+        "win_rate_pct": 0.0
+      },
+      {
+        "track_date": "20261201",
+        "days_since_buy": 78,
+        "stock_count": 2,
+        "avg_return_pct": -4.46,
+        "median_return_pct": -4.46,
         "win_rate_pct": 0.0
       }
     ],
@@ -1513,6 +1537,14 @@
         "avg_return_pct": -20.28,
         "median_return_pct": -22.81,
         "win_rate_pct": 15.38
+      },
+      {
+        "track_date": "20261201",
+        "days_since_buy": 78,
+        "stock_count": 13,
+        "avg_return_pct": -16.77,
+        "median_return_pct": -17.4,
+        "win_rate_pct": 15.38
       }
     ],
     "early_focus": [
@@ -1890,6 +1922,14 @@
         "stock_count": 9,
         "avg_return_pct": -16.01,
         "median_return_pct": -17.9,
+        "win_rate_pct": 11.11
+      },
+      {
+        "track_date": "20261201",
+        "days_since_buy": 78,
+        "stock_count": 9,
+        "avg_return_pct": -12.81,
+        "median_return_pct": -15.11,
         "win_rate_pct": 11.11
       }
     ]

@@ -1,6 +1,6 @@
 {
   "snapshot_date": "20260722",
-  "latest_track_date": "20261130",
+  "latest_track_date": "20261201",
   "stock_count": 1,
   "groups": {
     "all": [
@@ -667,6 +667,14 @@
         "avg_return_pct": -30.34,
         "median_return_pct": -30.34,
         "win_rate_pct": 0.0
+      },
+      {
+        "track_date": "20261201",
+        "days_since_buy": 132,
+        "stock_count": 1,
+        "avg_return_pct": -30.7,
+        "median_return_pct": -30.7,
+        "win_rate_pct": 0.0
       }
     ],
     "continuation": [
@@ -1332,6 +1340,14 @@
         "stock_count": 1,
         "avg_return_pct": -30.34,
         "median_return_pct": -30.34,
+        "win_rate_pct": 0.0
+      },
+      {
+        "track_date": "20261201",
+        "days_since_buy": 132,
+        "stock_count": 1,
+        "avg_return_pct": -30.7,
+        "median_return_pct": -30.7,
         "win_rate_pct": 0.0
       }
     ]
