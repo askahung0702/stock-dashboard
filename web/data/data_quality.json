@@ -7,12 +7,12 @@
   "warnings": [
     "EPS 加速值：21 檔資料不足，不應解讀為零成長",
     "內部人轉讓近 30 日查詢不完整，不能判定沒有轉讓",
-    "連續三個月營收：142 檔尚未備齊，不以單月代替三個月",
+    "連續三個月營收：139 檔尚未備齊，不以單月代替三個月",
     "資料完整度分數不是勝率；2～8 週策略仍需用還原行情及公告時間驗證",
     "31 檔缺少可用的當日逐日行情；需區分停牌、無成交與抓取缺漏",
     "OHLCV 與還原因子已開始保存；公司行動仍待官方核對，尚非可交易回測",
     "三大法人當日覆蓋率 92.0% 低於 95%：缺漏股票仍沿用舊值或無值，須查來源失敗原因",
-    "主力買賣超當日覆蓋率 67.6% 低於 85%：缺漏股票仍沿用舊值或無值，須查來源失敗原因",
+    "主力買賣超當日覆蓋率 68.9% 低於 85%：缺漏股票仍沿用舊值或無值，須查來源失敗原因",
     "31 檔實際行情日不同於快照標示，需查明停牌、無成交或漏抓",
     "已接入官方處置、注意及停復牌公告；未列出不代表可正常交易",
     "夜間完整分析仍在執行，完整資料尚未確認"
@@ -22,13 +22,13 @@
     "marketReady": 1984,
     "financialReady": 0,
     "institutionalReady": 1826,
-    "newsReady": 0
+    "newsReady": 1984
   },
   "epsAccelerationReadyCount": 1963,
   "insiderTransferCompleteCount": 0,
-  "revenueThreeMonthReadyCount": 1842,
+  "revenueThreeMonthReadyCount": 1845,
   "stageCounts": {
-    "official-chip": 1984
+    "full": 1984
   },
   "swingValidation": {
     "horizonTradingDays": [
@@ -64,7 +64,7 @@
     "techReady": 1953,
     "financialReady": 1926,
     "institutionalReady": 1826,
-    "brokerReady": 1342
+    "brokerReady": 1367
   },
   "feedCoverage": {
     "price": {
@@ -83,21 +83,22 @@
     },
     "broker": {
       "status": {
-        "current": 1342,
-        "carried": 94,
+        "current": 1367,
+        "carried": 69,
         "missing": 548
       },
-      "currentRatio": 0.6764
+      "currentRatio": 0.689
     },
     "news": {
       "status": {
-        "missing_or_deferred": 1984
+        "received_date_requires_review": 1980,
+        "missing_or_deferred": 4
       },
       "currentRatio": 0.0
     },
     "financial": {
       "income": {
-        "complete": 1981,
+        "complete": 1983,
         "incomplete": 0
       },
       "revenue": {
@@ -105,20 +106,20 @@
         "incomplete": 0
       },
       "balance": {
-        "complete": 1981,
+        "complete": 1983,
         "incomplete": 0
       },
       "profile": {
-        "complete": 1435,
+        "complete": 1442,
         "incomplete": 0
       },
       "eps": {
-        "complete": 1972,
+        "complete": 1973,
         "incomplete": 0
       },
       "epsTtm": {
         "complete": 1926,
-        "incomplete": 46
+        "incomplete": 47
       },
       "revenueHistory": {
         "complete": 1845,
@@ -150,8 +151,8 @@
   },
   "swingBacktest": {
     "status": "validated_sample_available",
-    "signalCount": 855,
-    "independentSignalCount": 329,
+    "signalCount": 860,
+    "independentSignalCount": 332,
     "tradeCount": 755,
     "pointInTimeConsistentTradeCount": 427,
     "horizons": [
@@ -161,5 +162,5 @@
     ]
   },
   "earlyBreakoutDate": "20261203",
-  "generatedAt": "2026-12-03T13:09:00.208117+00:00"
+  "generatedAt": "2026-12-03T16:01:18.993188+00:00"
 }
