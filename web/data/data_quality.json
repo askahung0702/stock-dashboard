@@ -1,39 +1,39 @@
 {
   "schemaVersion": 1,
   "status": "warning",
-  "date": "20261201",
-  "count": 1983,
+  "date": "20261203",
+  "count": 1984,
   "errors": [],
   "warnings": [
-    "EPS 加速值：20 檔資料不足，不應解讀為零成長",
+    "EPS 加速值：21 檔資料不足，不應解讀為零成長",
     "內部人轉讓近 30 日查詢不完整，不能判定沒有轉讓",
     "連續三個月營收：142 檔尚未備齊，不以單月代替三個月",
     "行情初版的法人與分點可能沿用前次快照；已就緒不代表本交易日最新",
     "行情初版略過新聞與事件分析，須等待夜間完整分析補齊",
     "資料完整度分數不是勝率；2～8 週策略仍需用還原行情及公告時間驗證",
-    "23 檔缺少可用的當日逐日行情；需區分停牌、無成交與抓取缺漏",
+    "31 檔缺少可用的當日逐日行情；需區分停牌、無成交與抓取缺漏",
     "OHLCV 與還原因子已開始保存；公司行動仍待官方核對，尚非可交易回測",
     "三大法人當日覆蓋率 0.0% 低於 95%：缺漏股票仍沿用舊值或無值，須查來源失敗原因",
     "主力買賣超當日覆蓋率 0.0% 低於 85%：缺漏股票仍沿用舊值或無值，須查來源失敗原因",
     "就緒指標 institutionalReady 全為 0：規則或資料來源已失效，指標不再反映現狀",
     "就緒指標 brokerReady 全為 0：規則或資料來源已失效，指標不再反映現狀",
-    "23 檔實際行情日不同於快照標示，需查明停牌、無成交或漏抓",
+    "31 檔實際行情日不同於快照標示，需查明停牌、無成交或漏抓",
     "已接入官方處置、注意及停復牌公告；未列出不代表可正常交易",
     "最新夜間作業日期早於行情日期；本行情日的完整分析尚未確認",
     "最近一次夜間完整分析失敗；目前可能沿用舊財報、EPS、新聞或事件資料"
   ],
   "readiness": {
-    "techReady": 1960,
-    "marketReady": 1983,
+    "techReady": 1953,
+    "marketReady": 1984,
     "financialReady": 0,
     "institutionalReady": 0,
     "newsReady": 0
   },
   "epsAccelerationReadyCount": 1963,
   "insiderTransferCompleteCount": 0,
-  "revenueThreeMonthReadyCount": 1841,
+  "revenueThreeMonthReadyCount": 1842,
   "stageCounts": {
-    "intraday-close": 1983
+    "intraday-close": 1984
   },
   "swingValidation": {
     "horizonTradingDays": [
@@ -50,23 +50,23 @@
     ]
   },
   "ohlcv": {
-    "date": "20261201",
-    "capturedCount": 1983,
-    "availableCount": 1960,
+    "date": "20261203",
+    "capturedCount": 1984,
+    "availableCount": 1953,
     "complete40DayCount": 0,
-    "universeCount": 1983
+    "universeCount": 1984
   },
   "sourceEvidence": {
-    "date": "20261201",
-    "count": 1983,
+    "date": "20261203",
+    "count": 1984,
     "priceStatusCounts": {
-      "current": 1960,
-      "carried": 23
+      "current": 1953,
+      "carried": 31
     },
     "legacyScoreCount": 0
   },
   "verifiedReadiness": {
-    "techReady": 1960,
+    "techReady": 1953,
     "financialReady": 1926,
     "institutionalReady": 0,
     "brokerReady": 0
@@ -74,27 +74,27 @@
   "feedCoverage": {
     "price": {
       "status": {
-        "current": 1960,
-        "carried": 23
+        "current": 1953,
+        "carried": 31
       },
-      "currentRatio": 0.9884
+      "currentRatio": 0.9844
     },
     "institutional": {
       "status": {
-        "carried": 1932,
-        "missing": 51
+        "carried": 1911,
+        "missing": 73
       },
       "currentRatio": 0.0
     },
     "broker": {
       "status": {
-        "missing": 1983
+        "missing": 1984
       },
       "currentRatio": 0.0
     },
     "news": {
       "status": {
-        "missing_or_deferred": 1983
+        "missing_or_deferred": 1984
       },
       "currentRatio": 0.0
     },
@@ -104,7 +104,7 @@
         "incomplete": 0
       },
       "revenue": {
-        "complete": 1983,
+        "complete": 1984,
         "incomplete": 0
       },
       "balance": {
@@ -124,23 +124,23 @@
         "incomplete": 46
       },
       "revenueHistory": {
-        "complete": 1844,
+        "complete": 1845,
         "incomplete": 139
       }
     }
   },
   "officialTradingAnnouncements": {
-    "date": "20261201",
-    "evaluationDate": "2026-12-01",
+    "date": "20261203",
+    "evaluationDate": "2026-12-03",
     "fetchedSourceCount": 6,
     "sourceCount": 6,
-    "reviewRequiredCount": 24
+    "reviewRequiredCount": 21
   },
   "nightlyFull": {
-    "dataDate": "20261130",
+    "dataDate": "20261202",
     "status": "failed",
-    "startedAt": "2026-11-30T13:00:01.756078+00:00",
-    "finishedAt": "2026-11-30T13:01:32.769503+00:00",
+    "startedAt": "2026-12-02T13:00:01.959014+00:00",
+    "finishedAt": "2026-12-02T13:01:33.170915+00:00",
     "fullExitCode": 1,
     "insiderExitCode": 1,
     "futuresExitCode": 1,
@@ -163,6 +163,6 @@
       40
     ]
   },
-  "earlyBreakoutDate": "20261201",
-  "generatedAt": "2026-12-01T06:55:19.754033+00:00"
+  "earlyBreakoutDate": "20261203",
+  "generatedAt": "2026-12-03T06:53:51.109461+00:00"
 }

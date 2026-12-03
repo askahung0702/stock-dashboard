@@ -1,6 +1,6 @@
 {
   "snapshot_date": "20261016",
-  "latest_track_date": "20261201",
+  "latest_track_date": "20261203",
   "stock_count": 30,
   "groups": {
     "all": [
@@ -242,6 +242,14 @@
         "stock_count": 30,
         "avg_return_pct": -20.26,
         "median_return_pct": -18.41,
+        "win_rate_pct": 3.33
+      },
+      {
+        "track_date": "20261203",
+        "days_since_buy": 48,
+        "stock_count": 30,
+        "avg_return_pct": -18.19,
+        "median_return_pct": -16.02,
         "win_rate_pct": 3.33
       }
     ],
@@ -485,6 +493,14 @@
         "avg_return_pct": -16.06,
         "median_return_pct": -18.81,
         "win_rate_pct": 0.0
+      },
+      {
+        "track_date": "20261203",
+        "days_since_buy": 48,
+        "stock_count": 3,
+        "avg_return_pct": -15.17,
+        "median_return_pct": -17.71,
+        "win_rate_pct": 0.0
       }
     ],
     "continuation_focus": [
@@ -726,6 +742,14 @@
         "stock_count": 3,
         "avg_return_pct": -16.06,
         "median_return_pct": -18.81,
+        "win_rate_pct": 0.0
+      },
+      {
+        "track_date": "20261203",
+        "days_since_buy": 48,
+        "stock_count": 3,
+        "avg_return_pct": -15.17,
+        "median_return_pct": -17.71,
         "win_rate_pct": 0.0
       }
     ],
@@ -969,6 +993,14 @@
         "avg_return_pct": -20.72,
         "median_return_pct": -18.0,
         "win_rate_pct": 3.7
+      },
+      {
+        "track_date": "20261203",
+        "days_since_buy": 48,
+        "stock_count": 27,
+        "avg_return_pct": -18.53,
+        "median_return_pct": -14.65,
+        "win_rate_pct": 3.7
       }
     ],
     "early_focus": [
@@ -1210,6 +1242,14 @@
         "stock_count": 10,
         "avg_return_pct": -21.23,
         "median_return_pct": -19.2,
+        "win_rate_pct": 0.0
+      },
+      {
+        "track_date": "20261203",
+        "days_since_buy": 48,
+        "stock_count": 10,
+        "avg_return_pct": -19.93,
+        "median_return_pct": -18.46,
         "win_rate_pct": 0.0
       }
     ]

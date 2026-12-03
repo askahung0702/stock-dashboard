@@ -1,6 +1,6 @@
 {
   "snapshot_date": "20260813",
-  "latest_track_date": "20261201",
+  "latest_track_date": "20261203",
   "stock_count": 50,
   "groups": {
     "all": [
@@ -555,6 +555,14 @@
         "avg_return_pct": -18.84,
         "median_return_pct": -17.96,
         "win_rate_pct": 10.0
+      },
+      {
+        "track_date": "20261203",
+        "days_since_buy": 112,
+        "stock_count": 50,
+        "avg_return_pct": -17.63,
+        "median_return_pct": -17.24,
+        "win_rate_pct": 12.0
       }
     ],
     "continuation": [
@@ -1108,6 +1116,14 @@
         "stock_count": 2,
         "avg_return_pct": 4.51,
         "median_return_pct": 4.51,
+        "win_rate_pct": 50.0
+      },
+      {
+        "track_date": "20261203",
+        "days_since_buy": 112,
+        "stock_count": 2,
+        "avg_return_pct": 6.45,
+        "median_return_pct": 6.45,
         "win_rate_pct": 50.0
       }
     ],
@@ -1663,6 +1679,14 @@
         "avg_return_pct": 4.51,
         "median_return_pct": 4.51,
         "win_rate_pct": 50.0
+      },
+      {
+        "track_date": "20261203",
+        "days_since_buy": 112,
+        "stock_count": 2,
+        "avg_return_pct": 6.45,
+        "median_return_pct": 6.45,
+        "win_rate_pct": 50.0
       }
     ],
     "early": [
@@ -2217,6 +2241,14 @@
         "avg_return_pct": -19.81,
         "median_return_pct": -19.65,
         "win_rate_pct": 8.33
+      },
+      {
+        "track_date": "20261203",
+        "days_since_buy": 112,
+        "stock_count": 48,
+        "avg_return_pct": -18.63,
+        "median_return_pct": -19.38,
+        "win_rate_pct": 10.42
       }
     ],
     "early_focus": [
@@ -2770,6 +2802,14 @@
         "stock_count": 18,
         "avg_return_pct": -24.26,
         "median_return_pct": -22.74,
+        "win_rate_pct": 0.0
+      },
+      {
+        "track_date": "20261203",
+        "days_since_buy": 112,
+        "stock_count": 18,
+        "avg_return_pct": -23.1,
+        "median_return_pct": -21.37,
         "win_rate_pct": 0.0
       }
     ]

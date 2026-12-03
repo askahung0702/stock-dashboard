@@ -1,29 +1,29 @@
 {
   "schemaVersion": 1,
-  "date": "20261201",
-  "evaluatedAt": "2026-12-01T06:38:56.599424+00:00",
-  "evaluationDate": "2026-12-01",
-  "universeCount": 1983,
-  "reviewRequiredCount": 24,
+  "date": "20261203",
+  "evaluatedAt": "2026-12-03T06:36:28.251425+00:00",
+  "evaluationDate": "2026-12-03",
+  "universeCount": 1984,
+  "reviewRequiredCount": 21,
   "fetchedSourceCount": 6,
   "sourceCount": 6,
   "sources": {
     "twse_disposal": {
       "status": "received",
-      "fetchedAt": "2026-12-01T06:38:55.167304+00:00",
-      "lastAttemptAt": "2026-12-01T06:38:55.167304+00:00",
+      "fetchedAt": "2026-12-03T06:36:26.853723+00:00",
+      "lastAttemptAt": "2026-12-03T06:36:26.853723+00:00",
       "url": "https://openapi.twse.com.tw/v1/announcement/punish",
       "error": null,
-      "sha256": "65d6332211313e9f528611738f114f64ffd3997e488dbbc5e2f2fa4bc39f0a96",
+      "sha256": "484e9167ff32ff01c4a3142cae5691d2aec8f4fbb3a40a642af7fa18a03de562",
       "label": "證交所處置公告",
       "market": "TWSE",
-      "eventCount": 7,
-      "latestAnnouncementDate": "2026-11-26"
+      "eventCount": 4,
+      "latestAnnouncementDate": "2026-12-02"
     },
     "twse_attention": {
       "status": "received_empty",
-      "fetchedAt": "2026-12-01T06:38:55.448726+00:00",
-      "lastAttemptAt": "2026-12-01T06:38:55.448726+00:00",
+      "fetchedAt": "2026-12-03T06:36:27.115033+00:00",
+      "lastAttemptAt": "2026-12-03T06:36:27.115033+00:00",
       "url": "https://openapi.twse.com.tw/v1/announcement/notice",
       "error": null,
       "sha256": "4bd0ac94f01d8731e1e4407c90af24f3d16d4ff24e13e09b9247e92e5160e216",
@@ -34,8 +34,8 @@
     },
     "twse_halt": {
       "status": "received",
-      "fetchedAt": "2026-12-01T06:38:55.636367+00:00",
-      "lastAttemptAt": "2026-12-01T06:38:55.636367+00:00",
+      "fetchedAt": "2026-12-03T06:36:27.268552+00:00",
+      "lastAttemptAt": "2026-12-03T06:36:27.268552+00:00",
       "url": "https://openapi.twse.com.tw/v1/exchangeReport/TWTAWU",
       "error": null,
       "sha256": "14ee8e4457fbc9e9c69635cc576a3341dec33159138721ddaf98ec0da7327f3d",
@@ -46,38 +46,38 @@
     },
     "tpex_disposal": {
       "status": "received",
-      "fetchedAt": "2026-12-01T06:38:55.876540+00:00",
-      "lastAttemptAt": "2026-12-01T06:38:55.876540+00:00",
+      "fetchedAt": "2026-12-03T06:36:27.425841+00:00",
+      "lastAttemptAt": "2026-12-03T06:36:27.425841+00:00",
       "url": "https://www.tpex.org.tw/openapi/v1/tpex_disposal_information",
       "error": null,
-      "sha256": "4ed91f89b687f9958de515ef09789d27a3841dba989d8efc99dffa88918f7600",
+      "sha256": "235396c1ac263625eecbeb05e9110722bb3a61f8422e0e3689a472876bf661a2",
       "label": "櫃買中心處置公告",
       "market": "TPEX",
-      "eventCount": 10,
-      "latestAnnouncementDate": "2026-11-27"
+      "eventCount": 8,
+      "latestAnnouncementDate": "2026-12-02"
     },
     "tpex_attention": {
       "status": "received",
-      "fetchedAt": "2026-12-01T06:38:56.119603+00:00",
-      "lastAttemptAt": "2026-12-01T06:38:56.119603+00:00",
+      "fetchedAt": "2026-12-03T06:36:27.740381+00:00",
+      "lastAttemptAt": "2026-12-03T06:36:27.740381+00:00",
       "url": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
       "error": null,
-      "sha256": "148f6ab6196b3b73b98be0c65ae12e93697700bd26020a278a165dce7a27a7d1",
+      "sha256": "9efdf94998618925db8e756afe667cd7c3d0590443ee062e22a51618e03cbe7a",
       "label": "櫃買中心注意公告",
       "market": "TPEX",
-      "eventCount": 14,
-      "latestAnnouncementDate": "2026-11-30"
+      "eventCount": 22,
+      "latestAnnouncementDate": "2026-12-02"
     },
     "tpex_halt": {
       "status": "received",
-      "fetchedAt": "2026-12-01T06:38:56.354547+00:00",
-      "lastAttemptAt": "2026-12-01T06:38:56.354547+00:00",
+      "fetchedAt": "2026-12-03T06:36:27.981924+00:00",
+      "lastAttemptAt": "2026-12-03T06:36:27.981924+00:00",
       "url": "https://www.tpex.org.tw/openapi/v1/tpex_spendi_history",
       "error": null,
-      "sha256": "522db7765a78b544658d1e09e115188d581db1de61cb9d0b79dcaa6b6a0c10ce",
+      "sha256": "38de18224a943835e64e2bdb65be71e10a0dbbf7ec793a28772e63084c8ff1b6",
       "label": "櫃買中心停復牌公告",
       "market": "TPEX",
-      "eventCount": 370,
+      "eventCount": 372,
       "latestAnnouncementDate": null
     }
   },
@@ -2409,7 +2409,7 @@
           "source": "tpex_halt",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_spendi_history",
           "id": "184692b494fa70fea8163a0fe3b6eff520fdce8e1e6dd8857db2814905638adb",
-          "payloadFirstSeenAt": "2026-12-01T06:38:56.354547+00:00",
+          "payloadFirstSeenAt": "2026-12-03T06:36:27.981924+00:00",
           "sourceFresh": true
         }
       ],
@@ -2469,7 +2469,7 @@
           "source": "tpex_halt",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_spendi_history",
           "id": "01ae1d415ea817aacc038798ec3522a40f932dfa9e9f948f2c325d2e344dce71",
-          "payloadFirstSeenAt": "2026-12-01T06:38:56.354547+00:00",
+          "payloadFirstSeenAt": "2026-12-03T06:36:27.981924+00:00",
           "sourceFresh": true
         }
       ],
@@ -7150,9 +7150,25 @@
     },
     "3081": {
       "fetchHealthy": true,
-      "assessment": "unknown",
-      "flags": [],
-      "events": [],
+      "assessment": "review_required",
+      "flags": [
+        "recent_attention"
+      ],
+      "events": [
+        {
+          "kind": "attention",
+          "announcedDate": "2026-12-02",
+          "detail": "當日本益比為106.19、股價淨值比為28.75且為其所屬產業類別股價淨值比之6.27倍、當日週轉率達5.56%(第六款)",
+          "code": "3081",
+          "name": "聯亞",
+          "market": "TPEX",
+          "source": "tpex_attention",
+          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
+          "id": "4189ca197440c34f8bb3cddd0741fa7429048d38a52b8da97e9c70ec8351b198",
+          "payloadFirstSeenAt": "2026-12-03T06:36:27.740381+00:00",
+          "sourceFresh": true
+        }
+      ],
       "issues": [
         "櫃買中心注意公告：尚未取得今日注意公告，不能判定今日沒有注意股票"
       ],
@@ -7183,9 +7199,25 @@
     },
     "3086": {
       "fetchHealthy": true,
-      "assessment": "unknown",
-      "flags": [],
-      "events": [],
+      "assessment": "review_required",
+      "flags": [
+        "recent_attention"
+      ],
+      "events": [
+        {
+          "kind": "attention",
+          "announcedDate": "2026-12-02",
+          "detail": "最近六個營業日(含當日)之日平均成交量較最近六十個營業日日平均成交量放大為5.53倍，當日成交量較最近六十個營業日之日平均成交量放大為31.87倍(第九款)",
+          "code": "3086",
+          "name": "華義*",
+          "market": "TPEX",
+          "source": "tpex_attention",
+          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
+          "id": "e57db22c0593f7aa9572304cecbdffb4898588972c72ab467aba7e73fa6d5ecf",
+          "payloadFirstSeenAt": "2026-12-03T06:36:27.740381+00:00",
+          "sourceFresh": true
+        }
+      ],
       "issues": [
         "櫃買中心注意公告：尚未取得今日注意公告，不能判定今日沒有注意股票"
       ],
@@ -7260,25 +7292,9 @@
     },
     "3105": {
       "fetchHealthy": true,
-      "assessment": "review_required",
-      "flags": [
-        "recent_attention"
-      ],
-      "events": [
-        {
-          "kind": "attention",
-          "announcedDate": "2026-11-30",
-          "detail": "最近六個營業日(自當日之前一個營業日起)之當日沖銷成交量占總成交量比率達65.18%，當日之前一個營業日當日沖銷成交量占總成交量達75.89%（第十三款)",
-          "code": "3105",
-          "name": "穩懋",
-          "market": "TPEX",
-          "source": "tpex_attention",
-          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
-          "id": "47337bcd30829b6af909e5a7d8d94188dec09e528b2bc4c985d9c021c81e5883",
-          "payloadFirstSeenAt": "2026-12-01T06:38:56.119603+00:00",
-          "sourceFresh": true
-        }
-      ],
+      "assessment": "unknown",
+      "flags": [],
+      "events": [],
       "issues": [
         "櫃買中心注意公告：尚未取得今日注意公告，不能判定今日沒有注意股票"
       ],
@@ -7463,9 +7479,25 @@
     },
     "3163": {
       "fetchHealthy": true,
-      "assessment": "unknown",
-      "flags": [],
-      "events": [],
+      "assessment": "review_required",
+      "flags": [
+        "recent_attention"
+      ],
+      "events": [
+        {
+          "kind": "attention",
+          "announcedDate": "2026-12-02",
+          "detail": "最近六個營業日(自當日之前一個營業日起)之當日沖銷成交量占總成交量比率達67.48%，當日之前一個營業日當日沖銷成交量占總成交量達66.24%（第十三款)",
+          "code": "3163",
+          "name": "波若威",
+          "market": "TPEX",
+          "source": "tpex_attention",
+          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
+          "id": "2cd7f1bbf45acd6271ded2e5d7a12b3a1912642e3bae24b7215033633d1d2bd0",
+          "payloadFirstSeenAt": "2026-12-03T06:36:27.740381+00:00",
+          "sourceFresh": true
+        }
+      ],
       "issues": [
         "櫃買中心注意公告：尚未取得今日注意公告，不能判定今日沒有注意股票"
       ],
@@ -7683,25 +7715,9 @@
     },
     "3221": {
       "fetchHealthy": true,
-      "assessment": "review_required",
-      "flags": [
-        "recent_attention"
-      ],
-      "events": [
-        {
-          "kind": "attention",
-          "announcedDate": "2026-11-30",
-          "detail": "最近六個營業日(含當日)累積之最後成交價漲幅達35.07%(第一款)當日週轉率達10.5%(第四款)",
-          "code": "3221",
-          "name": "台嘉碩",
-          "market": "TPEX",
-          "source": "tpex_attention",
-          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
-          "id": "ce354998429c20b74cbcaf6a24de7e8744958fc2dce72072a05ac173e039dcab",
-          "payloadFirstSeenAt": "2026-12-01T06:38:56.119603+00:00",
-          "sourceFresh": true
-        }
-      ],
+      "assessment": "unknown",
+      "flags": [],
+      "events": [],
       "issues": [
         "櫃買中心注意公告：尚未取得今日注意公告，不能判定今日沒有注意股票"
       ],
@@ -7736,7 +7752,7 @@
           "source": "tpex_halt",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_spendi_history",
           "id": "53c2e806e37832b526f3115dc7fe460e531498194ef6d6001e2ed4c9a6afdfe4",
-          "payloadFirstSeenAt": "2026-12-01T06:38:56.354547+00:00",
+          "payloadFirstSeenAt": "2026-12-03T06:36:27.981924+00:00",
           "sourceFresh": true
         }
       ],
@@ -7860,8 +7876,7 @@
       "fetchHealthy": true,
       "assessment": "review_required",
       "flags": [
-        "disposal",
-        "recent_attention"
+        "disposal"
       ],
       "events": [
         {
@@ -7876,22 +7891,9 @@
           "source": "tpex_disposal",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_disposal_information",
           "id": "fdf0ba3d32c2e1a8975a03f26d74cf1701e32ad48adbecf6dde7720d35ad555d",
-          "payloadFirstSeenAt": "2026-12-01T06:38:55.876540+00:00",
+          "payloadFirstSeenAt": "2026-12-03T06:36:27.425841+00:00",
           "sourceFresh": true,
           "phase": "announced_period"
-        },
-        {
-          "kind": "attention",
-          "announcedDate": "2026-11-30",
-          "detail": "最近六個營業日(含當日)累積之最後成交價跌幅達33.25%(第一款)",
-          "code": "3259",
-          "name": "鑫創",
-          "market": "TPEX",
-          "source": "tpex_attention",
-          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
-          "id": "7dd7fb9f69e1fc2f7e0156154749d3daa1a94696ad76374d27a2ed722acb58fc",
-          "payloadFirstSeenAt": "2026-12-01T06:38:56.119603+00:00",
-          "sourceFresh": true
         }
       ],
       "issues": [
@@ -8001,28 +8003,9 @@
     },
     "3287": {
       "fetchHealthy": true,
-      "assessment": "review_required",
-      "flags": [
-        "disposal"
-      ],
-      "events": [
-        {
-          "kind": "disposal",
-          "announcedDate": "2026-11-24",
-          "startDate": "2026-11-25",
-          "endDate": "2026-12-01",
-          "detail": "* 公布日期：115/11/24* 證券代號：3287* 證券名稱：廣寰科技股份有限公司* 處置原因：連續3個營業日達本中心「公布注意交易資訊」標準，且最近30個營業日內曾發布處置。* 處置起訖期間：自115年11月25日起5個營業日(115年11月25日至115年12月1日)，如遇：(1)有價證券最後交易日在處置期間，僅處置至其最後交易日；(2)休市、有價證券停止買賣、全日暫停交易，則順延執行。* 處置措施：(1)以人工管制之撮合終端機執行撮合作業(約每2分鐘撮合一次)；(2)證券商應就投資人每日已委託買賣該有價證券，向該投資人收取全部之買進價金或賣出證券；(3)信用交易部分，則收足融資自備款或融券保證金。但信用交易了結及違約專戶委託買賣該有價證券時，不在此限。",
-          "code": "3287",
-          "name": "廣寰科",
-          "market": "TPEX",
-          "source": "tpex_disposal",
-          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_disposal_information",
-          "id": "9d59d3744cff8ec60ada8dfac982632b7338a94b7df452ef0b34b98acdb1348c",
-          "payloadFirstSeenAt": "2026-12-01T06:38:55.876540+00:00",
-          "sourceFresh": true,
-          "phase": "announced_period"
-        }
-      ],
+      "assessment": "unknown",
+      "flags": [],
+      "events": [],
       "issues": [
         "櫃買中心注意公告：尚未取得今日注意公告，不能判定今日沒有注意股票"
       ],
@@ -8240,9 +8223,25 @@
     },
     "3324": {
       "fetchHealthy": true,
-      "assessment": "unknown",
-      "flags": [],
-      "events": [],
+      "assessment": "review_required",
+      "flags": [
+        "recent_attention"
+      ],
+      "events": [
+        {
+          "kind": "attention",
+          "announcedDate": "2026-12-02",
+          "detail": "最近六個營業日(自當日之前一個營業日起)之當日沖銷成交量占總成交量比率達64.44%，當日之前一個營業日當日沖銷成交量占總成交量達74.25%（第十三款)",
+          "code": "3324",
+          "name": "雙鴻",
+          "market": "TPEX",
+          "source": "tpex_attention",
+          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
+          "id": "a88ea20ef877d9f4ceb16225f470ca4b50175fac4952e854b28d43421fc6adb9",
+          "payloadFirstSeenAt": "2026-12-03T06:36:27.740381+00:00",
+          "sourceFresh": true
+        }
+      ],
       "issues": [
         "櫃買中心注意公告：尚未取得今日注意公告，不能判定今日沒有注意股票"
       ],
@@ -8588,15 +8587,15 @@
       "events": [
         {
           "kind": "attention",
-          "announcedDate": "2026-11-30",
-          "detail": "當日本益比為73.78、股價淨值比為7.74且為其所屬產業類別股價淨值比之4.66倍、當日週轉率達9.97%(第六款)",
+          "announcedDate": "2026-12-02",
+          "detail": "當日本益比為75.11、股價淨值比為7.88且為其所屬產業類別股價淨值比之4.74倍、當日週轉率達28.02%、元大證券公司當日買進該有價證券之成交金額達5.04億元，且占當日該有價證券之總成交金額25.1%、元大證券公司當日賣出該有價證券之成交金額達5.13億元，且占當日該有價證券之總成交金額25.52%(第六款)",
           "code": "3441",
           "name": "聯一光",
           "market": "TPEX",
           "source": "tpex_attention",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
-          "id": "ecf5bac06ab7c55f868a451966ee19a72c1054a8ae6aa4cabb4c9e0ecfc184fb",
-          "payloadFirstSeenAt": "2026-12-01T06:38:56.119603+00:00",
+          "id": "53d7c7aed34c09f46e7e71d2bbb07aae07166b33ec3493605fc4657b0f87042b",
+          "payloadFirstSeenAt": "2026-12-03T06:36:27.740381+00:00",
           "sourceFresh": true
         }
       ],
@@ -8608,28 +8607,9 @@
     },
     "3443": {
       "fetchHealthy": true,
-      "assessment": "review_required",
-      "flags": [
-        "disposal"
-      ],
-      "events": [
-        {
-          "kind": "disposal",
-          "announcedDate": "2026-11-24",
-          "startDate": "2026-11-25",
-          "endDate": "2026-12-01",
-          "detail": "１處置原因：該有價證券之交易，連續三個營業日達本公司「公布注意交易資訊」標準。\n２處置期間：自民國一百十五年十一月二十五日起至一百十五年十二月一日﹝五個營業日，如遇：ａ有價證券最後交易日在處置期間，僅處置至最後交易日，ｂ有價證券停止買賣、全日暫停交易則順延執行，ｃ開休市日變動則調整處置迄日〕。\n３處置措施：\nａ以人工管制之撮合終端機執行撮合作業（約每二分鐘撮合一次）。\nｂ投資人每日委託買賣該有價證券數量單筆達十交易單位或多筆累積達三十交易單位以上時，應就其當日已委託之買賣，向該投資人收取全部之買進價金或賣出證券。\nｃ信用交易部分，應收足融資自備款或融券保證金。有關信用交易了結部分，則依相關規定辦理。\n",
-          "code": "3443",
-          "name": "創意",
-          "market": "TWSE",
-          "source": "twse_disposal",
-          "sourceUrl": "https://openapi.twse.com.tw/v1/announcement/punish",
-          "id": "c0c121554529ec8b09eadd0424957520ddddfd52db2a87d573a8d900191dd2a0",
-          "payloadFirstSeenAt": "2026-12-01T06:38:55.167304+00:00",
-          "sourceFresh": true,
-          "phase": "announced_period"
-        }
-      ],
+      "assessment": "unknown",
+      "flags": [],
+      "events": [],
       "issues": [
         "證交所注意公告：尚未取得今日注意公告，不能判定今日沒有注意股票"
       ],
@@ -8809,20 +8789,20 @@
           "source": "tpex_halt",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_spendi_history",
           "id": "1a302c234d98f99427382bb0ac6257d8d72bce731d01f327d27bed5f84c1cc66",
-          "payloadFirstSeenAt": "2026-12-01T06:38:56.354547+00:00",
+          "payloadFirstSeenAt": "2026-12-03T06:36:27.981924+00:00",
           "sourceFresh": true
         },
         {
           "kind": "attention",
-          "announcedDate": "2026-11-30",
-          "detail": "當日本益比為108.84、股價淨值比為23.84且為其所屬產業類別股價淨值比之5.4倍、當日週轉率達6.34%、元大證券公司當日買進該有價證券之成交金額達21.82億元，且占當日該有價證券之總成交金額31.52%(第六款)最近六個營業日(含當日)起迄兩個營業日之最後成交價價差達新臺幣365元(第十一款)",
+          "announcedDate": "2026-12-02",
+          "detail": "當日本益比為109.51、股價淨值比為23.99且為其所屬產業類別股價淨值比之5.23倍、當日週轉率達6.41%(第六款)",
           "code": "3491",
           "name": "昇達科",
           "market": "TPEX",
           "source": "tpex_attention",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
-          "id": "e5a94c3c8dd1c7cade1195aaebbe5f4a6450cc39bc9ba65b8c7deab95ee18f3b",
-          "payloadFirstSeenAt": "2026-12-01T06:38:56.119603+00:00",
+          "id": "2f82f17a9745a98cb52e5bf33789ad85aebadcd6d1cee74f96ecde826ca270e7",
+          "payloadFirstSeenAt": "2026-12-03T06:36:27.740381+00:00",
           "sourceFresh": true
         }
       ],
@@ -9076,28 +9056,9 @@
     },
     "3532": {
       "fetchHealthy": true,
-      "assessment": "review_required",
-      "flags": [
-        "disposal"
-      ],
-      "events": [
-        {
-          "kind": "disposal",
-          "announcedDate": "2026-11-25",
-          "startDate": "2026-11-26",
-          "endDate": "2026-12-02",
-          "detail": "１處置原因：該有價證券之交易，連續三個營業日達本公司「公布注意交易資訊」標準，且該股票於最近三十個營業日內曾發布處置交易資訊。\n２處置期間：自民國一百十五年十一月二十六日起至一百十五年十二月二日﹝五個營業日，如遇：ａ有價證券最後交易日在處置期間，僅處置至最後交易日，ｂ有價證券停止買賣、全日暫停交易則順延執行，ｃ開休市日變動則調整處置迄日〕。\n３處置措施：\nａ以人工管制之撮合終端機執行撮合作業（約每二分鐘撮合一次）。\nｂ所有投資人每日委託買賣該有價證券時，應就其當日已委託之買賣，向該投資人收取全部之買進價金或賣出證券。\nｃ信用交易部分，應收足融資自備款或融券保證金。有關信用交易了結部分，則依相關規定辦理。\n",
-          "code": "3532",
-          "name": "台勝科",
-          "market": "TWSE",
-          "source": "twse_disposal",
-          "sourceUrl": "https://openapi.twse.com.tw/v1/announcement/punish",
-          "id": "fc3dceebf9b7f342c661b9b8f50d40ae0787444f4b4bd06c26895ef7a7780064",
-          "payloadFirstSeenAt": "2026-12-01T06:38:55.167304+00:00",
-          "sourceFresh": true,
-          "phase": "announced_period"
-        }
-      ],
+      "assessment": "unknown",
+      "flags": [],
+      "events": [],
       "issues": [
         "證交所注意公告：尚未取得今日注意公告，不能判定今日沒有注意股票"
       ],
@@ -9396,7 +9357,7 @@
           "source": "tpex_halt",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_spendi_history",
           "id": "780e685ac2fc9aeb67bd5fcdca7a897bc3c96acaa089c5f28854d5e359577b37",
-          "payloadFirstSeenAt": "2026-12-01T06:38:56.354547+00:00",
+          "payloadFirstSeenAt": "2026-12-03T06:36:27.981924+00:00",
           "sourceFresh": true
         }
       ],
@@ -9441,28 +9402,9 @@
     },
     "3593": {
       "fetchHealthy": true,
-      "assessment": "review_required",
-      "flags": [
-        "disposal"
-      ],
-      "events": [
-        {
-          "kind": "disposal",
-          "announcedDate": "2026-11-25",
-          "startDate": "2026-11-26",
-          "endDate": "2026-12-02",
-          "detail": "１處置原因：該有價證券之交易，連續三個營業日達本公司「公布注意交易資訊」標準。\n２處置期間：自民國一百十五年十一月二十六日起至一百十五年十二月二日﹝五個營業日，如遇：ａ有價證券最後交易日在處置期間，僅處置至最後交易日，ｂ有價證券停止買賣、全日暫停交易則順延執行，ｃ開休市日變動則調整處置迄日〕。\n３處置措施：\nａ因該有價證券係變更交易方法且採行分盤集合競價，爰以人工管制之撮合終端機執行撮合作業（約每四十五分鐘撮合一次）\nｂ變更交易方法有價證券，證券經紀商向投資人預收款券須同時合下列規定：\nｉ臺灣證券交易所股份有限公司變更交易方法有價證券交易作業辦法第三條。\nii臺灣證券交易所股份有限公司公布或通知注意交易資訊暨處置作業要點第六條第二項。\n",
-          "code": "3593",
-          "name": "力銘",
-          "market": "TWSE",
-          "source": "twse_disposal",
-          "sourceUrl": "https://openapi.twse.com.tw/v1/announcement/punish",
-          "id": "69ccab6d9fc058482df7bb65a6967596b96d514eb0360f502f8388ce8cefbb75",
-          "payloadFirstSeenAt": "2026-12-01T06:38:55.167304+00:00",
-          "sourceFresh": true,
-          "phase": "announced_period"
-        }
-      ],
+      "assessment": "unknown",
+      "flags": [],
+      "events": [],
       "issues": [
         "證交所注意公告：尚未取得今日注意公告，不能判定今日沒有注意股票"
       ],
@@ -9592,25 +9534,9 @@
     },
     "3624": {
       "fetchHealthy": true,
-      "assessment": "review_required",
-      "flags": [
-        "recent_attention"
-      ],
-      "events": [
-        {
-          "kind": "attention",
-          "announcedDate": "2026-11-30",
-          "detail": "最近六個營業日(自當日之前一個營業日起)之當日沖銷成交量占總成交量比率達68.2%，當日之前一個營業日當日沖銷成交量占總成交量達76.19%（第十三款)",
-          "code": "3624",
-          "name": "光頡",
-          "market": "TPEX",
-          "source": "tpex_attention",
-          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
-          "id": "3c28f423ff2b6c0c2bf2e2b7472471d4121830dcc2545a4b98035a6964e6c649",
-          "payloadFirstSeenAt": "2026-12-01T06:38:56.119603+00:00",
-          "sourceFresh": true
-        }
-      ],
+      "assessment": "unknown",
+      "flags": [],
+      "events": [],
       "issues": [
         "櫃買中心注意公告：尚未取得今日注意公告，不能判定今日沒有注意股票"
       ],
@@ -9718,9 +9644,28 @@
     },
     "3653": {
       "fetchHealthy": true,
-      "assessment": "unknown",
-      "flags": [],
-      "events": [],
+      "assessment": "review_required",
+      "flags": [
+        "disposal"
+      ],
+      "events": [
+        {
+          "kind": "disposal",
+          "announcedDate": "2026-12-02",
+          "startDate": "2026-12-03",
+          "endDate": "2026-12-09",
+          "detail": "１處置原因：該有價證券之交易，連續三個營業日達本公司「公布注意交易資訊」標準，且該股票於最近三十個營業日內曾發布處置交易資訊。\n２處置期間：自民國一百十五年十二月三日起至一百十五年十二月九日﹝五個營業日，如遇：ａ有價證券最後交易日在處置期間，僅處置至最後交易日，ｂ有價證券停止買賣、全日暫停交易則順延執行，ｃ開休市日變動則調整處置迄日〕。\n３處置措施：\nａ以人工管制之撮合終端機執行撮合作業（約每二分鐘撮合一次）。\nｂ所有投資人每日委託買賣該有價證券時，應就其當日已委託之買賣，向該投資人收取全部之買進價金或賣出證券。\nｃ信用交易部分，應收足融資自備款或融券保證金。有關信用交易了結部分，則依相關規定辦理。\n",
+          "code": "3653",
+          "name": "健策",
+          "market": "TWSE",
+          "source": "twse_disposal",
+          "sourceUrl": "https://openapi.twse.com.tw/v1/announcement/punish",
+          "id": "cf17ca9fbd88d4f84bcb8a03ec97189225ff523703a5e36a89436e671426f310",
+          "payloadFirstSeenAt": "2026-12-03T06:36:26.853723+00:00",
+          "sourceFresh": true,
+          "phase": "announced_period"
+        }
+      ],
       "issues": [
         "證交所注意公告：尚未取得今日注意公告，不能判定今日沒有注意股票"
       ],
@@ -9907,21 +9852,38 @@
       "fetchHealthy": true,
       "assessment": "review_required",
       "flags": [
+        "disposal",
         "recent_attention"
       ],
       "events": [
         {
           "kind": "attention",
-          "announcedDate": "2026-11-30",
-          "detail": "最近六個營業日(含當日)累積之最後成交價漲幅達40.76%(第一款)當日週轉率達5.76%(第四款)元大證券公司當日受託買進該有價證券之成交量占當日該有價證券總成交量之比率為41.47%(第五款)",
+          "announcedDate": "2026-12-02",
+          "detail": "最近六個營業日(含當日)累積之最後成交價漲幅達34.17%(第一款)當日週轉率達5.63%(第四款)",
           "code": "3691",
           "name": "碩禾",
           "market": "TPEX",
           "source": "tpex_attention",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
-          "id": "902e5ac8380cdc38dcdee90c748a8c5e2e976aae8bee61fa4462e38bdb7cf49a",
-          "payloadFirstSeenAt": "2026-12-01T06:38:56.119603+00:00",
+          "id": "610db0c3d9c9b8b33fc2b9ffe6b5eba2b953f354932922313a63388a78081adf",
+          "payloadFirstSeenAt": "2026-12-03T06:36:27.740381+00:00",
           "sourceFresh": true
+        },
+        {
+          "kind": "disposal",
+          "announcedDate": "2026-12-02",
+          "startDate": "2026-12-03",
+          "endDate": "2026-12-09",
+          "detail": "* 公布日期：115/12/02* 證券代號：3691* 證券名稱：碩禾電子材料股份有限公司* 處置原因：連續3個營業日達本中心「公布注意交易資訊」標準，且最近30個營業日內曾發布處置。* 處置起訖期間：自115年12月3日起5個營業日(115年12月3日至115年12月9日)，如遇：(1)有價證券最後交易日在處置期間，僅處置至其最後交易日；(2)休市、有價證券停止買賣、全日暫停交易，則順延執行。* 處置措施：(1)以人工管制之撮合終端機執行撮合作業(約每2分鐘撮合一次)；(2)證券商應就投資人每日已委託買賣該有價證券，向該投資人收取全部之買進價金或賣出證券；(3)信用交易部分，則收足融資自備款或融券保證金。但信用交易了結及違約專戶委託買賣該有價證券時，不在此限。",
+          "code": "3691",
+          "name": "碩禾",
+          "market": "TPEX",
+          "source": "tpex_disposal",
+          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_disposal_information",
+          "id": "4e0e3ce8e9a8310adc0b9170e950482b7bbc554b9eaf1937250daf9c3090a7e7",
+          "payloadFirstSeenAt": "2026-12-03T06:36:27.425841+00:00",
+          "sourceFresh": true,
+          "phase": "announced_period"
         }
       ],
       "issues": [
@@ -9932,28 +9894,9 @@
     },
     "3693": {
       "fetchHealthy": true,
-      "assessment": "review_required",
-      "flags": [
-        "disposal"
-      ],
-      "events": [
-        {
-          "kind": "disposal",
-          "announcedDate": "2026-11-24",
-          "startDate": "2026-11-25",
-          "endDate": "2026-12-01",
-          "detail": "* 公布日期：115/11/24* 證券代號：3693* 證券名稱：營邦企業股份有限公司* 處置原因：連續3個營業日達本中心「公布注意交易資訊」標準。* 處置起訖期間：自115年11月25日起5個營業日(115年11月25日至115年12月1日)，如遇：(1)有價證券最後交易日在處置期間，僅處置至其最後交易日；(2)休市、有價證券停止買賣、全日暫停交易，則順延執行。* 處置措施：(1)以人工管制之撮合終端機執行撮合作業(約每2分鐘撮合一次)；(2)證券商應就投資人每日已委託買賣該有價證券之數量單筆達10交易單位或多筆累積達30交易單位以上時，向該投資人收取全部之買進價金或賣出證券；(3)信用交易部分，則收足融資自備款或融券保證金。但信用交易了結及違約專戶委託買賣該有價證券時，不在此限。",
-          "code": "3693",
-          "name": "營邦",
-          "market": "TPEX",
-          "source": "tpex_disposal",
-          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_disposal_information",
-          "id": "188ae35e649d375b047dc56399c59d6534850008b6a8cb871f62710842d6c303",
-          "payloadFirstSeenAt": "2026-12-01T06:38:55.876540+00:00",
-          "sourceFresh": true,
-          "phase": "announced_period"
-        }
-      ],
+      "assessment": "unknown",
+      "flags": [],
+      "events": [],
       "issues": [
         "櫃買中心注意公告：尚未取得今日注意公告，不能判定今日沒有注意股票"
       ],
@@ -10362,7 +10305,7 @@
           "source": "tpex_halt",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_spendi_history",
           "id": "cb422b126d12c9fc5b000f08188501b460fa6219aa1501747e6ca8482029b14a",
-          "payloadFirstSeenAt": "2026-12-01T06:38:56.354547+00:00",
+          "payloadFirstSeenAt": "2026-12-03T06:36:27.981924+00:00",
           "sourceFresh": true
         }
       ],
@@ -10664,7 +10607,7 @@
           "source": "tpex_halt",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_spendi_history",
           "id": "55c1080e4c753c73a53c9c606c3d44130e406da73896987db0d8ae6e9aaada56",
-          "payloadFirstSeenAt": "2026-12-01T06:38:56.354547+00:00",
+          "payloadFirstSeenAt": "2026-12-03T06:36:27.981924+00:00",
           "sourceFresh": true
         }
       ],
@@ -10753,25 +10696,9 @@
     },
     "4198": {
       "fetchHealthy": true,
-      "assessment": "review_required",
-      "flags": [
-        "recent_attention"
-      ],
-      "events": [
-        {
-          "kind": "attention",
-          "announcedDate": "2026-11-30",
-          "detail": "最近六個營業日(含當日)之日平均成交量較最近六十個營業日日平均成交量放大為6.93倍，當日成交量較最近六十個營業日之日平均成交量放大為9.14倍(第九款)",
-          "code": "4198",
-          "name": "欣大健康",
-          "market": "TPEX",
-          "source": "tpex_attention",
-          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
-          "id": "825f032503bef6d2c40b0316203c76e9143ce039fdeadc92ec13e38140de06ee",
-          "payloadFirstSeenAt": "2026-12-01T06:38:56.119603+00:00",
-          "sourceFresh": true
-        }
-      ],
+      "assessment": "unknown",
+      "flags": [],
+      "events": [],
       "issues": [
         "櫃買中心注意公告：尚未取得今日注意公告，不能判定今日沒有注意股票"
       ],
@@ -10817,7 +10744,7 @@
           "source": "tpex_halt",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_spendi_history",
           "id": "5e135a28887d8d5b7d337ea2802fa8bf66494e0326eeb0a83508cf4a3510655a",
-          "payloadFirstSeenAt": "2026-12-01T06:38:56.354547+00:00",
+          "payloadFirstSeenAt": "2026-12-03T06:36:27.981924+00:00",
           "sourceFresh": true
         }
       ],
@@ -11192,9 +11119,25 @@
     },
     "4533": {
       "fetchHealthy": true,
-      "assessment": "unknown",
-      "flags": [],
-      "events": [],
+      "assessment": "review_required",
+      "flags": [
+        "recent_attention"
+      ],
+      "events": [
+        {
+          "kind": "attention",
+          "announcedDate": "2026-12-02",
+          "detail": "最近六個營業日(含當日)累積之最後成交價漲幅達31.21%(第一款)當日週轉率達7.58%(第四款)",
+          "code": "4533",
+          "name": "協易機",
+          "market": "TPEX",
+          "source": "tpex_attention",
+          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
+          "id": "5f9b1a741e8166ac8c9e4aa32d397dc0b2c7988f395be4ba8bf0bf3b213bdb54",
+          "payloadFirstSeenAt": "2026-12-03T06:36:27.740381+00:00",
+          "sourceFresh": true
+        }
+      ],
       "issues": [
         "櫃買中心注意公告：尚未取得今日注意公告，不能判定今日沒有注意股票"
       ],
@@ -11522,28 +11465,9 @@
     },
     "4577": {
       "fetchHealthy": true,
-      "assessment": "review_required",
-      "flags": [
-        "disposal"
-      ],
-      "events": [
-        {
-          "kind": "disposal",
-          "announcedDate": "2026-11-25",
-          "startDate": "2026-11-26",
-          "endDate": "2026-12-02",
-          "detail": "* 公布日期：115/11/25* 證券代號：4577* 證券名稱：達航科技股份有限公司* 處置原因：連續3個營業日達本中心「公布注意交易資訊」標準，且最近30個營業日內曾發布處置。* 處置起訖期間：自115年11月26日起5個營業日(115年11月26日至115年12月2日)，如遇：(1)有價證券最後交易日在處置期間，僅處置至其最後交易日；(2)休市、有價證券停止買賣、全日暫停交易，則順延執行。* 處置措施：(1)以人工管制之撮合終端機執行撮合作業(約每2分鐘撮合一次)；(2)證券商應就投資人每日已委託買賣該有價證券，向該投資人收取全部之買進價金或賣出證券；(3)信用交易部分，則收足融資自備款或融券保證金。但信用交易了結及違約專戶委託買賣該有價證券時，不在此限。",
-          "code": "4577",
-          "name": "達航科技",
-          "market": "TPEX",
-          "source": "tpex_disposal",
-          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_disposal_information",
-          "id": "9f8ca2d53d278339c7f8999f25bbdb8d4690803ccd7a312a64e28b2c5d3100ba",
-          "payloadFirstSeenAt": "2026-12-01T06:38:55.876540+00:00",
-          "sourceFresh": true,
-          "phase": "announced_period"
-        }
-      ],
+      "assessment": "unknown",
+      "flags": [],
+      "events": [],
       "issues": [
         "櫃買中心注意公告：尚未取得今日注意公告，不能判定今日沒有注意股票"
       ],
@@ -11706,28 +11630,9 @@
     },
     "4716": {
       "fetchHealthy": true,
-      "assessment": "review_required",
-      "flags": [
-        "disposal"
-      ],
-      "events": [
-        {
-          "kind": "disposal",
-          "announcedDate": "2026-11-24",
-          "startDate": "2026-11-25",
-          "endDate": "2026-12-01",
-          "detail": "* 公布日期：115/11/24* 證券代號：4716* 證券名稱：大立高分子工業股份有限公司* 處置原因：連續3個營業日達本中心「公布注意交易資訊」標準。* 處置起訖期間：自115年11月25日起5個營業日(115年11月25日至115年12月1日)，如遇：(1)有價證券最後交易日在處置期間，僅處置至其最後交易日；(2)休市、有價證券停止買賣、全日暫停交易，則順延執行。* 處置措施：(1)以人工管制之撮合終端機執行撮合作業(約每2分鐘撮合一次)；(2)證券商應就投資人每日已委託買賣該有價證券之數量單筆達10交易單位或多筆累積達30交易單位以上時，向該投資人收取全部之買進價金或賣出證券；(3)信用交易部分，則收足融資自備款或融券保證金。但信用交易了結及違約專戶委託買賣該有價證券時，不在此限。",
-          "code": "4716",
-          "name": "大立",
-          "market": "TPEX",
-          "source": "tpex_disposal",
-          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_disposal_information",
-          "id": "f80391d420ba36af7fe4840a16bfb18841284c3373951fadd6ce8b126024d716",
-          "payloadFirstSeenAt": "2026-12-01T06:38:55.876540+00:00",
-          "sourceFresh": true,
-          "phase": "announced_period"
-        }
-      ],
+      "assessment": "unknown",
+      "flags": [],
+      "events": [],
       "issues": [
         "櫃買中心注意公告：尚未取得今日注意公告，不能判定今日沒有注意股票"
       ],
@@ -12132,9 +12037,25 @@
     },
     "4909": {
       "fetchHealthy": true,
-      "assessment": "unknown",
-      "flags": [],
-      "events": [],
+      "assessment": "review_required",
+      "flags": [
+        "recent_attention"
+      ],
+      "events": [
+        {
+          "kind": "attention",
+          "announcedDate": "2026-12-02",
+          "detail": "最近六個營業日(含當日)累積之最後成交價漲幅達27.74%，富邦證券公司當日受託買進該有價證券之成交量占當日該有價證券總成交量之比率為49.33%(第五款)",
+          "code": "4909",
+          "name": "新復興",
+          "market": "TPEX",
+          "source": "tpex_attention",
+          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
+          "id": "556f9691ef3e8a9cecf4d76b9cdca9af3fa67a9c06983e83bfe5ad54b18aef4f",
+          "payloadFirstSeenAt": "2026-12-03T06:36:27.740381+00:00",
+          "sourceFresh": true
+        }
+      ],
       "issues": [
         "櫃買中心注意公告：尚未取得今日注意公告，不能判定今日沒有注意股票"
       ],
@@ -12655,7 +12576,7 @@
           "source": "tpex_disposal",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_disposal_information",
           "id": "248bd3c7be2944a52a9fd4653ec710df6e62e9f7003f9726a3ddccdda0868821",
-          "payloadFirstSeenAt": "2026-12-01T06:38:55.876540+00:00",
+          "payloadFirstSeenAt": "2026-12-03T06:36:27.425841+00:00",
           "sourceFresh": true,
           "phase": "announced_period"
         }
@@ -12991,7 +12912,7 @@
           "source": "tpex_halt",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_spendi_history",
           "id": "c2fbfbe92cf1540701594e7ba4197c4c8260d53c8c695bea0323b16312ef3ff3",
-          "payloadFirstSeenAt": "2026-12-01T06:38:56.354547+00:00",
+          "payloadFirstSeenAt": "2026-12-03T06:36:27.981924+00:00",
           "sourceFresh": true
         }
       ],
@@ -13238,7 +13159,7 @@
           "source": "tpex_halt",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_spendi_history",
           "id": "3f2903d3ecb545af1a1c4ca94219ff7bb49662fedf29968f99f4249e171af2c4",
-          "payloadFirstSeenAt": "2026-12-01T06:38:56.354547+00:00",
+          "payloadFirstSeenAt": "2026-12-03T06:36:27.981924+00:00",
           "sourceFresh": true
         }
       ],
@@ -13349,25 +13270,9 @@
     },
     "5351": {
       "fetchHealthy": true,
-      "assessment": "review_required",
-      "flags": [
-        "recent_attention"
-      ],
-      "events": [
-        {
-          "kind": "attention",
-          "announcedDate": "2026-11-30",
-          "detail": "最近六個營業日(自當日之前一個營業日起)之當日沖銷成交量占總成交量比率達60.68%，當日之前一個營業日當日沖銷成交量占總成交量達68.33%（第十三款)",
-          "code": "5351",
-          "name": "鈺創",
-          "market": "TPEX",
-          "source": "tpex_attention",
-          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
-          "id": "33601fe664d47b6feb53dd5461b7cb4a5fa1ffe74252b02fedd56ef880e0bd72",
-          "payloadFirstSeenAt": "2026-12-01T06:38:56.119603+00:00",
-          "sourceFresh": true
-        }
-      ],
+      "assessment": "unknown",
+      "flags": [],
+      "events": [],
       "issues": [
         "櫃買中心注意公告：尚未取得今日注意公告，不能判定今日沒有注意股票"
       ],
@@ -13607,9 +13512,25 @@
     },
     "5457": {
       "fetchHealthy": true,
-      "assessment": "unknown",
-      "flags": [],
-      "events": [],
+      "assessment": "review_required",
+      "flags": [
+        "recent_attention"
+      ],
+      "events": [
+        {
+          "kind": "attention",
+          "announcedDate": "2026-12-02",
+          "detail": "最近六個營業日(自當日之前一個營業日起)之當日沖銷成交量占總成交量比率達60.94%，當日之前一個營業日當日沖銷成交量占總成交量達61.66%（第十三款)",
+          "code": "5457",
+          "name": "宣德",
+          "market": "TPEX",
+          "source": "tpex_attention",
+          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
+          "id": "e2d03526501047b5da1b206b542c324567d3a5c6ddf152b0f0b193e0ba02029e",
+          "payloadFirstSeenAt": "2026-12-03T06:36:27.740381+00:00",
+          "sourceFresh": true
+        }
+      ],
       "issues": [
         "櫃買中心注意公告：尚未取得今日注意公告，不能判定今日沒有注意股票"
       ],
@@ -14718,9 +14639,25 @@
     },
     "6140": {
       "fetchHealthy": true,
-      "assessment": "unknown",
-      "flags": [],
-      "events": [],
+      "assessment": "review_required",
+      "flags": [
+        "recent_attention"
+      ],
+      "events": [
+        {
+          "kind": "attention",
+          "announcedDate": "2026-12-02",
+          "detail": "最近六個營業日(含當日)累積之最後成交價漲幅達27.18%，當日之成交量較最近六十個營業日日平均成交量放大6.86倍(第三款)當日週轉率達23.54%(第四款)",
+          "code": "6140",
+          "name": "訊達",
+          "market": "TPEX",
+          "source": "tpex_attention",
+          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
+          "id": "76d038ff026babc51fa315e55b7c97b837f4404e27f10c9ed2f3bd8343a52592",
+          "payloadFirstSeenAt": "2026-12-03T06:36:27.740381+00:00",
+          "sourceFresh": true
+        }
+      ],
       "issues": [
         "櫃買中心注意公告：尚未取得今日注意公告，不能判定今日沒有注意股票"
       ],
@@ -15180,25 +15117,9 @@
     },
     "6190": {
       "fetchHealthy": true,
-      "assessment": "review_required",
-      "flags": [
-        "recent_attention"
-      ],
-      "events": [
-        {
-          "kind": "attention",
-          "announcedDate": "2026-11-30",
-          "detail": "最近六個營業日(含當日)累積之最後成交價漲幅達33.31%(第一款)當日之成交量較最近六十個營業日日平均成交量放大7.15倍(第三款)當日週轉率達11.67%(第四款)",
-          "code": "6190",
-          "name": "萬泰科",
-          "market": "TPEX",
-          "source": "tpex_attention",
-          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
-          "id": "a485aecd38bd41ecf508959d7c78a38aca4167fbe89a61a677eba4b2e0df644e",
-          "payloadFirstSeenAt": "2026-12-01T06:38:56.119603+00:00",
-          "sourceFresh": true
-        }
-      ],
+      "assessment": "unknown",
+      "flags": [],
+      "events": [],
       "issues": [
         "櫃買中心注意公告：尚未取得今日注意公告，不能判定今日沒有注意股票"
       ],
@@ -15548,9 +15469,28 @@
     },
     "6225": {
       "fetchHealthy": true,
-      "assessment": "unknown",
-      "flags": [],
-      "events": [],
+      "assessment": "review_required",
+      "flags": [
+        "disposal"
+      ],
+      "events": [
+        {
+          "kind": "disposal",
+          "announcedDate": "2026-12-01",
+          "startDate": "2026-12-02",
+          "endDate": "2026-12-08",
+          "detail": "１處置原因：該有價證券之交易，最近十個營業日內已有六個營業日達本公司「公布注意交易資訊」標準。\n２處置期間：自民國一百十五年十二月二日起至一百十五年十二月八日﹝五個營業日，如遇：ａ有價證券最後交易日在處置期間，僅處置至最後交易日，ｂ有價證券停止買賣、全日暫停交易則順延執行，ｃ開休市日變動則調整處置迄日〕。\n３處置措施：\nａ該有價證券係變更交易方法為全額交割者，以人工管制之撮合終端機執行撮合作業（約每十分鐘撮合一次）\nｂ變更交易方法有價證券，證券經紀商向投資人預收款券須同時合下列規定：\nｉ臺灣證券交易所股份有限公司變更交易方法有價證券交易作業辦法第三條。\nii臺灣證券交易所股份有限公司公布或通知注意交易資訊暨處置作業要點第六條第二項。\n",
+          "code": "6225",
+          "name": "天瀚",
+          "market": "TWSE",
+          "source": "twse_disposal",
+          "sourceUrl": "https://openapi.twse.com.tw/v1/announcement/punish",
+          "id": "91463e525fd7bb96640d09c4fedad2ec189912b6089b0cc88e264a36375a1b4c",
+          "payloadFirstSeenAt": "2026-12-03T06:36:26.853723+00:00",
+          "sourceFresh": true,
+          "phase": "announced_period"
+        }
+      ],
       "issues": [
         "證交所注意公告：尚未取得今日注意公告，不能判定今日沒有注意股票"
       ],
@@ -16318,28 +16258,9 @@
     },
     "6456": {
       "fetchHealthy": true,
-      "assessment": "review_required",
-      "flags": [
-        "disposal"
-      ],
-      "events": [
-        {
-          "kind": "disposal",
-          "announcedDate": "2026-11-24",
-          "startDate": "2026-11-25",
-          "endDate": "2026-12-01",
-          "detail": "１處置原因：該有價證券之交易，連續三個營業日達本公司「公布注意交易資訊」標準。\n２處置期間：自民國一百十五年十一月二十五日起至一百十五年十二月一日﹝五個營業日，如遇：ａ有價證券最後交易日在處置期間，僅處置至最後交易日，ｂ有價證券停止買賣、全日暫停交易則順延執行，ｃ開休市日變動則調整處置迄日〕。\n３處置措施：\nａ以人工管制之撮合終端機執行撮合作業（約每二分鐘撮合一次）。\nｂ投資人每日委託買賣該有價證券數量單筆達十交易單位或多筆累積達三十交易單位以上時，應就其當日已委託之買賣，向該投資人收取全部之買進價金或賣出證券。\nｃ信用交易部分，應收足融資自備款或融券保證金。有關信用交易了結部分，則依相關規定辦理。\n",
-          "code": "6456",
-          "name": "GIS-KY",
-          "market": "TWSE",
-          "source": "twse_disposal",
-          "sourceUrl": "https://openapi.twse.com.tw/v1/announcement/punish",
-          "id": "c9e3eb471d1d26a54199508e7b0f6517fa3ee22064306831ae039b61fa52c3e1",
-          "payloadFirstSeenAt": "2026-12-01T06:38:55.167304+00:00",
-          "sourceFresh": true,
-          "phase": "announced_period"
-        }
-      ],
+      "assessment": "unknown",
+      "flags": [],
+      "events": [],
       "issues": [
         "證交所注意公告：尚未取得今日注意公告，不能判定今日沒有注意股票"
       ],
@@ -16451,7 +16372,7 @@
           "source": "tpex_halt",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_spendi_history",
           "id": "95d8e9b4482d0ea8014e54b745701842384c763173cb67c19dc1e6b79f3ad9dc",
-          "payloadFirstSeenAt": "2026-12-01T06:38:56.354547+00:00",
+          "payloadFirstSeenAt": "2026-12-03T06:36:27.981924+00:00",
           "sourceFresh": true
         }
       ],
@@ -17706,28 +17627,9 @@
     },
     "6697": {
       "fetchHealthy": true,
-      "assessment": "review_required",
-      "flags": [
-        "disposal"
-      ],
-      "events": [
-        {
-          "kind": "disposal",
-          "announcedDate": "2026-11-25",
-          "startDate": "2026-11-26",
-          "endDate": "2026-12-02",
-          "detail": "* 公布日期：115/11/25* 證券代號：6697* 證券名稱：東捷資訊服務股份有限公司* 處置原因：連續3個營業日達本中心「公布注意交易資訊」標準，且最近30個營業日內曾發布處置。* 處置起訖期間：自115年11月26日起5個營業日(115年11月26日至115年12月2日)，如遇：(1)有價證券最後交易日在處置期間，僅處置至其最後交易日；(2)休市、有價證券停止買賣、全日暫停交易，則順延執行。* 處置措施：(1)以人工管制之撮合終端機執行撮合作業(約每2分鐘撮合一次)；(2)證券商應就投資人每日已委託買賣該有價證券，向該投資人收取全部之買進價金或賣出證券；(3)信用交易部分，則收足融資自備款或融券保證金。但信用交易了結及違約專戶委託買賣該有價證券時，不在此限。",
-          "code": "6697",
-          "name": "東捷資訊",
-          "market": "TPEX",
-          "source": "tpex_disposal",
-          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_disposal_information",
-          "id": "95ab47bebc23489b24c22031bec0e1d78a62f7489592a5b10347badb1fc40457",
-          "payloadFirstSeenAt": "2026-12-01T06:38:55.876540+00:00",
-          "sourceFresh": true,
-          "phase": "announced_period"
-        }
-      ],
+      "assessment": "unknown",
+      "flags": [],
+      "events": [],
       "issues": [
         "櫃買中心注意公告：尚未取得今日注意公告，不能判定今日沒有注意股票"
       ],
@@ -18561,9 +18463,25 @@
     },
     "6870": {
       "fetchHealthy": true,
-      "assessment": "unknown",
-      "flags": [],
-      "events": [],
+      "assessment": "review_required",
+      "flags": [
+        "recent_attention"
+      ],
+      "events": [
+        {
+          "kind": "attention",
+          "announcedDate": "2026-12-02",
+          "detail": "最近六個營業日(含當日)累積之最後成交價漲幅達42.51%(第一款)統一證券公司當日受託賣出該有價證券之成交量占當日該有價證券總成交量之比率為35.27%(第五款)",
+          "code": "6870",
+          "name": "騰雲",
+          "market": "TPEX",
+          "source": "tpex_attention",
+          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
+          "id": "13983556392721e929d3f828d07dfd2a7fb4280525ae765e2e1515f905cb181c",
+          "payloadFirstSeenAt": "2026-12-03T06:36:27.740381+00:00",
+          "sourceFresh": true
+        }
+      ],
       "issues": [
         "櫃買中心注意公告：尚未取得今日注意公告，不能判定今日沒有注意股票"
       ],
@@ -19496,9 +19414,25 @@
     },
     "7717": {
       "fetchHealthy": true,
-      "assessment": "unknown",
-      "flags": [],
-      "events": [],
+      "assessment": "review_required",
+      "flags": [
+        "recent_attention"
+      ],
+      "events": [
+        {
+          "kind": "attention",
+          "announcedDate": "2026-12-02",
+          "detail": "最近六個營業日(含當日)累積之最後成交價漲幅達32.15%(第一款)當日週轉率達13.17%(第四款)當日本益比為84.62、股價淨值比為15.43且為其所屬產業類別股價淨值比之3.36倍、星洲瑞銀證券公司當日買進該有價證券之成交金額達2.35億元，且占當日該有價證券之總成交金額10.06%、美商高盛亞證券公司當日買進該有價證券之成交金額達2.43億元，且占當日該有價證券之總成交金額10.4%、單一投資人當日買進該有價證券之成交金額達2.43億元，且占當日該有價證券之總成交金額10.4%(第六款)",
+          "code": "7717",
+          "name": "萊德光電-KY",
+          "market": "TPEX",
+          "source": "tpex_attention",
+          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
+          "id": "cd4381ab0576c4bc875600a031d53470f37dd53c3373dad3c748728dd99bcf1f",
+          "payloadFirstSeenAt": "2026-12-03T06:36:27.740381+00:00",
+          "sourceFresh": true
+        }
+      ],
       "issues": [
         "櫃買中心注意公告：尚未取得今日注意公告，不能判定今日沒有注意股票"
       ],
@@ -19584,25 +19518,9 @@
     },
     "7734": {
       "fetchHealthy": true,
-      "assessment": "review_required",
-      "flags": [
-        "recent_attention"
-      ],
-      "events": [
-        {
-          "kind": "attention",
-          "announcedDate": "2026-11-30",
-          "detail": "最近六個營業日(含當日)起迄兩個營業日之最後成交價價差達新臺幣305元(第十一款)",
-          "code": "7734",
-          "name": "印能科技",
-          "market": "TPEX",
-          "source": "tpex_attention",
-          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
-          "id": "cdf2b388191712964eac22a7cd78758ccca72164d8bccfcae84c11c4fb593ddd",
-          "payloadFirstSeenAt": "2026-12-01T06:38:56.119603+00:00",
-          "sourceFresh": true
-        }
-      ],
+      "assessment": "unknown",
+      "flags": [],
+      "events": [],
       "issues": [
         "櫃買中心注意公告：尚未取得今日注意公告，不能判定今日沒有注意股票"
       ],
@@ -19761,15 +19679,15 @@
       "events": [
         {
           "kind": "attention",
-          "announcedDate": "2026-11-30",
-          "detail": "最近六個營業日(自當日之前一個營業日起)之當日沖銷成交量占總成交量比率達60.29%，當日之前一個營業日當日沖銷成交量占總成交量達73.86%（第十三款)",
+          "announcedDate": "2026-12-02",
+          "detail": "最近六個營業日(含當日)之累積週轉率為88.08%，當日週轉率達22.11%(第十款)",
           "code": "7767",
           "name": "仁大資訊",
           "market": "TPEX",
           "source": "tpex_attention",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
-          "id": "f87de205087b8749f71fdb3f671f03f79315fa7cea8d3380f3a7ec003004b95f",
-          "payloadFirstSeenAt": "2026-12-01T06:38:56.119603+00:00",
+          "id": "b5ffeced24ae3ae64e44421df5e9d2d65b4e91738dcc350f1754b16933d15942",
+          "payloadFirstSeenAt": "2026-12-03T06:36:27.740381+00:00",
           "sourceFresh": true
         }
       ],
@@ -20106,7 +20024,7 @@
           "source": "twse_disposal",
           "sourceUrl": "https://openapi.twse.com.tw/v1/announcement/punish",
           "id": "e6515b75705d122ac9d11b8b1f42958d299cfb6ae7be4c9444a19887ccd6c1c8",
-          "payloadFirstSeenAt": "2026-12-01T06:38:55.167304+00:00",
+          "payloadFirstSeenAt": "2026-12-03T06:36:26.853723+00:00",
           "sourceFresh": true,
           "phase": "announced_period"
         }
@@ -20179,6 +20097,50 @@
       "events": [],
       "issues": [
         "證交所注意公告：尚未取得今日注意公告，不能判定今日沒有注意股票"
+      ],
+      "tradabilityVerified": false,
+      "pointInTimeVerified": false
+    },
+    "7856": {
+      "fetchHealthy": true,
+      "assessment": "review_required",
+      "flags": [
+        "disposal",
+        "recent_attention"
+      ],
+      "events": [
+        {
+          "kind": "disposal",
+          "announcedDate": "2026-11-26",
+          "startDate": "2026-11-27",
+          "endDate": "2026-12-03",
+          "detail": "* 公布日期：115/11/26* 證券代號：7856* 證券名稱：漢民測試系統股份有限公司* 處置原因：連續3個營業日達本中心「公布注意交易資訊」標準，且最近30個營業日內曾發布處置。* 處置起訖期間：自115年11月27日起5個營業日(115年11月27日至115年12月3日)，如遇：(1)有價證券最後交易日在處置期間，僅處置至其最後交易日；(2)休市、有價證券停止買賣、全日暫停交易，則順延執行。* 處置措施：(1)以人工管制之撮合終端機執行撮合作業(約每2分鐘撮合一次)；(2)證券商應就投資人每日已委託買賣該有價證券，向該投資人收取全部之買進價金或賣出證券。但違約專戶委託買賣該有價證券時，不在此限。",
+          "code": "7856",
+          "name": "漢測",
+          "market": "TPEX",
+          "source": "tpex_disposal",
+          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_disposal_information",
+          "id": "d6caa046e51bf26489d7c90f7a795e9e63180ec68675127531ef68745e365afe",
+          "payloadFirstSeenAt": "2026-12-03T06:36:27.425841+00:00",
+          "sourceFresh": true,
+          "phase": "announced_period"
+        },
+        {
+          "kind": "attention",
+          "announcedDate": "2026-12-02",
+          "detail": "最近六個營業日(含當日)起迄兩個營業日之最後成交價價差達新臺幣315元(第十一款)",
+          "code": "7856",
+          "name": "漢測",
+          "market": "TPEX",
+          "source": "tpex_attention",
+          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
+          "id": "40183394b8fed3c87e6a420e241910b889defddf4faa4cf73fa400c1bd4014dc",
+          "payloadFirstSeenAt": "2026-12-03T06:36:27.740381+00:00",
+          "sourceFresh": true
+        }
+      ],
+      "issues": [
+        "櫃買中心注意公告：尚未取得今日注意公告，不能判定今日沒有注意股票"
       ],
       "tradabilityVerified": false,
       "pointInTimeVerified": false
@@ -20398,7 +20360,7 @@
           "source": "tpex_halt",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_spendi_history",
           "id": "5515f23a4a0055e9022963cef5c6967f4bfa8749f2bd70e122a2be1776f7d032",
-          "payloadFirstSeenAt": "2026-12-01T06:38:56.354547+00:00",
+          "payloadFirstSeenAt": "2026-12-03T06:36:27.981924+00:00",
           "sourceFresh": true
         }
       ],
@@ -20641,14 +20603,12 @@
     },
     "8087": {
       "fetchHealthy": true,
-      "assessment": "review_required",
-      "flags": [
-        "halt_requires_confirmation"
-      ],
+      "assessment": "unknown",
+      "flags": [],
       "events": [
         {
-          "kind": "halt",
-          "effectiveDate": "2026-12-01",
+          "kind": "resume",
+          "effectiveDate": "2026-12-02",
           "effectiveTime": "08:00:00",
           "announcedDate": null,
           "detail": "",
@@ -20657,8 +20617,8 @@
           "market": "TPEX",
           "source": "tpex_halt",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_spendi_history",
-          "id": "daa4e5aca7e9bf6695351be93f8474730a939fe5f9f290a0903ee72545a0877d",
-          "payloadFirstSeenAt": "2026-12-01T06:38:56.354547+00:00",
+          "id": "6cfb5d7d40bfa4765afd13afe61bbd4236fd727675751afb2ca3c5a984c4d061",
+          "payloadFirstSeenAt": "2026-12-03T06:36:27.981924+00:00",
           "sourceFresh": true
         }
       ],
@@ -21044,9 +21004,25 @@
     },
     "8227": {
       "fetchHealthy": true,
-      "assessment": "unknown",
-      "flags": [],
-      "events": [],
+      "assessment": "review_required",
+      "flags": [
+        "recent_attention"
+      ],
+      "events": [
+        {
+          "kind": "attention",
+          "announcedDate": "2026-12-02",
+          "detail": "最近六個營業日(自當日之前一個營業日起)之當日沖銷成交量占總成交量比率達63.72%，當日之前一個營業日當日沖銷成交量占總成交量達66.09%（第十三款)",
+          "code": "8227",
+          "name": "巨有科技",
+          "market": "TPEX",
+          "source": "tpex_attention",
+          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
+          "id": "cd50775cdfbf305f362370d14fc017e1e7cbefcb8812d31a8f09c79c4f43eab6",
+          "payloadFirstSeenAt": "2026-12-03T06:36:27.740381+00:00",
+          "sourceFresh": true
+        }
+      ],
       "issues": [
         "櫃買中心注意公告：尚未取得今日注意公告，不能判定今日沒有注意股票"
       ],
@@ -21444,7 +21420,7 @@
           "source": "tpex_halt",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_spendi_history",
           "id": "5dea48533dd240bfda23f5e77f21024e6a69e4ca766d3fedabee3723a5f17190",
-          "payloadFirstSeenAt": "2026-12-01T06:38:56.354547+00:00",
+          "payloadFirstSeenAt": "2026-12-03T06:36:27.981924+00:00",
           "sourceFresh": true
         }
       ],
@@ -22549,7 +22525,7 @@
           "source": "tpex_halt",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_spendi_history",
           "id": "cf81cf6bcb25091f78dfaf6fcb5b8816272a15c68b988ec9f0fcc62c1f100e5b",
-          "payloadFirstSeenAt": "2026-12-01T06:38:56.354547+00:00",
+          "payloadFirstSeenAt": "2026-12-03T06:36:27.981924+00:00",
           "sourceFresh": true
         }
       ],

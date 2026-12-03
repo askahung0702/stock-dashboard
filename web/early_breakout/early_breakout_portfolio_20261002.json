@@ -1,6 +1,6 @@
 {
   "snapshot_date": "20261002",
-  "latest_track_date": "20261201",
+  "latest_track_date": "20261203",
   "stock_count": 62,
   "groups": {
     "all": [
@@ -275,6 +275,14 @@
         "avg_return_pct": -24.07,
         "median_return_pct": -25.25,
         "win_rate_pct": 3.23
+      },
+      {
+        "track_date": "20261203",
+        "days_since_buy": 62,
+        "stock_count": 62,
+        "avg_return_pct": -22.78,
+        "median_return_pct": -23.42,
+        "win_rate_pct": 4.84
       }
     ],
     "continuation": [
@@ -548,6 +556,14 @@
         "stock_count": 8,
         "avg_return_pct": -23.66,
         "median_return_pct": -24.61,
+        "win_rate_pct": 0.0
+      },
+      {
+        "track_date": "20261203",
+        "days_since_buy": 62,
+        "stock_count": 8,
+        "avg_return_pct": -21.96,
+        "median_return_pct": -22.88,
         "win_rate_pct": 0.0
       }
     ],
@@ -823,6 +839,14 @@
         "avg_return_pct": -28.1,
         "median_return_pct": -27.18,
         "win_rate_pct": 0.0
+      },
+      {
+        "track_date": "20261203",
+        "days_since_buy": 62,
+        "stock_count": 6,
+        "avg_return_pct": -26.01,
+        "median_return_pct": -25.0,
+        "win_rate_pct": 0.0
       }
     ],
     "early": [
@@ -1097,6 +1121,14 @@
         "avg_return_pct": -24.13,
         "median_return_pct": -25.96,
         "win_rate_pct": 3.7
+      },
+      {
+        "track_date": "20261203",
+        "days_since_buy": 62,
+        "stock_count": 54,
+        "avg_return_pct": -22.9,
+        "median_return_pct": -23.42,
+        "win_rate_pct": 5.56
       }
     ],
     "early_focus": [
@@ -1370,6 +1402,14 @@
         "stock_count": 30,
         "avg_return_pct": -24.55,
         "median_return_pct": -26.42,
+        "win_rate_pct": 6.67
+      },
+      {
+        "track_date": "20261203",
+        "days_since_buy": 62,
+        "stock_count": 30,
+        "avg_return_pct": -23.51,
+        "median_return_pct": -24.3,
         "win_rate_pct": 6.67
       }
     ]
