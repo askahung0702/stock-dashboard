@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "20261203",
-  "evaluatedAt": "2026-12-03T10:05:39.764735+00:00",
+  "evaluatedAt": "2026-12-03T12:58:56.970346+00:00",
   "evaluationDate": "2026-12-03",
   "universeCount": 1984,
   "reviewRequiredCount": 38,
@@ -10,8 +10,8 @@
   "sources": {
     "twse_disposal": {
       "status": "received",
-      "fetchedAt": "2026-12-03T10:05:38.334571+00:00",
-      "lastAttemptAt": "2026-12-03T10:05:38.334571+00:00",
+      "fetchedAt": "2026-12-03T12:58:55.696583+00:00",
+      "lastAttemptAt": "2026-12-03T12:58:55.696583+00:00",
       "url": "https://openapi.twse.com.tw/v1/announcement/punish",
       "error": null,
       "sha256": "484e9167ff32ff01c4a3142cae5691d2aec8f4fbb3a40a642af7fa18a03de562",
@@ -22,8 +22,8 @@
     },
     "twse_attention": {
       "status": "received_empty",
-      "fetchedAt": "2026-12-03T10:05:38.631394+00:00",
-      "lastAttemptAt": "2026-12-03T10:05:38.631394+00:00",
+      "fetchedAt": "2026-12-03T12:58:55.927836+00:00",
+      "lastAttemptAt": "2026-12-03T12:58:55.927836+00:00",
       "url": "https://openapi.twse.com.tw/v1/announcement/notice",
       "error": null,
       "sha256": "4bd0ac94f01d8731e1e4407c90af24f3d16d4ff24e13e09b9247e92e5160e216",
@@ -34,8 +34,8 @@
     },
     "twse_halt": {
       "status": "received",
-      "fetchedAt": "2026-12-03T10:05:38.840803+00:00",
-      "lastAttemptAt": "2026-12-03T10:05:38.840803+00:00",
+      "fetchedAt": "2026-12-03T12:58:56.086573+00:00",
+      "lastAttemptAt": "2026-12-03T12:58:56.086573+00:00",
       "url": "https://openapi.twse.com.tw/v1/exchangeReport/TWTAWU",
       "error": null,
       "sha256": "14ee8e4457fbc9e9c69635cc576a3341dec33159138721ddaf98ec0da7327f3d",
@@ -46,8 +46,8 @@
     },
     "tpex_disposal": {
       "status": "received",
-      "fetchedAt": "2026-12-03T10:05:39.037976+00:00",
-      "lastAttemptAt": "2026-12-03T10:05:39.037976+00:00",
+      "fetchedAt": "2026-12-03T12:58:56.265909+00:00",
+      "lastAttemptAt": "2026-12-03T12:58:56.265909+00:00",
       "url": "https://www.tpex.org.tw/openapi/v1/tpex_disposal_information",
       "error": null,
       "sha256": "3eed671d1c83caab3bed5996c07e9f831dbaec934661947c5133f08c6da8b7b6",
@@ -58,8 +58,8 @@
     },
     "tpex_attention": {
       "status": "received",
-      "fetchedAt": "2026-12-03T10:05:39.298377+00:00",
-      "lastAttemptAt": "2026-12-03T10:05:39.298377+00:00",
+      "fetchedAt": "2026-12-03T12:58:56.483212+00:00",
+      "lastAttemptAt": "2026-12-03T12:58:56.483212+00:00",
       "url": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
       "error": null,
       "sha256": "db564e956f9c4c98776c0316c4d04fe84ad3dff96eea962d7b4c827c5551d32c",
@@ -70,8 +70,8 @@
     },
     "tpex_halt": {
       "status": "received",
-      "fetchedAt": "2026-12-03T10:05:39.482812+00:00",
-      "lastAttemptAt": "2026-12-03T10:05:39.482812+00:00",
+      "fetchedAt": "2026-12-03T12:58:56.743108+00:00",
+      "lastAttemptAt": "2026-12-03T12:58:56.743108+00:00",
       "url": "https://www.tpex.org.tw/openapi/v1/tpex_spendi_history",
       "error": null,
       "sha256": "38de18224a943835e64e2bdb65be71e10a0dbbf7ec793a28772e63084c8ff1b6",

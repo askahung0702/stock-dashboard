@@ -12,11 +12,10 @@
     "31 檔缺少可用的當日逐日行情；需區分停牌、無成交與抓取缺漏",
     "OHLCV 與還原因子已開始保存；公司行動仍待官方核對，尚非可交易回測",
     "三大法人當日覆蓋率 92.0% 低於 95%：缺漏股票仍沿用舊值或無值，須查來源失敗原因",
-    "主力買賣超當日覆蓋率 30.2% 低於 85%：缺漏股票仍沿用舊值或無值，須查來源失敗原因",
+    "主力買賣超當日覆蓋率 67.6% 低於 85%：缺漏股票仍沿用舊值或無值，須查來源失敗原因",
     "31 檔實際行情日不同於快照標示，需查明停牌、無成交或漏抓",
     "已接入官方處置、注意及停復牌公告；未列出不代表可正常交易",
-    "最新夜間作業日期早於行情日期；本行情日的完整分析尚未確認",
-    "最近一次夜間完整分析失敗；目前可能沿用舊財報、EPS、新聞或事件資料"
+    "夜間完整分析仍在執行，完整資料尚未確認"
   ],
   "readiness": {
     "techReady": 1953,
@@ -29,7 +28,7 @@
   "insiderTransferCompleteCount": 0,
   "revenueThreeMonthReadyCount": 1842,
   "stageCounts": {
-    "close": 1984
+    "official-chip": 1984
   },
   "swingValidation": {
     "horizonTradingDays": [
@@ -65,7 +64,7 @@
     "techReady": 1953,
     "financialReady": 1926,
     "institutionalReady": 1826,
-    "brokerReady": 599
+    "brokerReady": 1342
   },
   "feedCoverage": {
     "price": {
@@ -84,11 +83,11 @@
     },
     "broker": {
       "status": {
-        "carried": 807,
-        "missing": 578,
-        "current": 599
+        "current": 1342,
+        "carried": 94,
+        "missing": 548
       },
-      "currentRatio": 0.3019
+      "currentRatio": 0.6764
     },
     "news": {
       "status": {
@@ -135,14 +134,14 @@
     "reviewRequiredCount": 38
   },
   "nightlyFull": {
-    "dataDate": "20261202",
-    "status": "failed",
-    "startedAt": "2026-12-02T13:00:01.959014+00:00",
-    "finishedAt": "2026-12-02T13:01:33.170915+00:00",
-    "fullExitCode": 1,
-    "insiderExitCode": 1,
-    "futuresExitCode": 1,
-    "message": "夜間完整分析失敗，沿用前次已驗證資料",
+    "dataDate": "20261203",
+    "status": "running",
+    "startedAt": "2026-12-03T13:00:01.541161+00:00",
+    "finishedAt": null,
+    "fullExitCode": null,
+    "insiderExitCode": null,
+    "futuresExitCode": null,
+    "message": "夜間完整分析執行中",
     "collectionExitCode": null,
     "reportsExitCode": null,
     "publicationExitCode": null,
@@ -162,5 +161,5 @@
     ]
   },
   "earlyBreakoutDate": "20261203",
-  "generatedAt": "2026-12-03T10:22:36.969592+00:00"
+  "generatedAt": "2026-12-03T13:09:00.208117+00:00"
 }
