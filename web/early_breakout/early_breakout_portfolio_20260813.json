@@ -1,6 +1,6 @@
 {
   "snapshot_date": "20260813",
-  "latest_track_date": "20261203",
+  "latest_track_date": "20261204",
   "stock_count": 50,
   "groups": {
     "all": [
@@ -563,6 +563,14 @@
         "avg_return_pct": -17.63,
         "median_return_pct": -17.24,
         "win_rate_pct": 12.0
+      },
+      {
+        "track_date": "20261204",
+        "days_since_buy": 113,
+        "stock_count": 50,
+        "avg_return_pct": -19.29,
+        "median_return_pct": -18.58,
+        "win_rate_pct": 10.0
       }
     ],
     "continuation": [
@@ -1124,6 +1132,14 @@
         "stock_count": 2,
         "avg_return_pct": 6.45,
         "median_return_pct": 6.45,
+        "win_rate_pct": 50.0
+      },
+      {
+        "track_date": "20261204",
+        "days_since_buy": 113,
+        "stock_count": 2,
+        "avg_return_pct": 12.37,
+        "median_return_pct": 12.37,
         "win_rate_pct": 50.0
       }
     ],
@@ -1687,6 +1703,14 @@
         "avg_return_pct": 6.45,
         "median_return_pct": 6.45,
         "win_rate_pct": 50.0
+      },
+      {
+        "track_date": "20261204",
+        "days_since_buy": 113,
+        "stock_count": 2,
+        "avg_return_pct": 12.37,
+        "median_return_pct": 12.37,
+        "win_rate_pct": 50.0
       }
     ],
     "early": [
@@ -2249,6 +2273,14 @@
         "avg_return_pct": -18.63,
         "median_return_pct": -19.38,
         "win_rate_pct": 10.42
+      },
+      {
+        "track_date": "20261204",
+        "days_since_buy": 113,
+        "stock_count": 48,
+        "avg_return_pct": -20.6,
+        "median_return_pct": -19.94,
+        "win_rate_pct": 8.33
       }
     ],
     "early_focus": [
@@ -2810,6 +2842,14 @@
         "stock_count": 18,
         "avg_return_pct": -23.1,
         "median_return_pct": -21.37,
+        "win_rate_pct": 0.0
+      },
+      {
+        "track_date": "20261204",
+        "days_since_buy": 113,
+        "stock_count": 18,
+        "avg_return_pct": -24.94,
+        "median_return_pct": -23.59,
         "win_rate_pct": 0.0
       }
     ]

@@ -1,6 +1,6 @@
 {
   "snapshot_date": "20261005",
-  "latest_track_date": "20261203",
+  "latest_track_date": "20261204",
   "stock_count": 30,
   "groups": {
     "all": [
@@ -275,6 +275,14 @@
         "avg_return_pct": -25.72,
         "median_return_pct": -26.87,
         "win_rate_pct": 6.67
+      },
+      {
+        "track_date": "20261204",
+        "days_since_buy": 60,
+        "stock_count": 30,
+        "avg_return_pct": -28.19,
+        "median_return_pct": -29.08,
+        "win_rate_pct": 3.33
       }
     ],
     "continuation": [
@@ -549,6 +557,14 @@
         "avg_return_pct": -26.58,
         "median_return_pct": -28.23,
         "win_rate_pct": 16.67
+      },
+      {
+        "track_date": "20261204",
+        "days_since_buy": 60,
+        "stock_count": 6,
+        "avg_return_pct": -30.14,
+        "median_return_pct": -30.19,
+        "win_rate_pct": 0.0
       }
     ],
     "continuation_focus": [
@@ -823,6 +839,14 @@
         "avg_return_pct": -26.58,
         "median_return_pct": -28.23,
         "win_rate_pct": 16.67
+      },
+      {
+        "track_date": "20261204",
+        "days_since_buy": 60,
+        "stock_count": 6,
+        "avg_return_pct": -30.14,
+        "median_return_pct": -30.19,
+        "win_rate_pct": 0.0
       }
     ],
     "early": [
@@ -1097,6 +1121,14 @@
         "avg_return_pct": -25.51,
         "median_return_pct": -25.67,
         "win_rate_pct": 4.17
+      },
+      {
+        "track_date": "20261204",
+        "days_since_buy": 60,
+        "stock_count": 24,
+        "avg_return_pct": -27.7,
+        "median_return_pct": -27.8,
+        "win_rate_pct": 4.17
       }
     ],
     "early_focus": [
@@ -1370,6 +1402,14 @@
         "stock_count": 14,
         "avg_return_pct": -25.07,
         "median_return_pct": -25.97,
+        "win_rate_pct": 7.14
+      },
+      {
+        "track_date": "20261204",
+        "days_since_buy": 60,
+        "stock_count": 14,
+        "avg_return_pct": -27.29,
+        "median_return_pct": -28.6,
         "win_rate_pct": 7.14
       }
     ]

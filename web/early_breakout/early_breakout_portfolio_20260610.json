@@ -1,6 +1,6 @@
 {
   "snapshot_date": "20260610",
-  "latest_track_date": "20261203",
+  "latest_track_date": "20261204",
   "stock_count": 24,
   "groups": {
     "all": [
@@ -907,6 +907,14 @@
         "avg_return_pct": -6.23,
         "median_return_pct": -11.94,
         "win_rate_pct": 33.33
+      },
+      {
+        "track_date": "20261204",
+        "days_since_buy": 177,
+        "stock_count": 24,
+        "avg_return_pct": -7.79,
+        "median_return_pct": -14.97,
+        "win_rate_pct": 29.17
       }
     ],
     "continuation": [
@@ -1812,6 +1820,14 @@
         "stock_count": 1,
         "avg_return_pct": -3.76,
         "median_return_pct": -3.76,
+        "win_rate_pct": 0.0
+      },
+      {
+        "track_date": "20261204",
+        "days_since_buy": 177,
+        "stock_count": 1,
+        "avg_return_pct": -3.29,
+        "median_return_pct": -3.29,
         "win_rate_pct": 0.0
       }
     ],
@@ -2719,6 +2735,14 @@
         "avg_return_pct": -3.76,
         "median_return_pct": -3.76,
         "win_rate_pct": 0.0
+      },
+      {
+        "track_date": "20261204",
+        "days_since_buy": 177,
+        "stock_count": 1,
+        "avg_return_pct": -3.29,
+        "median_return_pct": -3.29,
+        "win_rate_pct": 0.0
       }
     ],
     "early": [
@@ -3625,6 +3649,14 @@
         "avg_return_pct": -6.34,
         "median_return_pct": -12.17,
         "win_rate_pct": 34.78
+      },
+      {
+        "track_date": "20261204",
+        "days_since_buy": 177,
+        "stock_count": 23,
+        "avg_return_pct": -7.99,
+        "median_return_pct": -15.22,
+        "win_rate_pct": 30.43
       }
     ],
     "early_focus": [
@@ -4530,6 +4562,14 @@
         "stock_count": 10,
         "avg_return_pct": -14.88,
         "median_return_pct": -18.29,
+        "win_rate_pct": 20.0
+      },
+      {
+        "track_date": "20261204",
+        "days_since_buy": 177,
+        "stock_count": 10,
+        "avg_return_pct": -16.3,
+        "median_return_pct": -20.03,
         "win_rate_pct": 20.0
       }
     ]

@@ -1,6 +1,6 @@
 {
   "snapshot_date": "20260929",
-  "latest_track_date": "20261203",
+  "latest_track_date": "20261204",
   "stock_count": 13,
   "groups": {
     "all": [
@@ -306,6 +306,14 @@
         "stock_count": 13,
         "avg_return_pct": -23.52,
         "median_return_pct": -24.22,
+        "win_rate_pct": 7.69
+      },
+      {
+        "track_date": "20261204",
+        "days_since_buy": 66,
+        "stock_count": 13,
+        "avg_return_pct": -26.24,
+        "median_return_pct": -27.27,
         "win_rate_pct": 7.69
       }
     ],
@@ -613,6 +621,14 @@
         "avg_return_pct": -27.66,
         "median_return_pct": -27.66,
         "win_rate_pct": 0.0
+      },
+      {
+        "track_date": "20261204",
+        "days_since_buy": 66,
+        "stock_count": 1,
+        "avg_return_pct": -29.36,
+        "median_return_pct": -29.36,
+        "win_rate_pct": 0.0
       }
     ],
     "early": [
@@ -919,6 +935,14 @@
         "avg_return_pct": -23.17,
         "median_return_pct": -22.8,
         "win_rate_pct": 8.33
+      },
+      {
+        "track_date": "20261204",
+        "days_since_buy": 66,
+        "stock_count": 12,
+        "avg_return_pct": -25.98,
+        "median_return_pct": -25.33,
+        "win_rate_pct": 8.33
       }
     ],
     "early_focus": [
@@ -1224,6 +1248,14 @@
         "stock_count": 7,
         "avg_return_pct": -18.49,
         "median_return_pct": -21.37,
+        "win_rate_pct": 14.29
+      },
+      {
+        "track_date": "20261204",
+        "days_since_buy": 66,
+        "stock_count": 7,
+        "avg_return_pct": -21.41,
+        "median_return_pct": -21.58,
         "win_rate_pct": 14.29
       }
     ]

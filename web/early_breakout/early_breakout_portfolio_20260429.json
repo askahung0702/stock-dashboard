@@ -1,6 +1,6 @@
 {
   "snapshot_date": "20260429",
-  "latest_track_date": "20261203",
+  "latest_track_date": "20261204",
   "stock_count": 22,
   "groups": {
     "all": [
@@ -1147,6 +1147,14 @@
         "avg_return_pct": 2.1,
         "median_return_pct": 5.27,
         "win_rate_pct": 54.55
+      },
+      {
+        "track_date": "20261204",
+        "days_since_buy": 219,
+        "stock_count": 22,
+        "avg_return_pct": -0.17,
+        "median_return_pct": 3.39,
+        "win_rate_pct": 50.0
       }
     ],
     "continuation": [
@@ -2292,6 +2300,14 @@
         "stock_count": 7,
         "avg_return_pct": -13.66,
         "median_return_pct": -11.52,
+        "win_rate_pct": 28.57
+      },
+      {
+        "track_date": "20261204",
+        "days_since_buy": 219,
+        "stock_count": 7,
+        "avg_return_pct": -16.17,
+        "median_return_pct": -15.5,
         "win_rate_pct": 28.57
       }
     ],
@@ -3439,6 +3455,14 @@
         "avg_return_pct": -14.43,
         "median_return_pct": -15.71,
         "win_rate_pct": 33.33
+      },
+      {
+        "track_date": "20261204",
+        "days_since_buy": 219,
+        "stock_count": 6,
+        "avg_return_pct": -16.28,
+        "median_return_pct": -16.79,
+        "win_rate_pct": 33.33
       }
     ],
     "early": [
@@ -4585,6 +4609,14 @@
         "avg_return_pct": 9.45,
         "median_return_pct": 8.12,
         "win_rate_pct": 66.67
+      },
+      {
+        "track_date": "20261204",
+        "days_since_buy": 219,
+        "stock_count": 15,
+        "avg_return_pct": 7.3,
+        "median_return_pct": 7.16,
+        "win_rate_pct": 60.0
       }
     ],
     "early_focus": [
@@ -5730,6 +5762,14 @@
         "stock_count": 11,
         "avg_return_pct": 15.68,
         "median_return_pct": 19.12,
+        "win_rate_pct": 72.73
+      },
+      {
+        "track_date": "20261204",
+        "days_since_buy": 219,
+        "stock_count": 11,
+        "avg_return_pct": 13.93,
+        "median_return_pct": 18.33,
         "win_rate_pct": 72.73
       }
     ]
