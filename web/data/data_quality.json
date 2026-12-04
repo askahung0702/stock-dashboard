@@ -7,12 +7,12 @@
   "warnings": [
     "EPS 加速值：21 檔資料不足，不應解讀為零成長",
     "內部人轉讓近 30 日查詢不完整，不能判定沒有轉讓",
-    "連續三個月營收：142 檔尚未備齊，不以單月代替三個月",
+    "連續三個月營收：140 檔尚未備齊，不以單月代替三個月",
     "資料完整度分數不是勝率；2～8 週策略仍需用還原行情及公告時間驗證",
     "41 檔缺少可用的當日逐日行情；需區分停牌、無成交與抓取缺漏",
     "OHLCV 與還原因子已開始保存；公司行動仍待官方核對，尚非可交易回測",
     "三大法人當日覆蓋率 92.3% 低於 95%：缺漏股票仍沿用舊值或無值，須查來源失敗原因",
-    "主力買賣超當日覆蓋率 67.3% 低於 85%：缺漏股票仍沿用舊值或無值，須查來源失敗原因",
+    "主力買賣超當日覆蓋率 67.4% 低於 85%：缺漏股票仍沿用舊值或無值，須查來源失敗原因",
     "41 檔實際行情日不同於快照標示，需查明停牌、無成交或漏抓",
     "已接入官方處置、注意及停復牌公告；未列出不代表可正常交易",
     "夜間完整分析仍在執行，完整資料尚未確認"
@@ -22,13 +22,13 @@
     "marketReady": 1984,
     "financialReady": 0,
     "institutionalReady": 1832,
-    "newsReady": 0
+    "newsReady": 1968
   },
   "epsAccelerationReadyCount": 1963,
   "insiderTransferCompleteCount": 0,
-  "revenueThreeMonthReadyCount": 1842,
+  "revenueThreeMonthReadyCount": 1844,
   "stageCounts": {
-    "official-chip": 1984
+    "full": 1984
   },
   "swingValidation": {
     "horizonTradingDays": [
@@ -64,7 +64,7 @@
     "techReady": 1943,
     "financialReady": 1926,
     "institutionalReady": 1832,
-    "brokerReady": 1335
+    "brokerReady": 1337
   },
   "feedCoverage": {
     "price": {
@@ -83,15 +83,16 @@
     },
     "broker": {
       "status": {
-        "current": 1335,
-        "missing": 588,
-        "carried": 61
+        "current": 1337,
+        "carried": 59,
+        "missing": 588
       },
-      "currentRatio": 0.6729
+      "currentRatio": 0.6739
     },
     "news": {
       "status": {
-        "missing_or_deferred": 1984
+        "missing_or_deferred": 18,
+        "received_date_requires_review": 1966
       },
       "currentRatio": 0.0
     },
@@ -121,8 +122,8 @@
         "incomplete": 47
       },
       "revenueHistory": {
-        "complete": 1845,
-        "incomplete": 139
+        "complete": 1844,
+        "incomplete": 140
       }
     }
   },
@@ -161,5 +162,5 @@
     ]
   },
   "earlyBreakoutDate": "20261204",
-  "generatedAt": "2026-12-04T13:14:51.543277+00:00"
+  "generatedAt": "2026-12-04T15:50:00.114716+00:00"
 }
