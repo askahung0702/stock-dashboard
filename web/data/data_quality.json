@@ -12,10 +12,10 @@
     "41 檔缺少可用的當日逐日行情；需區分停牌、無成交與抓取缺漏",
     "OHLCV 與還原因子已開始保存；公司行動仍待官方核對，尚非可交易回測",
     "三大法人當日覆蓋率 92.3% 低於 95%：缺漏股票仍沿用舊值或無值，須查來源失敗原因",
-    "主力買賣超當日覆蓋率 30.6% 低於 85%：缺漏股票仍沿用舊值或無值，須查來源失敗原因",
+    "主力買賣超當日覆蓋率 67.3% 低於 85%：缺漏股票仍沿用舊值或無值，須查來源失敗原因",
     "41 檔實際行情日不同於快照標示，需查明停牌、無成交或漏抓",
     "已接入官方處置、注意及停復牌公告；未列出不代表可正常交易",
-    "最新夜間作業日期早於行情日期；本行情日的完整分析尚未確認"
+    "夜間完整分析仍在執行，完整資料尚未確認"
   ],
   "readiness": {
     "techReady": 1943,
@@ -28,7 +28,7 @@
   "insiderTransferCompleteCount": 0,
   "revenueThreeMonthReadyCount": 1842,
   "stageCounts": {
-    "close": 1984
+    "official-chip": 1984
   },
   "swingValidation": {
     "horizonTradingDays": [
@@ -64,7 +64,7 @@
     "techReady": 1943,
     "financialReady": 1926,
     "institutionalReady": 1832,
-    "brokerReady": 608
+    "brokerReady": 1335
   },
   "feedCoverage": {
     "price": {
@@ -83,11 +83,11 @@
     },
     "broker": {
       "status": {
-        "carried": 751,
-        "missing": 625,
-        "current": 608
+        "current": 1335,
+        "missing": 588,
+        "carried": 61
       },
-      "currentRatio": 0.3065
+      "currentRatio": 0.6729
     },
     "news": {
       "status": {
@@ -134,19 +134,19 @@
     "reviewRequiredCount": 42
   },
   "nightlyFull": {
-    "dataDate": "20261203",
-    "status": "completed",
-    "startedAt": "2026-12-03T13:00:01.541161+00:00",
-    "finishedAt": "2026-12-03T16:02:26.336711+00:00",
-    "fullExitCode": 0,
-    "insiderExitCode": 0,
-    "futuresExitCode": 0,
-    "message": "夜間完整分析、內部人資料及期貨部位均完成",
-    "collectionExitCode": 0,
-    "reportsExitCode": 0,
-    "publicationExitCode": 0,
+    "dataDate": "20261204",
+    "status": "running",
+    "startedAt": "2026-12-04T13:00:01.561066+00:00",
+    "finishedAt": null,
+    "fullExitCode": null,
+    "insiderExitCode": null,
+    "futuresExitCode": null,
+    "message": "夜間完整分析執行中",
+    "collectionExitCode": null,
+    "reportsExitCode": null,
+    "publicationExitCode": null,
     "failurePhase": null,
-    "fullRunId": "20261203-210948-2f1e2ae9"
+    "fullRunId": null
   },
   "swingBacktest": {
     "status": "validated_sample_available",
@@ -161,5 +161,5 @@
     ]
   },
   "earlyBreakoutDate": "20261204",
-  "generatedAt": "2026-12-04T10:23:29.764693+00:00"
+  "generatedAt": "2026-12-04T13:14:51.543277+00:00"
 }
