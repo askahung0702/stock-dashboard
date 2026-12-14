@@ -14,22 +14,20 @@
     "三大法人當日覆蓋率 91.9% 低於 95%：缺漏股票仍沿用舊值或無值，須查來源失敗原因",
     "主力買賣超當日覆蓋率 67.5% 低於 85%：缺漏股票仍沿用舊值或無值，須查來源失敗原因",
     "36 檔實際行情日不同於快照標示，需查明停牌、無成交或漏抓",
-    "已接入官方處置、注意及停復牌公告；未列出不代表可正常交易",
-    "最新夜間作業日期早於行情日期；本行情日的完整分析尚未確認",
-    "最近一次夜間完整分析失敗；目前可能沿用舊財報、EPS、新聞或事件資料"
+    "已接入官方處置、注意及停復牌公告；未列出不代表可正常交易"
   ],
   "readiness": {
     "techReady": 1949,
     "marketReady": 1985,
     "financialReady": 0,
     "institutionalReady": 1824,
-    "newsReady": 0
+    "newsReady": 1975
   },
   "epsAccelerationReadyCount": 1963,
   "insiderTransferCompleteCount": 0,
   "revenueThreeMonthReadyCount": 226,
   "stageCounts": {
-    "official-chip": 1985
+    "full": 1985
   },
   "swingValidation": {
     "horizonTradingDays": [
@@ -92,13 +90,14 @@
     },
     "news": {
       "status": {
-        "missing_or_deferred": 1985
+        "received_date_requires_review": 1970,
+        "missing_or_deferred": 15
       },
       "currentRatio": 0.0
     },
     "financial": {
       "income": {
-        "complete": 1983,
+        "complete": 1984,
         "incomplete": 0
       },
       "revenue": {
@@ -106,11 +105,11 @@
         "incomplete": 0
       },
       "balance": {
-        "complete": 1983,
+        "complete": 1984,
         "incomplete": 0
       },
       "profile": {
-        "complete": 1442,
+        "complete": 1443,
         "incomplete": 0
       },
       "eps": {
@@ -122,8 +121,8 @@
         "incomplete": 47
       },
       "revenueHistory": {
-        "complete": 1844,
-        "incomplete": 141
+        "complete": 226,
+        "incomplete": 1759
       }
     }
   },
@@ -135,24 +134,24 @@
     "reviewRequiredCount": 43
   },
   "nightlyFull": {
-    "dataDate": "20261211",
-    "status": "failed",
-    "startedAt": "2026-12-13T13:00:01.889683+00:00",
-    "finishedAt": "2026-12-13T13:01:33.066077+00:00",
-    "fullExitCode": 1,
-    "insiderExitCode": 1,
-    "futuresExitCode": 1,
-    "message": "夜間完整分析失敗，沿用前次已驗證資料",
-    "collectionExitCode": null,
-    "reportsExitCode": null,
+    "dataDate": "20261214",
+    "status": "completed",
+    "startedAt": "2026-12-14T13:00:02.332316+00:00",
+    "finishedAt": "2026-12-14T14:58:29.950637+00:00",
+    "fullExitCode": 0,
+    "insiderExitCode": 0,
+    "futuresExitCode": 0,
+    "message": "夜間完整分析、內部人資料及期貨部位均完成",
+    "collectionExitCode": 0,
+    "reportsExitCode": 0,
     "publicationExitCode": null,
     "failurePhase": null,
-    "fullRunId": null
+    "fullRunId": "20261214-210013-115e1aa6"
   },
   "swingBacktest": {
     "status": "validated_sample_available",
-    "signalCount": 860,
-    "independentSignalCount": 332,
+    "signalCount": 861,
+    "independentSignalCount": 333,
     "tradeCount": 759,
     "pointInTimeConsistentTradeCount": 430,
     "horizons": [
@@ -162,5 +161,5 @@
     ]
   },
   "earlyBreakoutDate": "20261214",
-  "generatedAt": "2026-12-14T12:52:49.926967+00:00"
+  "generatedAt": "2026-12-14T14:58:53.666166+00:00"
 }
