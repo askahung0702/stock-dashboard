@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T23:49:27.917220+08:00",
+  "generatedAt": "2026-12-14T14:38:13.147494+08:00",
   "status": "validated_sample_available",
   "signalDefinition": "full stage likely=true; same-code signals separated by at least 10 trading sessions",
   "signalCount": 860,
   "independentSignalCount": 332,
-  "tradeCount": 755,
-  "pointInTimeConsistentTradeCount": 427,
+  "tradeCount": 759,
+  "pointInTimeConsistentTradeCount": 430,
   "horizons": [
     10,
     20,
@@ -14,20 +14,20 @@
   ],
   "summary": {
     "10": {
-      "sampleCount": 296,
-      "winRatePct": 27.7,
-      "averageNetReturnPct": -0.9554,
+      "sampleCount": 297,
+      "winRatePct": 27.95,
+      "averageNetReturnPct": -0.8762,
       "medianNetReturnPct": -6.8291,
-      "averageMaxIntradayDrawdownPct": -6.685,
-      "stopHitRatePct": 65.2
+      "averageMaxIntradayDrawdownPct": -6.6641,
+      "stopHitRatePct": 64.98
     },
     "20": {
-      "sampleCount": 253,
-      "winRatePct": 26.88,
-      "averageNetReturnPct": 0.4539,
+      "sampleCount": 256,
+      "winRatePct": 26.56,
+      "averageNetReturnPct": 0.3686,
       "medianNetReturnPct": -6.8291,
-      "averageMaxIntradayDrawdownPct": -6.8574,
-      "stopHitRatePct": 68.77
+      "averageMaxIntradayDrawdownPct": -6.8981,
+      "stopHitRatePct": 69.14
     },
     "40": {
       "sampleCount": 206,
@@ -40,20 +40,20 @@
   },
   "pointInTimeConsistentSummary": {
     "10": {
-      "sampleCount": 162,
-      "winRatePct": 23.46,
-      "averageNetReturnPct": -1.7136,
+      "sampleCount": 163,
+      "winRatePct": 23.93,
+      "averageNetReturnPct": -1.5646,
       "medianNetReturnPct": -6.8291,
-      "averageMaxIntradayDrawdownPct": -7.1544,
-      "stopHitRatePct": 70.99
+      "averageMaxIntradayDrawdownPct": -7.1135,
+      "stopHitRatePct": 70.55
     },
     "20": {
-      "sampleCount": 136,
-      "winRatePct": 22.79,
-      "averageNetReturnPct": -0.1642,
+      "sampleCount": 138,
+      "winRatePct": 22.46,
+      "averageNetReturnPct": -0.2608,
       "medianNetReturnPct": -6.8291,
-      "averageMaxIntradayDrawdownPct": -7.3722,
-      "stopHitRatePct": 75.0
+      "averageMaxIntradayDrawdownPct": -7.3695,
+      "stopHitRatePct": 75.36
     },
     "40": {
       "sampleCount": 129,
@@ -65,8 +65,8 @@
     }
   },
   "rejected": {
-    "missing_or_invalid_bar": 155,
-    "insufficient_future_sessions": 86
+    "missing_or_invalid_bar": 183,
+    "insufficient_future_sessions": 54
   },
   "assumptions": {
     "entry": "next verified trading-session adjusted open",
