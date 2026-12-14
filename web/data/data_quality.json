@@ -8,32 +8,28 @@
     "EPS 加速值：22 檔資料不足，不應解讀為零成長",
     "內部人轉讓近 30 日查詢不完整，不能判定沒有轉讓",
     "連續三個月營收：1759 檔尚未備齊，不以單月代替三個月",
-    "行情初版的法人與分點可能沿用前次快照；已就緒不代表本交易日最新",
-    "行情初版略過新聞與事件分析，須等待夜間完整分析補齊",
     "資料完整度分數不是勝率；2～8 週策略仍需用還原行情及公告時間驗證",
-    "37 檔缺少可用的當日逐日行情；需區分停牌、無成交與抓取缺漏",
+    "36 檔缺少可用的當日逐日行情；需區分停牌、無成交與抓取缺漏",
     "OHLCV 與還原因子已開始保存；公司行動仍待官方核對，尚非可交易回測",
-    "三大法人當日覆蓋率 0.0% 低於 95%：缺漏股票仍沿用舊值或無值，須查來源失敗原因",
-    "主力買賣超當日覆蓋率 0.0% 低於 85%：缺漏股票仍沿用舊值或無值，須查來源失敗原因",
-    "就緒指標 institutionalReady 全為 0：規則或資料來源已失效，指標不再反映現狀",
-    "就緒指標 brokerReady 全為 0：規則或資料來源已失效，指標不再反映現狀",
-    "37 檔實際行情日不同於快照標示，需查明停牌、無成交或漏抓",
+    "三大法人當日覆蓋率 91.9% 低於 95%：缺漏股票仍沿用舊值或無值，須查來源失敗原因",
+    "主力買賣超當日覆蓋率 67.5% 低於 85%：缺漏股票仍沿用舊值或無值，須查來源失敗原因",
+    "36 檔實際行情日不同於快照標示，需查明停牌、無成交或漏抓",
     "已接入官方處置、注意及停復牌公告；未列出不代表可正常交易",
     "最新夜間作業日期早於行情日期；本行情日的完整分析尚未確認",
     "最近一次夜間完整分析失敗；目前可能沿用舊財報、EPS、新聞或事件資料"
   ],
   "readiness": {
-    "techReady": 1948,
+    "techReady": 1949,
     "marketReady": 1985,
     "financialReady": 0,
-    "institutionalReady": 0,
+    "institutionalReady": 1824,
     "newsReady": 0
   },
   "epsAccelerationReadyCount": 1963,
   "insiderTransferCompleteCount": 0,
   "revenueThreeMonthReadyCount": 226,
   "stageCounts": {
-    "intraday-close": 1985
+    "close": 1985
   },
   "swingValidation": {
     "horizonTradingDays": [
@@ -52,7 +48,7 @@
   "ohlcv": {
     "date": "20261214",
     "capturedCount": 1985,
-    "availableCount": 1948,
+    "availableCount": 1949,
     "complete40DayCount": 0,
     "universeCount": 1985
   },
@@ -60,37 +56,39 @@
     "date": "20261214",
     "count": 1985,
     "priceStatusCounts": {
-      "current": 1948,
-      "carried": 37
+      "current": 1949,
+      "carried": 36
     },
     "legacyScoreCount": 0
   },
   "verifiedReadiness": {
-    "techReady": 1948,
+    "techReady": 1949,
     "financialReady": 1926,
-    "institutionalReady": 0,
-    "brokerReady": 0
+    "institutionalReady": 1824,
+    "brokerReady": 1339
   },
   "feedCoverage": {
     "price": {
       "status": {
-        "current": 1948,
-        "carried": 37
+        "current": 1949,
+        "carried": 36
       },
-      "currentRatio": 0.9814
+      "currentRatio": 0.9819
     },
     "institutional": {
       "status": {
-        "carried": 1930,
-        "missing": 55
+        "current": 1824,
+        "carried": 161
       },
-      "currentRatio": 0.0
+      "currentRatio": 0.9189
     },
     "broker": {
       "status": {
-        "missing": 1985
+        "current": 1339,
+        "missing": 642,
+        "carried": 4
       },
-      "currentRatio": 0.0
+      "currentRatio": 0.6746
     },
     "news": {
       "status": {
@@ -164,5 +162,5 @@
     ]
   },
   "earlyBreakoutDate": "20261214",
-  "generatedAt": "2026-12-14T06:38:21.068406+00:00"
+  "generatedAt": "2026-12-14T10:09:18.227614+00:00"
 }
