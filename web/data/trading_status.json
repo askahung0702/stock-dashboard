@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "date": "20261217",
-  "evaluatedAt": "2026-12-17T06:30:39.366090+00:00",
+  "evaluatedAt": "2026-12-17T09:46:46.063878+00:00",
   "evaluationDate": "2026-12-17",
-  "universeCount": 1985,
+  "universeCount": 1984,
   "reviewRequiredCount": 33,
   "fetchedSourceCount": 6,
   "sourceCount": 6,
   "sources": {
     "twse_disposal": {
       "status": "received",
-      "fetchedAt": "2026-12-17T06:30:38.548560+00:00",
-      "lastAttemptAt": "2026-12-17T06:30:38.548560+00:00",
+      "fetchedAt": "2026-12-17T09:46:45.299555+00:00",
+      "lastAttemptAt": "2026-12-17T09:46:45.299555+00:00",
       "url": "https://openapi.twse.com.tw/v1/announcement/punish",
       "error": null,
       "sha256": "d154a05f3c6aa5cdd7b2a39c2eb00de957df563b0a32164fe15e4b7e5a9b730a",
@@ -22,8 +22,8 @@
     },
     "twse_attention": {
       "status": "received_empty",
-      "fetchedAt": "2026-12-17T06:30:38.872913+00:00",
-      "lastAttemptAt": "2026-12-17T06:30:38.872913+00:00",
+      "fetchedAt": "2026-12-17T09:46:45.628880+00:00",
+      "lastAttemptAt": "2026-12-17T09:46:45.628880+00:00",
       "url": "https://openapi.twse.com.tw/v1/announcement/notice",
       "error": null,
       "sha256": "4bd0ac94f01d8731e1e4407c90af24f3d16d4ff24e13e09b9247e92e5160e216",
@@ -34,8 +34,8 @@
     },
     "twse_halt": {
       "status": "received",
-      "fetchedAt": "2026-12-17T06:30:39.061747+00:00",
-      "lastAttemptAt": "2026-12-17T06:30:39.061747+00:00",
+      "fetchedAt": "2026-12-17T09:46:45.840693+00:00",
+      "lastAttemptAt": "2026-12-17T09:46:45.840693+00:00",
       "url": "https://openapi.twse.com.tw/v1/exchangeReport/TWTAWU",
       "error": null,
       "sha256": "f3163d4de3e105e9de10332cc813e2c875864bb3382ca4ed5512646135b7ae71",
@@ -46,8 +46,8 @@
     },
     "tpex_disposal": {
       "status": "received",
-      "fetchedAt": "2026-12-17T06:30:38.548880+00:00",
-      "lastAttemptAt": "2026-12-17T06:30:38.548880+00:00",
+      "fetchedAt": "2026-12-17T09:46:45.299895+00:00",
+      "lastAttemptAt": "2026-12-17T09:46:45.299895+00:00",
       "url": "https://www.tpex.org.tw/openapi/v1/tpex_disposal_information",
       "error": null,
       "sha256": "34348b2da82037f63b9672b6701e6be1f4e21593a55faaebe974c2fadb045fda",
@@ -58,8 +58,8 @@
     },
     "tpex_attention": {
       "status": "received",
-      "fetchedAt": "2026-12-17T06:30:38.885670+00:00",
-      "lastAttemptAt": "2026-12-17T06:30:38.885670+00:00",
+      "fetchedAt": "2026-12-17T09:46:45.628718+00:00",
+      "lastAttemptAt": "2026-12-17T09:46:45.628718+00:00",
       "url": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
       "error": null,
       "sha256": "3d0cdd0610815660e3047b29f14e1126b9083197d5bb7f64e6131c2530084ae4",
@@ -70,8 +70,8 @@
     },
     "tpex_halt": {
       "status": "received",
-      "fetchedAt": "2026-12-17T06:30:39.100068+00:00",
-      "lastAttemptAt": "2026-12-17T06:30:39.100068+00:00",
+      "fetchedAt": "2026-12-17T09:46:45.858574+00:00",
+      "lastAttemptAt": "2026-12-17T09:46:45.858574+00:00",
       "url": "https://www.tpex.org.tw/openapi/v1/tpex_spendi_history",
       "error": null,
       "sha256": "37be64a6bfe08742ca6dfeccf6546182e453e23baf83a2ba58b055835b756aa5",
@@ -18630,17 +18630,6 @@
       "events": [],
       "issues": [
         "證交所注意公告：尚未取得今日注意公告，不能判定今日沒有注意股票"
-      ],
-      "tradabilityVerified": false,
-      "pointInTimeVerified": false
-    },
-    "6870": {
-      "fetchHealthy": true,
-      "assessment": "unknown",
-      "flags": [],
-      "events": [],
-      "issues": [
-        "櫃買中心注意公告：尚未取得今日注意公告，不能判定今日沒有注意股票"
       ],
       "tradabilityVerified": false,
       "pointInTimeVerified": false
