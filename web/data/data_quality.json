@@ -2,37 +2,33 @@
   "schemaVersion": 1,
   "status": "warning",
   "date": "20261218",
-  "count": 1985,
+  "count": 1988,
   "errors": [],
   "warnings": [
-    "EPS 加速值：23 檔資料不足，不應解讀為零成長",
+    "EPS 加速值：26 檔資料不足，不應解讀為零成長",
     "內部人轉讓近 30 日查詢不完整，不能判定沒有轉讓",
-    "連續三個月營收：1759 檔尚未備齊，不以單月代替三個月",
-    "行情初版的法人與分點可能沿用前次快照；已就緒不代表本交易日最新",
-    "行情初版略過新聞與事件分析，須等待夜間完整分析補齊",
+    "連續三個月營收：1762 檔尚未備齊，不以單月代替三個月",
     "資料完整度分數不是勝率；2～8 週策略仍需用還原行情及公告時間驗證",
     "26 檔缺少可用的當日逐日行情；需區分停牌、無成交與抓取缺漏",
     "OHLCV 與還原因子已開始保存；公司行動仍待官方核對，尚非可交易回測",
-    "三大法人當日覆蓋率 0.0% 低於 95%：缺漏股票仍沿用舊值或無值，須查來源失敗原因",
-    "主力買賣超當日覆蓋率 0.0% 低於 85%：缺漏股票仍沿用舊值或無值，須查來源失敗原因",
-    "就緒指標 institutionalReady 全為 0：規則或資料來源已失效，指標不再反映現狀",
-    "就緒指標 brokerReady 全為 0：規則或資料來源已失效，指標不再反映現狀",
+    "三大法人當日覆蓋率 92.6% 低於 95%：缺漏股票仍沿用舊值或無值，須查來源失敗原因",
+    "主力買賣超當日覆蓋率 70.2% 低於 85%：缺漏股票仍沿用舊值或無值，須查來源失敗原因",
     "26 檔實際行情日不同於快照標示，需查明停牌、無成交或漏抓",
     "已接入官方處置、注意及停復牌公告；未列出不代表可正常交易",
     "最新夜間作業日期早於行情日期；本行情日的完整分析尚未確認"
   ],
   "readiness": {
-    "techReady": 1959,
-    "marketReady": 1985,
+    "techReady": 1962,
+    "marketReady": 1988,
     "financialReady": 0,
-    "institutionalReady": 0,
+    "institutionalReady": 1841,
     "newsReady": 0
   },
   "epsAccelerationReadyCount": 1962,
   "insiderTransferCompleteCount": 0,
   "revenueThreeMonthReadyCount": 226,
   "stageCounts": {
-    "intraday-close": 1985
+    "close": 1988
   },
   "swingValidation": {
     "horizonTradingDays": [
@@ -50,50 +46,52 @@
   },
   "ohlcv": {
     "date": "20261218",
-    "capturedCount": 1985,
-    "availableCount": 1959,
+    "capturedCount": 1988,
+    "availableCount": 1962,
     "complete40DayCount": 0,
-    "universeCount": 1985
+    "universeCount": 1988
   },
   "sourceEvidence": {
     "date": "20261218",
-    "count": 1985,
+    "count": 1988,
     "priceStatusCounts": {
-      "current": 1959,
+      "current": 1962,
       "carried": 26
     },
     "legacyScoreCount": 0
   },
   "verifiedReadiness": {
-    "techReady": 1959,
+    "techReady": 1962,
     "financialReady": 1925,
-    "institutionalReady": 0,
-    "brokerReady": 0
+    "institutionalReady": 1841,
+    "brokerReady": 1396
   },
   "feedCoverage": {
     "price": {
       "status": {
-        "current": 1959,
+        "current": 1962,
         "carried": 26
       },
       "currentRatio": 0.9869
     },
     "institutional": {
       "status": {
-        "carried": 1922,
-        "missing": 63
+        "current": 1841,
+        "carried": 147
       },
-      "currentRatio": 0.0
+      "currentRatio": 0.9261
     },
     "broker": {
       "status": {
-        "missing": 1985
+        "current": 1396,
+        "missing": 590,
+        "carried": 2
       },
-      "currentRatio": 0.0
+      "currentRatio": 0.7022
     },
     "news": {
       "status": {
-        "missing_or_deferred": 1985
+        "missing_or_deferred": 1988
       },
       "currentRatio": 0.0
     },
@@ -103,7 +101,7 @@
         "incomplete": 0
       },
       "revenue": {
-        "complete": 1985,
+        "complete": 1988,
         "incomplete": 0
       },
       "balance": {
@@ -124,7 +122,7 @@
       },
       "revenueHistory": {
         "complete": 215,
-        "incomplete": 1770
+        "incomplete": 1773
       }
     }
   },
@@ -163,5 +161,5 @@
     ]
   },
   "earlyBreakoutDate": "20261218",
-  "generatedAt": "2026-12-18T06:41:53.297245+00:00"
+  "generatedAt": "2026-12-18T09:59:26.649777+00:00"
 }

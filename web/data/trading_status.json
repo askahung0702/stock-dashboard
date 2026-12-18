@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "date": "20261218",
-  "evaluatedAt": "2026-12-18T06:29:20.255592+00:00",
+  "evaluatedAt": "2026-12-18T09:47:41.169702+00:00",
   "evaluationDate": "2026-12-18",
-  "universeCount": 1985,
+  "universeCount": 1988,
   "reviewRequiredCount": 29,
   "fetchedSourceCount": 6,
   "sourceCount": 6,
   "sources": {
     "twse_disposal": {
       "status": "received",
-      "fetchedAt": "2026-12-18T06:29:19.342298+00:00",
-      "lastAttemptAt": "2026-12-18T06:29:19.342298+00:00",
+      "fetchedAt": "2026-12-18T09:47:40.305779+00:00",
+      "lastAttemptAt": "2026-12-18T09:47:40.305779+00:00",
       "url": "https://openapi.twse.com.tw/v1/announcement/punish",
       "error": null,
       "sha256": "cb7d6e30d7e4da9960f871d81c7435c4d3210c2e553016245d3f491b3eb62126",
@@ -22,8 +22,8 @@
     },
     "twse_attention": {
       "status": "received_empty",
-      "fetchedAt": "2026-12-18T06:29:19.726452+00:00",
-      "lastAttemptAt": "2026-12-18T06:29:19.726452+00:00",
+      "fetchedAt": "2026-12-18T09:47:40.678375+00:00",
+      "lastAttemptAt": "2026-12-18T09:47:40.678375+00:00",
       "url": "https://openapi.twse.com.tw/v1/announcement/notice",
       "error": null,
       "sha256": "4bd0ac94f01d8731e1e4407c90af24f3d16d4ff24e13e09b9247e92e5160e216",
@@ -34,8 +34,8 @@
     },
     "twse_halt": {
       "status": "received",
-      "fetchedAt": "2026-12-18T06:29:19.981677+00:00",
-      "lastAttemptAt": "2026-12-18T06:29:19.981677+00:00",
+      "fetchedAt": "2026-12-18T09:47:40.893074+00:00",
+      "lastAttemptAt": "2026-12-18T09:47:40.893074+00:00",
       "url": "https://openapi.twse.com.tw/v1/exchangeReport/TWTAWU",
       "error": null,
       "sha256": "6c745b6ca0dddca28b60267323e86f9aaf9fae6e0db7282d1df64821f8fb58cc",
@@ -46,8 +46,8 @@
     },
     "tpex_disposal": {
       "status": "received",
-      "fetchedAt": "2026-12-18T06:29:19.343024+00:00",
-      "lastAttemptAt": "2026-12-18T06:29:19.343024+00:00",
+      "fetchedAt": "2026-12-18T09:47:40.306125+00:00",
+      "lastAttemptAt": "2026-12-18T09:47:40.306125+00:00",
       "url": "https://www.tpex.org.tw/openapi/v1/tpex_disposal_information",
       "error": null,
       "sha256": "8ee8d734b6c09bb119db71a93decd5d9ed77a8190488e94b101d1853413eba10",
@@ -58,8 +58,8 @@
     },
     "tpex_attention": {
       "status": "received",
-      "fetchedAt": "2026-12-18T06:29:19.728434+00:00",
-      "lastAttemptAt": "2026-12-18T06:29:19.728434+00:00",
+      "fetchedAt": "2026-12-18T09:47:40.687981+00:00",
+      "lastAttemptAt": "2026-12-18T09:47:40.687981+00:00",
       "url": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
       "error": null,
       "sha256": "cbb41bbb59569a7afbdd5058d7fc0d272e7079ca2151b706daeb155d7c6737b3",
@@ -70,8 +70,8 @@
     },
     "tpex_halt": {
       "status": "received",
-      "fetchedAt": "2026-12-18T06:29:19.982158+00:00",
-      "lastAttemptAt": "2026-12-18T06:29:19.982158+00:00",
+      "fetchedAt": "2026-12-18T09:47:40.915606+00:00",
+      "lastAttemptAt": "2026-12-18T09:47:40.915606+00:00",
       "url": "https://www.tpex.org.tw/openapi/v1/tpex_spendi_history",
       "error": null,
       "sha256": "37be64a6bfe08742ca6dfeccf6546182e453e23baf83a2ba58b055835b756aa5",
@@ -11421,6 +11421,17 @@
       "tradabilityVerified": false,
       "pointInTimeVerified": false
     },
+    "4565": {
+      "fetchHealthy": true,
+      "assessment": "unknown",
+      "flags": [],
+      "events": [],
+      "issues": [
+        "櫃買中心注意公告：尚未取得今日注意公告，不能判定今日沒有注意股票"
+      ],
+      "tradabilityVerified": false,
+      "pointInTimeVerified": false
+    },
     "4566": {
       "fetchHealthy": true,
       "assessment": "unknown",
@@ -20066,6 +20077,17 @@
       "tradabilityVerified": false,
       "pointInTimeVerified": false
     },
+    "7801": {
+      "fetchHealthy": true,
+      "assessment": "unknown",
+      "flags": [],
+      "events": [],
+      "issues": [
+        "櫃買中心注意公告：尚未取得今日注意公告，不能判定今日沒有注意股票"
+      ],
+      "tradabilityVerified": false,
+      "pointInTimeVerified": false
+    },
     "7803": {
       "fetchHealthy": true,
       "assessment": "unknown",
@@ -20309,6 +20331,17 @@
       "pointInTimeVerified": false
     },
     "7869": {
+      "fetchHealthy": true,
+      "assessment": "unknown",
+      "flags": [],
+      "events": [],
+      "issues": [
+        "櫃買中心注意公告：尚未取得今日注意公告，不能判定今日沒有注意股票"
+      ],
+      "tradabilityVerified": false,
+      "pointInTimeVerified": false
+    },
+    "7872": {
       "fetchHealthy": true,
       "assessment": "unknown",
       "flags": [],
