@@ -7,28 +7,27 @@
   "warnings": [
     "EPS 加速值：28 檔資料不足，不應解讀為零成長",
     "內部人轉讓近 30 日查詢不完整，不能判定沒有轉讓",
-    "連續三個月營收：1763 檔尚未備齊，不以單月代替三個月",
+    "連續三個月營收：1774 檔尚未備齊，不以單月代替三個月",
     "資料完整度分數不是勝率；2～8 週策略仍需用還原行情及公告時間驗證",
     "29 檔缺少可用的當日逐日行情；需區分停牌、無成交與抓取缺漏",
     "OHLCV 與還原因子已開始保存；公司行動仍待官方核對，尚非可交易回測",
     "三大法人當日覆蓋率 93.2% 低於 95%：缺漏股票仍沿用舊值或無值，須查來源失敗原因",
     "主力買賣超當日覆蓋率 70.0% 低於 85%：缺漏股票仍沿用舊值或無值，須查來源失敗原因",
     "29 檔實際行情日不同於快照標示，需查明停牌、無成交或漏抓",
-    "已接入官方處置、注意及停復牌公告；未列出不代表可正常交易",
-    "最新夜間作業日期早於行情日期；本行情日的完整分析尚未確認"
+    "已接入官方處置、注意及停復牌公告；未列出不代表可正常交易"
   ],
   "readiness": {
     "techReady": 1960,
     "marketReady": 1989,
     "financialReady": 0,
     "institutionalReady": 1853,
-    "newsReady": 0
+    "newsReady": 1985
   },
   "epsAccelerationReadyCount": 1961,
   "insiderTransferCompleteCount": 0,
-  "revenueThreeMonthReadyCount": 226,
+  "revenueThreeMonthReadyCount": 215,
   "stageCounts": {
-    "official-chip": 1989
+    "full": 1989
   },
   "swingValidation": {
     "horizonTradingDays": [
@@ -91,13 +90,14 @@
     },
     "news": {
       "status": {
-        "missing_or_deferred": 1989
+        "received_date_requires_review": 1980,
+        "missing_or_deferred": 9
       },
       "currentRatio": 0.0
     },
     "financial": {
       "income": {
-        "complete": 1986,
+        "complete": 1988,
         "incomplete": 0
       },
       "revenue": {
@@ -105,11 +105,11 @@
         "incomplete": 0
       },
       "balance": {
-        "complete": 1986,
+        "complete": 1988,
         "incomplete": 0
       },
       "profile": {
-        "complete": 1445,
+        "complete": 1447,
         "incomplete": 0
       },
       "eps": {
@@ -134,10 +134,10 @@
     "reviewRequiredCount": 42
   },
   "nightlyFull": {
-    "dataDate": "20261218",
+    "dataDate": "20261221",
     "status": "completed",
-    "startedAt": "2026-12-18T13:00:02.245816+00:00",
-    "finishedAt": "2026-12-18T14:42:39.797449+00:00",
+    "startedAt": "2026-12-21T13:00:02.419628+00:00",
+    "finishedAt": "2026-12-21T14:44:20.153132+00:00",
     "fullExitCode": 0,
     "insiderExitCode": 0,
     "futuresExitCode": 0,
@@ -146,12 +146,12 @@
     "reportsExitCode": 0,
     "publicationExitCode": null,
     "failurePhase": null,
-    "fullRunId": "20261218-210020-e8a3b709"
+    "fullRunId": "20261221-210016-56fee997"
   },
   "swingBacktest": {
     "status": "validated_sample_available",
-    "signalCount": 864,
-    "independentSignalCount": 333,
+    "signalCount": 866,
+    "independentSignalCount": 334,
     "tradeCount": 779,
     "pointInTimeConsistentTradeCount": 443,
     "horizons": [
@@ -161,5 +161,5 @@
     ]
   },
   "earlyBreakoutDate": "20261221",
-  "generatedAt": "2026-12-21T12:42:43.476204+00:00"
+  "generatedAt": "2026-12-21T14:44:46.217296+00:00"
 }

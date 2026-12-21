@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T20:41:36.536476+08:00",
+  "generatedAt": "2026-12-21T22:43:10.964022+08:00",
   "status": "validated_sample_available",
   "signalDefinition": "full stage likely=true; same-code signals separated by at least 10 trading sessions",
-  "signalCount": 864,
-  "independentSignalCount": 333,
+  "signalCount": 866,
+  "independentSignalCount": 334,
   "tradeCount": 779,
   "pointInTimeConsistentTradeCount": 443,
   "horizons": [
@@ -66,7 +66,7 @@
   },
   "rejected": {
     "missing_or_invalid_bar": 171,
-    "insufficient_future_sessions": 49
+    "insufficient_future_sessions": 52
   },
   "assumptions": {
     "entry": "next verified trading-session adjusted open",
