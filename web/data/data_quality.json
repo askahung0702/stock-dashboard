@@ -14,7 +14,6 @@
     "三大法人當日覆蓋率 90.3% 低於 95%：缺漏股票仍沿用舊值或無值，須查來源失敗原因",
     "主力買賣超當日覆蓋率 67.0% 低於 85%：缺漏股票仍沿用舊值或無值，須查來源失敗原因",
     "50 檔實際行情日不同於快照標示，需查明停牌、無成交或漏抓",
-    "部分官方交易公告收取失敗；舊公告只供核對，不代表狀態已更新",
     "已接入官方處置、注意及停復牌公告；未列出不代表可正常交易",
     "最新夜間作業日期早於行情日期；本行情日的完整分析尚未確認"
   ],
@@ -29,7 +28,7 @@
   "insiderTransferCompleteCount": 0,
   "revenueThreeMonthReadyCount": 226,
   "stageCounts": {
-    "close": 1989
+    "official-chip": 1989
   },
   "swingValidation": {
     "horizonTradingDays": [
@@ -130,9 +129,9 @@
   "officialTradingAnnouncements": {
     "date": "20261222",
     "evaluationDate": "2026-12-22",
-    "fetchedSourceCount": 3,
+    "fetchedSourceCount": 6,
     "sourceCount": 6,
-    "reviewRequiredCount": 29
+    "reviewRequiredCount": 35
   },
   "nightlyFull": {
     "dataDate": "20261221",
@@ -162,5 +161,5 @@
     ]
   },
   "earlyBreakoutDate": "20261222",
-  "generatedAt": "2026-12-22T10:14:12.468606+00:00"
+  "generatedAt": "2026-12-22T12:42:25.428335+00:00"
 }
