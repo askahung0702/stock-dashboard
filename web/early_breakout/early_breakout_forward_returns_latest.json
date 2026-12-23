@@ -1,15 +1,15 @@
 {
   "snapshot_start": "20260317",
-  "snapshot_end": "20261222",
-  "snapshot_count": 189,
-  "candidate_rows": 3586,
+  "snapshot_end": "20261223",
+  "snapshot_count": 190,
+  "candidate_rows": 3575,
   "weeks": [
     1,
     2,
     3,
     4
   ],
-  "latest_snapshot_pending": "20261222",
+  "latest_snapshot_pending": "20261223",
   "groups": {
     "ma2060_early_all": {
       "variant": "ma2060",
@@ -18,30 +18,30 @@
       "screen_style_label": "早期起漲",
       "scope": "all",
       "scope_label": "全部候選",
-      "sample_count_max": 2879,
+      "sample_count_max": 2874,
       "1w": {
-        "count": 2879,
-        "avg_return_pct": 2.14,
+        "count": 2874,
+        "avg_return_pct": 2.17,
         "median_return_pct": -0.39,
-        "win_rate_pct": 46.89
+        "win_rate_pct": 47.01
       },
       "2w": {
-        "count": 2874,
-        "avg_return_pct": 3.72,
-        "median_return_pct": 0.41,
-        "win_rate_pct": 51.08
+        "count": 2864,
+        "avg_return_pct": 3.75,
+        "median_return_pct": 0.42,
+        "win_rate_pct": 51.15
       },
       "3w": {
-        "count": 2862,
-        "avg_return_pct": 5.96,
-        "median_return_pct": 1.29,
-        "win_rate_pct": 53.18
+        "count": 2852,
+        "avg_return_pct": 5.99,
+        "median_return_pct": 1.34,
+        "win_rate_pct": 53.3
       },
       "4w": {
-        "count": 2847,
-        "avg_return_pct": 6.47,
-        "median_return_pct": 0.65,
-        "win_rate_pct": 51.67
+        "count": 2837,
+        "avg_return_pct": 6.5,
+        "median_return_pct": 0.7,
+        "win_rate_pct": 51.78
       }
     },
     "ma2060_early_focus": {
@@ -51,30 +51,30 @@
       "screen_style_label": "早期起漲",
       "scope": "focus",
       "scope_label": "Focus",
-      "sample_count_max": 1801,
+      "sample_count_max": 1800,
       "1w": {
-        "count": 1801,
-        "avg_return_pct": 0.69,
-        "median_return_pct": -0.35,
-        "win_rate_pct": 47.08
+        "count": 1800,
+        "avg_return_pct": 0.72,
+        "median_return_pct": -0.34,
+        "win_rate_pct": 47.17
       },
       "2w": {
-        "count": 1799,
-        "avg_return_pct": 2.14,
-        "median_return_pct": 0.37,
-        "win_rate_pct": 50.86
+        "count": 1797,
+        "avg_return_pct": 2.15,
+        "median_return_pct": 0.4,
+        "win_rate_pct": 50.92
       },
       "3w": {
-        "count": 1796,
-        "avg_return_pct": 4.01,
+        "count": 1794,
+        "avg_return_pct": 4.02,
         "median_return_pct": 1.1,
-        "win_rate_pct": 53.45
+        "win_rate_pct": 53.51
       },
       "4w": {
-        "count": 1795,
-        "avg_return_pct": 4.74,
-        "median_return_pct": 0.48,
-        "win_rate_pct": 51.2
+        "count": 1793,
+        "avg_return_pct": 4.76,
+        "median_return_pct": 0.49,
+        "win_rate_pct": 51.25
       }
     },
     "ma2060_continuation_all": {
@@ -150,30 +150,30 @@
       "screen_style_label": "早期起漲",
       "scope": "all",
       "scope_label": "全部候選",
-      "sample_count_max": 2841,
+      "sample_count_max": 2834,
       "1w": {
-        "count": 2841,
-        "avg_return_pct": 1.8,
-        "median_return_pct": -0.2,
-        "win_rate_pct": 48.43
+        "count": 2834,
+        "avg_return_pct": 1.82,
+        "median_return_pct": -0.18,
+        "win_rate_pct": 48.55
       },
       "2w": {
-        "count": 2836,
-        "avg_return_pct": 3.26,
-        "median_return_pct": 0.73,
-        "win_rate_pct": 52.5
+        "count": 2825,
+        "avg_return_pct": 3.29,
+        "median_return_pct": 0.76,
+        "win_rate_pct": 52.6
       },
       "3w": {
-        "count": 2828,
-        "avg_return_pct": 5.74,
-        "median_return_pct": 1.92,
-        "win_rate_pct": 55.34
+        "count": 2817,
+        "avg_return_pct": 5.77,
+        "median_return_pct": 1.94,
+        "win_rate_pct": 55.45
       },
       "4w": {
-        "count": 2808,
-        "avg_return_pct": 6.18,
-        "median_return_pct": 1.29,
-        "win_rate_pct": 52.6
+        "count": 2797,
+        "avg_return_pct": 6.22,
+        "median_return_pct": 1.35,
+        "win_rate_pct": 52.74
       }
     },
     "ma1854_early_focus": {
@@ -186,27 +186,27 @@
       "sample_count_max": 1789,
       "1w": {
         "count": 1789,
-        "avg_return_pct": 1.06,
-        "median_return_pct": -0.2,
-        "win_rate_pct": 48.18
+        "avg_return_pct": 1.08,
+        "median_return_pct": -0.19,
+        "win_rate_pct": 48.24
       },
       "2w": {
-        "count": 1787,
+        "count": 1786,
         "avg_return_pct": 2.26,
-        "median_return_pct": 0.63,
-        "win_rate_pct": 52.04
+        "median_return_pct": 0.66,
+        "win_rate_pct": 52.07
       },
       "3w": {
-        "count": 1786,
+        "count": 1785,
         "avg_return_pct": 4.39,
         "median_return_pct": 1.8,
-        "win_rate_pct": 55.26
+        "win_rate_pct": 55.29
       },
       "4w": {
-        "count": 1784,
-        "avg_return_pct": 5.03,
-        "median_return_pct": 0.83,
-        "win_rate_pct": 51.96
+        "count": 1783,
+        "avg_return_pct": 5.04,
+        "median_return_pct": 0.87,
+        "win_rate_pct": 51.99
       }
     },
     "ma1854_continuation_all": {
