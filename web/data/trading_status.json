@@ -1,29 +1,29 @@
 {
   "schemaVersion": 1,
-  "date": "20261224",
-  "evaluatedAt": "2026-12-24T14:44:20.703200+00:00",
-  "evaluationDate": "2026-12-24",
-  "universeCount": 1987,
-  "reviewRequiredCount": 41,
+  "date": "20261228",
+  "evaluatedAt": "2026-12-28T13:01:20.475937+00:00",
+  "evaluationDate": "2026-12-28",
+  "universeCount": 1988,
+  "reviewRequiredCount": 31,
   "fetchedSourceCount": 6,
   "sourceCount": 6,
   "sources": {
     "twse_disposal": {
       "status": "received",
-      "fetchedAt": "2026-12-24T14:36:45.639683+00:00",
-      "lastAttemptAt": "2026-12-24T14:36:45.639683+00:00",
+      "fetchedAt": "2026-12-28T13:01:19.585717+00:00",
+      "lastAttemptAt": "2026-12-28T13:01:19.585717+00:00",
       "url": "https://openapi.twse.com.tw/v1/announcement/punish",
       "error": null,
-      "sha256": "d7cc80c7f169bfa4d7417000f85935613821b1a4d5d4a493a453a2d84e531dc0",
+      "sha256": "59957b9719c766e909a819a8ed31fa4d1fc4193b6aca48feef3f0009c2263fdf",
       "label": "證交所處置公告",
       "market": "TWSE",
-      "eventCount": 3,
+      "eventCount": 2,
       "latestAnnouncementDate": "2026-12-18"
     },
     "twse_attention": {
       "status": "received_empty",
-      "fetchedAt": "2026-12-24T14:36:49.071088+00:00",
-      "lastAttemptAt": "2026-12-24T14:36:49.071088+00:00",
+      "fetchedAt": "2026-12-28T13:01:19.999900+00:00",
+      "lastAttemptAt": "2026-12-28T13:01:19.999900+00:00",
       "url": "https://openapi.twse.com.tw/v1/announcement/notice",
       "error": null,
       "sha256": "4bd0ac94f01d8731e1e4407c90af24f3d16d4ff24e13e09b9247e92e5160e216",
@@ -34,8 +34,8 @@
     },
     "twse_halt": {
       "status": "received",
-      "fetchedAt": "2026-12-24T14:36:49.318860+00:00",
-      "lastAttemptAt": "2026-12-24T14:36:49.318860+00:00",
+      "fetchedAt": "2026-12-28T13:01:20.217661+00:00",
+      "lastAttemptAt": "2026-12-28T13:01:20.217661+00:00",
       "url": "https://openapi.twse.com.tw/v1/exchangeReport/TWTAWU",
       "error": null,
       "sha256": "6c745b6ca0dddca28b60267323e86f9aaf9fae6e0db7282d1df64821f8fb58cc",
@@ -46,32 +46,32 @@
     },
     "tpex_disposal": {
       "status": "received",
-      "fetchedAt": "2026-12-24T14:36:45.640008+00:00",
-      "lastAttemptAt": "2026-12-24T14:36:45.640008+00:00",
+      "fetchedAt": "2026-12-28T13:01:19.586231+00:00",
+      "lastAttemptAt": "2026-12-28T13:01:19.586231+00:00",
       "url": "https://www.tpex.org.tw/openapi/v1/tpex_disposal_information",
       "error": null,
-      "sha256": "1cae9f5414fb80ff72f0bbf4832856471758b238a02b70b87494b54c1772b413",
+      "sha256": "16853b66b65d189a02c5ef00bd05c662ca128131fad58b26a20642e1e55d1d60",
       "label": "櫃買中心處置公告",
       "market": "TPEX",
-      "eventCount": 12,
-      "latestAnnouncementDate": "2026-12-23"
+      "eventCount": 15,
+      "latestAnnouncementDate": "2026-12-28"
     },
     "tpex_attention": {
       "status": "received",
-      "fetchedAt": "2026-12-24T14:36:49.070461+00:00",
-      "lastAttemptAt": "2026-12-24T14:36:49.070461+00:00",
+      "fetchedAt": "2026-12-28T13:01:20.008914+00:00",
+      "lastAttemptAt": "2026-12-28T13:01:20.008914+00:00",
       "url": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
       "error": null,
-      "sha256": "17416da1bde34a159aa38624847816819b70bf8887ab0e7227579679d3876e50",
+      "sha256": "14a996e512dc5b3a6ac751d26a8d21d102a1acebfa06746d6128887fd06c1243",
       "label": "櫃買中心注意公告",
       "market": "TPEX",
-      "eventCount": 51,
-      "latestAnnouncementDate": "2026-12-24"
+      "eventCount": 36,
+      "latestAnnouncementDate": "2026-12-28"
     },
     "tpex_halt": {
       "status": "received",
-      "fetchedAt": "2026-12-24T14:36:49.285977+00:00",
-      "lastAttemptAt": "2026-12-24T14:36:49.285977+00:00",
+      "fetchedAt": "2026-12-28T13:01:20.238597+00:00",
+      "lastAttemptAt": "2026-12-28T13:01:20.238597+00:00",
       "url": "https://www.tpex.org.tw/openapi/v1/tpex_spendi_history",
       "error": null,
       "sha256": "33fe549c490ce5eb0ead4057e798cf8c94531efe979e9b8dad05bbec7c100c8f",
@@ -2319,9 +2319,25 @@
     },
     "1784": {
       "fetchHealthy": true,
-      "assessment": "unknown",
-      "flags": [],
-      "events": [],
+      "assessment": "review_required",
+      "flags": [
+        "recent_attention"
+      ],
+      "events": [
+        {
+          "kind": "attention",
+          "announcedDate": "2026-12-28",
+          "detail": "最近六個營業日(含當日)累積之最後成交價漲幅達30.76%，當日之成交量較最近六十個營業日日平均成交量放大9.28倍(第三款)",
+          "code": "1784",
+          "name": "訊聯",
+          "market": "TPEX",
+          "source": "tpex_attention",
+          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
+          "id": "610aa8aa6902837f4d88115622fd00ed25f9136833f2abc1313b81aa553327ee",
+          "payloadFirstSeenAt": "2026-12-28T13:01:20.008914+00:00",
+          "sourceFresh": true
+        }
+      ],
       "issues": [],
       "tradabilityVerified": false,
       "pointInTimeVerified": false
@@ -2384,28 +2400,9 @@
     },
     "1795": {
       "fetchHealthy": true,
-      "assessment": "review_required",
-      "flags": [
-        "disposal"
-      ],
-      "events": [
-        {
-          "kind": "disposal",
-          "announcedDate": "2026-12-17",
-          "startDate": "2026-12-18",
-          "endDate": "2026-12-24",
-          "detail": "１處置原因：該有價證券之交易，連續三個營業日達本公司「公布注意交易資訊」標準。\n２處置期間：自民國一百十五年十二月十八日起至一百十五年十二月二十四日﹝五個營業日，如遇：ａ有價證券最後交易日在處置期間，僅處置至最後交易日，ｂ有價證券停止買賣、全日暫停交易則順延執行，ｃ開休市日變動則調整處置迄日〕。\n３處置措施：\nａ以人工管制之撮合終端機執行撮合作業（約每二分鐘撮合一次）。\nｂ投資人每日委託買賣該有價證券數量單筆達十交易單位或多筆累積達三十交易單位以上時，應就其當日已委託之買賣，向該投資人收取全部之買進價金或賣出證券。\nｃ信用交易部分，應收足融資自備款或融券保證金。有關信用交易了結部分，則依相關規定辦理。\n",
-          "code": "1795",
-          "name": "美時",
-          "market": "TWSE",
-          "source": "twse_disposal",
-          "sourceUrl": "https://openapi.twse.com.tw/v1/announcement/punish",
-          "id": "36bce5fc04a2c13fb3c837cb13ac9b62498ac0f10536ac3165583b0e3c30f11d",
-          "payloadFirstSeenAt": "2026-12-24T06:57:49.803644+00:00",
-          "sourceFresh": true,
-          "phase": "announced_period"
-        }
-      ],
+      "assessment": "unknown",
+      "flags": [],
+      "events": [],
       "issues": [
         "證交所注意公告：尚未取得今日注意公告，不能判定今日沒有注意股票"
       ],
@@ -7005,7 +7002,7 @@
           "source": "tpex_attention",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
           "id": "a94fe83dcc14bea641942124beefa1c9a1a1172d2b76cd5e52b8d2a2378dc933",
-          "payloadFirstSeenAt": "2026-12-24T12:37:00.345005+00:00",
+          "payloadFirstSeenAt": "2026-12-28T13:01:20.008914+00:00",
           "sourceFresh": true
         }
       ],
@@ -7102,25 +7099,9 @@
     },
     "3105": {
       "fetchHealthy": true,
-      "assessment": "review_required",
-      "flags": [
-        "recent_attention"
-      ],
-      "events": [
-        {
-          "kind": "attention",
-          "announcedDate": "2026-12-23",
-          "detail": "最近六個營業日(自當日之前一個營業日起)之當日沖銷成交量占總成交量比率達73.31%，當日之前一個營業日當日沖銷成交量占總成交量達76.97%（第十三款)",
-          "code": "3105",
-          "name": "穩懋",
-          "market": "TPEX",
-          "source": "tpex_attention",
-          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
-          "id": "cda450e99655fb4d0b9be83802acf58a8983df2b9ae3450277e49661f0b39a8c",
-          "payloadFirstSeenAt": "2026-12-24T12:37:00.345005+00:00",
-          "sourceFresh": true
-        }
-      ],
+      "assessment": "unknown",
+      "flags": [],
+      "events": [],
       "issues": [],
       "tradabilityVerified": false,
       "pointInTimeVerified": false
@@ -7281,25 +7262,9 @@
     },
     "3163": {
       "fetchHealthy": true,
-      "assessment": "review_required",
-      "flags": [
-        "recent_attention"
-      ],
-      "events": [
-        {
-          "kind": "attention",
-          "announcedDate": "2026-12-23",
-          "detail": "最近六個營業日(自當日之前一個營業日起)之當日沖銷成交量占總成交量比率達67.83%，當日之前一個營業日當日沖銷成交量占總成交量達75.33%（第十三款)",
-          "code": "3163",
-          "name": "波若威",
-          "market": "TPEX",
-          "source": "tpex_attention",
-          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
-          "id": "129f1f60681e3caafbcad86d98a2a79db0685a0fd8931173de13b246dc1634f7",
-          "payloadFirstSeenAt": "2026-12-24T12:37:00.345005+00:00",
-          "sourceFresh": true
-        }
-      ],
+      "assessment": "unknown",
+      "flags": [],
+      "events": [],
       "issues": [],
       "tradabilityVerified": false,
       "pointInTimeVerified": false
@@ -7634,19 +7599,6 @@
       "events": [
         {
           "kind": "attention",
-          "announcedDate": "2026-12-23",
-          "detail": "最近六個營業日(含當日)累積之最後成交價漲幅達52.35%(第一款)",
-          "code": "3259",
-          "name": "鑫創",
-          "market": "TPEX",
-          "source": "tpex_attention",
-          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
-          "id": "0a3949f515c37bfa27545257a89f44b66e6e843c421df9408db8c93c8006f486",
-          "payloadFirstSeenAt": "2026-12-24T12:37:00.345005+00:00",
-          "sourceFresh": true
-        },
-        {
-          "kind": "attention",
           "announcedDate": "2026-12-24",
           "detail": "最近六個營業日(含當日)累積之最後成交價漲幅達59.32%(第一款)",
           "code": "3259",
@@ -7655,7 +7607,7 @@
           "source": "tpex_attention",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
           "id": "3c0e0f7c682cdca65d97f91cc5460d0fc573bc3a15cebb24f56adfe4f8ba4283",
-          "payloadFirstSeenAt": "2026-12-24T12:37:00.345005+00:00",
+          "payloadFirstSeenAt": "2026-12-28T13:01:20.008914+00:00",
           "sourceFresh": true
         },
         {
@@ -7670,9 +7622,22 @@
           "source": "tpex_disposal",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_disposal_information",
           "id": "8cb72d7a99998af79b68e7ea008a4bb65f2ba891df2e9fddcc3f0b80a5fe1502",
-          "payloadFirstSeenAt": "2026-12-24T06:57:49.804178+00:00",
+          "payloadFirstSeenAt": "2026-12-28T13:01:19.586231+00:00",
           "sourceFresh": true,
           "phase": "announced_period"
+        },
+        {
+          "kind": "attention",
+          "announcedDate": "2026-12-28",
+          "detail": "最近六個營業日(含當日)累積之最後成交價漲幅達59.19%(第一款)",
+          "code": "3259",
+          "name": "鑫創",
+          "market": "TPEX",
+          "source": "tpex_attention",
+          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
+          "id": "8d1bacd208a7efe1f1acc5db6942111b144f109ce0de7ab94b2b4e969ee21f3e",
+          "payloadFirstSeenAt": "2026-12-28T13:01:20.008914+00:00",
+          "sourceFresh": true
         }
       ],
       "issues": [],
@@ -8257,9 +8222,25 @@
     },
     "3441": {
       "fetchHealthy": true,
-      "assessment": "unknown",
-      "flags": [],
-      "events": [],
+      "assessment": "review_required",
+      "flags": [
+        "recent_attention"
+      ],
+      "events": [
+        {
+          "kind": "attention",
+          "announcedDate": "2026-12-28",
+          "detail": "最近六個營業日(含當日)之累積週轉率為57.33%，當日週轉率達15.81%(第十款)",
+          "code": "3441",
+          "name": "聯一光",
+          "market": "TPEX",
+          "source": "tpex_attention",
+          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
+          "id": "0ff7e13f444fccae2fee9ddce2da825524fa36902aaf037bd8ce0514ba2ee46d",
+          "payloadFirstSeenAt": "2026-12-28T13:01:20.008914+00:00",
+          "sourceFresh": true
+        }
+      ],
       "issues": [],
       "tradabilityVerified": false,
       "pointInTimeVerified": false
@@ -8409,10 +8390,8 @@
     },
     "3491": {
       "fetchHealthy": true,
-      "assessment": "review_required",
-      "flags": [
-        "recent_attention"
-      ],
+      "assessment": "unknown",
+      "flags": [],
       "events": [
         {
           "kind": "resume",
@@ -8427,19 +8406,6 @@
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_spendi_history",
           "id": "1a302c234d98f99427382bb0ac6257d8d72bce731d01f327d27bed5f84c1cc66",
           "payloadFirstSeenAt": "2026-12-22T06:37:08.997814+00:00",
-          "sourceFresh": true
-        },
-        {
-          "kind": "attention",
-          "announcedDate": "2026-12-23",
-          "detail": "當日本益比為102.14、股價淨值比為22.37且為其所屬產業類別股價淨值比之5.1倍、當日週轉率達6.09%(第六款)",
-          "code": "3491",
-          "name": "昇達科",
-          "market": "TPEX",
-          "source": "tpex_attention",
-          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
-          "id": "c782d6d0e80330b8fb5e337e9548adc94758a1c3c34f758981d7198f12dfaf13",
-          "payloadFirstSeenAt": "2026-12-24T12:37:00.345005+00:00",
           "sourceFresh": true
         }
       ],
@@ -8826,19 +8792,6 @@
       "events": [
         {
           "kind": "attention",
-          "announcedDate": "2026-12-23",
-          "detail": "最近六個營業日(含當日)累積之最後成交價漲幅達35.14%(第一款)當日之成交量較最近六十個營業日日平均成交量放大14.52倍(第三款)",
-          "code": "3558",
-          "name": "神準",
-          "market": "TPEX",
-          "source": "tpex_attention",
-          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
-          "id": "e5942cc112126faf3ae5c8c49e5985ce16981da514c5c0362d1f1ad2eb484fb5",
-          "payloadFirstSeenAt": "2026-12-24T12:37:00.345005+00:00",
-          "sourceFresh": true
-        },
-        {
-          "kind": "attention",
           "announcedDate": "2026-12-24",
           "detail": "最近六個營業日(含當日)累積之最後成交價漲幅達35.45%(第一款)當日之成交量較最近六十個營業日日平均成交量放大5.22倍(第三款)",
           "code": "3558",
@@ -8847,7 +8800,7 @@
           "source": "tpex_attention",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
           "id": "c57c835c92e780f85bb062fdf8655c4f950bc34ce458b7948d20e337c536f1cc",
-          "payloadFirstSeenAt": "2026-12-24T12:37:00.345005+00:00",
+          "payloadFirstSeenAt": "2026-12-28T13:01:20.008914+00:00",
           "sourceFresh": true
         }
       ],
@@ -8885,7 +8838,7 @@
           "source": "tpex_disposal",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_disposal_information",
           "id": "a5a7ebe94c433c977ba9a74e207a8e4212e4b351c3bc5aa4ebee66cdf890fe80",
-          "payloadFirstSeenAt": "2026-12-24T06:57:49.804178+00:00",
+          "payloadFirstSeenAt": "2026-12-28T13:01:19.586231+00:00",
           "sourceFresh": true,
           "phase": "announced_period"
         }
@@ -9281,7 +9234,20 @@
           "source": "tpex_attention",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
           "id": "4a01f73f0943ed96b92e0d3da60f2012e7ae6a057fc1bb2d0e74e8aec7ac3805",
-          "payloadFirstSeenAt": "2026-12-24T12:37:00.345005+00:00",
+          "payloadFirstSeenAt": "2026-12-28T13:01:20.008914+00:00",
+          "sourceFresh": true
+        },
+        {
+          "kind": "attention",
+          "announcedDate": "2026-12-28",
+          "detail": "最近六個營業日(含當日)累積之最後成交價漲幅達39.73%(第一款)",
+          "code": "3664",
+          "name": "安瑞-KY",
+          "market": "TPEX",
+          "source": "tpex_attention",
+          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
+          "id": "cb5bd9a9a34d10779bfa7bafd23c5f7b474051c75ecc48c150ac3d739ac52568",
+          "payloadFirstSeenAt": "2026-12-28T13:01:20.008914+00:00",
           "sourceFresh": true
         }
       ],
@@ -9890,25 +9856,9 @@
     },
     "4147": {
       "fetchHealthy": true,
-      "assessment": "review_required",
-      "flags": [
-        "recent_attention"
-      ],
-      "events": [
-        {
-          "kind": "attention",
-          "announcedDate": "2026-12-23",
-          "detail": "最近六個營業日(含當日)累積之最後成交價漲幅達27.11%，當日之成交量較最近六十個營業日日平均成交量放大6.92倍(第三款)",
-          "code": "4147",
-          "name": "中裕",
-          "market": "TPEX",
-          "source": "tpex_attention",
-          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
-          "id": "95e7dff0c3bdad1e856f26cb366444d7745b1011d42c4c45a9f5f9f62d4939ec",
-          "payloadFirstSeenAt": "2026-12-24T12:37:00.345005+00:00",
-          "sourceFresh": true
-        }
-      ],
+      "assessment": "unknown",
+      "flags": [],
+      "events": [],
       "issues": [],
       "tradabilityVerified": false,
       "pointInTimeVerified": false
@@ -10089,19 +10039,6 @@
         },
         {
           "kind": "attention",
-          "announcedDate": "2026-12-23",
-          "detail": "最近三十個營業日(含當日)起迄兩個營業日之最後成交價漲幅達164.54%(第二款)最近六十個營業日(含當日)起迄兩個營業日之最後成交價漲幅達390.72%(第二款)最近九十個營業日(含當日)起迄兩個營業日之最後成交價漲幅達448.02%(第二款)",
-          "code": "4174",
-          "name": "浩鼎",
-          "market": "TPEX",
-          "source": "tpex_attention",
-          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
-          "id": "c7948252ff2c9acf833ba02696c7434643cb12baacf6d6dbe086996eb55dc7f4",
-          "payloadFirstSeenAt": "2026-12-24T12:37:00.345005+00:00",
-          "sourceFresh": true
-        },
-        {
-          "kind": "attention",
           "announcedDate": "2026-12-24",
           "detail": "最近六個營業日(含當日)累積之最後成交價漲幅達43.32%(第一款)最近三十個營業日(含當日)起迄兩個營業日之最後成交價漲幅達164.46%(第二款)最近六十個營業日(含當日)起迄兩個營業日之最後成交價漲幅達390.79%(第二款)最近九十個營業日(含當日)起迄兩個營業日之最後成交價漲幅達511.85%(第二款)",
           "code": "4174",
@@ -10110,7 +10047,20 @@
           "source": "tpex_attention",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
           "id": "fb56f72fb6f4b3b0964b49830f2d3e834f735bdcfd03215e638f1f893f1892ba",
-          "payloadFirstSeenAt": "2026-12-24T12:37:00.345005+00:00",
+          "payloadFirstSeenAt": "2026-12-28T13:01:20.008914+00:00",
+          "sourceFresh": true
+        },
+        {
+          "kind": "attention",
+          "announcedDate": "2026-12-28",
+          "detail": "最近六個營業日(含當日)累積之最後成交價漲幅達48.11%(第一款)最近三十個營業日(含當日)起迄兩個營業日之最後成交價漲幅達171.18%(第二款)最近六十個營業日(含當日)起迄兩個營業日之最後成交價漲幅達442.37%(第二款)最近九十個營業日(含當日)起迄兩個營業日之最後成交價漲幅達557.94%(第二款)",
+          "code": "4174",
+          "name": "浩鼎",
+          "market": "TPEX",
+          "source": "tpex_attention",
+          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
+          "id": "405f9ab16aa1034b749b7f31b2c4ccfd69d990d3a6fe28cb9612cf6026eb7e62",
+          "payloadFirstSeenAt": "2026-12-28T13:01:20.008914+00:00",
           "sourceFresh": true
         }
       ],
@@ -10192,22 +10142,10 @@
       "assessment": "review_required",
       "flags": [
         "disposal",
-        "recent_attention"
+        "recent_attention",
+        "upcoming_disposal"
       ],
       "events": [
-        {
-          "kind": "attention",
-          "announcedDate": "2026-12-23",
-          "detail": "最近六個營業日(含當日)累積之最後成交價漲幅達46.6%(第一款)最近三十個營業日(含當日)起迄兩個營業日之最後成交價漲幅達129.94%(第二款)",
-          "code": "4198",
-          "name": "欣大健康",
-          "market": "TPEX",
-          "source": "tpex_attention",
-          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
-          "id": "47c2ccdb87682b42e1e8612f4083563d3f1df1bcb0283483090d03ecdf90971f",
-          "payloadFirstSeenAt": "2026-12-24T12:37:00.345005+00:00",
-          "sourceFresh": true
-        },
         {
           "kind": "disposal",
           "announcedDate": "2026-12-22",
@@ -10220,7 +10158,7 @@
           "source": "tpex_disposal",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_disposal_information",
           "id": "63dda63ee72773663baf6615eecfa76ac7e5449fb25177d09eaab499a792b0af",
-          "payloadFirstSeenAt": "2026-12-24T06:57:49.804178+00:00",
+          "payloadFirstSeenAt": "2026-12-28T13:01:19.586231+00:00",
           "sourceFresh": true,
           "phase": "announced_period"
         },
@@ -10234,8 +10172,37 @@
           "source": "tpex_attention",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
           "id": "1fb5d4341de4656da3f91785c787f93f1f94b7e3b0fd5633720e24c95cf2eda1",
-          "payloadFirstSeenAt": "2026-12-24T12:37:00.345005+00:00",
+          "payloadFirstSeenAt": "2026-12-28T13:01:20.008914+00:00",
           "sourceFresh": true
+        },
+        {
+          "kind": "attention",
+          "announcedDate": "2026-12-28",
+          "detail": "最近六個營業日(含當日)累積之最後成交價漲幅達48.55%(第一款)最近三十個營業日(含當日)起迄兩個營業日之最後成交價漲幅達155.23%(第二款)最近六十個營業日(含當日)起迄兩個營業日之最後成交價漲幅達146.46%(第二款)最近九十個營業日(含當日)起迄兩個營業日之最後成交價漲幅達185.04%(第二款)",
+          "code": "4198",
+          "name": "欣大健康",
+          "market": "TPEX",
+          "source": "tpex_attention",
+          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
+          "id": "99fecc9718c35a50be04da3e2941ca81ef847ab40d7738748fa39c8882f08a96",
+          "payloadFirstSeenAt": "2026-12-28T13:01:20.008914+00:00",
+          "sourceFresh": true
+        },
+        {
+          "kind": "disposal",
+          "announcedDate": "2026-12-28",
+          "startDate": "2026-12-29",
+          "endDate": "2027-01-05",
+          "detail": "* 公布日期：115/12/28* 證券代號：4198* 證券名稱：欣大健康投資控股股份有限公司* 處置原因：連續3個營業日達本中心「公布注意交易資訊」標準，且最近30個營業日內曾發布處置。* 處置起訖期間：自115年12月29日起5個營業日(115年12月29日至116年1月5日)，如遇：(1)有價證券最後交易日在處置期間，僅處置至其最後交易日；(2)休市、有價證券停止買賣、全日暫停交易，則順延執行。* 處置措施：(1)以人工管制之撮合終端機執行撮合作業(約每2分鐘撮合一次)；(2)證券商應就投資人每日已委託買賣該有價證券，向該投資人收取全部之買進價金或賣出證券。但違約專戶委託買賣該有價證券時，不在此限。",
+          "code": "4198",
+          "name": "欣大健康",
+          "market": "TPEX",
+          "source": "tpex_disposal",
+          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_disposal_information",
+          "id": "8e805c8611e85329bce5ae5eb2ae0162f3b6cb6b3c828f44b64d72300d2725a7",
+          "payloadFirstSeenAt": "2026-12-28T13:01:19.586231+00:00",
+          "sourceFresh": true,
+          "phase": "upcoming"
         }
       ],
       "issues": [],
@@ -11796,25 +11763,9 @@
     },
     "4979": {
       "fetchHealthy": true,
-      "assessment": "review_required",
-      "flags": [
-        "recent_attention"
-      ],
-      "events": [
-        {
-          "kind": "attention",
-          "announcedDate": "2026-12-23",
-          "detail": "最近六個營業日(自當日之前一個營業日起)之當日沖銷成交量占總成交量比率達62.97%，當日之前一個營業日當日沖銷成交量占總成交量達75.01%（第十三款)",
-          "code": "4979",
-          "name": "華星光",
-          "market": "TPEX",
-          "source": "tpex_attention",
-          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
-          "id": "f6c215975c9dcd419ef27ed963b95527494f6ce327d13708406a16f4cb0dee78",
-          "payloadFirstSeenAt": "2026-12-24T12:37:00.345005+00:00",
-          "sourceFresh": true
-        }
-      ],
+      "assessment": "unknown",
+      "flags": [],
+      "events": [],
       "issues": [],
       "tradabilityVerified": false,
       "pointInTimeVerified": false
@@ -12013,22 +11964,10 @@
       "fetchHealthy": true,
       "assessment": "review_required",
       "flags": [
-        "recent_attention"
+        "recent_attention",
+        "upcoming_disposal"
       ],
       "events": [
-        {
-          "kind": "attention",
-          "announcedDate": "2026-12-23",
-          "detail": "最近六個營業日(含當日)累積之最後成交價漲幅達34.17%，當日之成交量較最近六十個營業日日平均成交量放大10.32倍(第三款)",
-          "code": "5212",
-          "name": "凌網",
-          "market": "TPEX",
-          "source": "tpex_attention",
-          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
-          "id": "540dfa026b58f3b016a02a80d7a262c2187a5297ae452a7fb5cd106becac6da9",
-          "payloadFirstSeenAt": "2026-12-24T12:37:00.345005+00:00",
-          "sourceFresh": true
-        },
         {
           "kind": "attention",
           "announcedDate": "2026-12-24",
@@ -12039,8 +11978,37 @@
           "source": "tpex_attention",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
           "id": "034968df3d0653d3e22c62a67334485022b71fc61201314c3d808df7c415b465",
-          "payloadFirstSeenAt": "2026-12-24T12:37:00.345005+00:00",
+          "payloadFirstSeenAt": "2026-12-28T13:01:20.008914+00:00",
           "sourceFresh": true
+        },
+        {
+          "kind": "attention",
+          "announcedDate": "2026-12-28",
+          "detail": "最近六個營業日(含當日)累積之最後成交價漲幅達34.3%，當日之成交量較最近六十個營業日日平均成交量放大17.77倍(第三款)當日週轉率達20.56%(第四款)",
+          "code": "5212",
+          "name": "凌網",
+          "market": "TPEX",
+          "source": "tpex_attention",
+          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
+          "id": "210a9b2f2954d102375780349fa256b63603b04492bfea60bb3bb4dba6a4a14b",
+          "payloadFirstSeenAt": "2026-12-28T13:01:20.008914+00:00",
+          "sourceFresh": true
+        },
+        {
+          "kind": "disposal",
+          "announcedDate": "2026-12-28",
+          "startDate": "2026-12-29",
+          "endDate": "2027-01-05",
+          "detail": "* 公布日期：115/12/28* 證券代號：5212* 證券名稱：凌網科技股份有限公司* 處置原因：連續5個營業日達本中心「公布注意交易資訊」標準。* 處置起訖期間：自115年12月29日起5個營業日(115年12月29日至116年1月5日)，如遇：(1)有價證券最後交易日在處置期間，僅處置至其最後交易日；(2)休市、有價證券停止買賣、全日暫停交易，則順延執行。* 處置措施：(1)以人工管制之撮合終端機執行撮合作業(約每2分鐘撮合一次)；(2)證券商應就投資人每日已委託買賣該有價證券之數量單筆達10交易單位或多筆累積達30交易單位以上時，向該投資人收取全部之買進價金或賣出證券；(3)信用交易部分，則收足融資自備款或融券保證金。但信用交易了結及違約專戶委託買賣該有價證券時，不在此限。",
+          "code": "5212",
+          "name": "凌網",
+          "market": "TPEX",
+          "source": "tpex_disposal",
+          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_disposal_information",
+          "id": "9017c79ddfe033877516bd4ef5d95f2e02b3c9bdb43da3c3688534837f1f8b7e",
+          "payloadFirstSeenAt": "2026-12-28T13:01:19.586231+00:00",
+          "sourceFresh": true,
+          "phase": "upcoming"
         }
       ],
       "issues": [],
@@ -12269,7 +12237,7 @@
           "source": "tpex_attention",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
           "id": "1104954b30cf83935f9d8bb0f730c8cd8d5e0332815884a40567dee28c576c73",
-          "payloadFirstSeenAt": "2026-12-24T12:37:00.345005+00:00",
+          "payloadFirstSeenAt": "2026-12-28T13:01:20.008914+00:00",
           "sourceFresh": true
         }
       ],
@@ -12574,7 +12542,20 @@
           "source": "tpex_attention",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
           "id": "8f2afabbd982f69e4d21d1e68a43d28660e695f21732937e5c9b8da0b6211ad7",
-          "payloadFirstSeenAt": "2026-12-24T12:37:00.345005+00:00",
+          "payloadFirstSeenAt": "2026-12-28T13:01:20.008914+00:00",
+          "sourceFresh": true
+        },
+        {
+          "kind": "attention",
+          "announcedDate": "2026-12-28",
+          "detail": "最近六個營業日(含當日)累積之最後成交價漲幅達42.37%(第一款)當日之成交量較最近六十個營業日日平均成交量放大23.82倍(第三款)當日週轉率達10.46%(第四款)凱基證券公司當日受託買進該有價證券之成交量占當日該有價證券總成交量之比率為38.78%(第五款)",
+          "code": "5353",
+          "name": "台林",
+          "market": "TPEX",
+          "source": "tpex_attention",
+          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
+          "id": "73baa35e83dad855d9c8182b4a54bb3a8c21cab1e61cc39c18c6e389b1b74909",
+          "payloadFirstSeenAt": "2026-12-28T13:01:20.008914+00:00",
           "sourceFresh": true
         }
       ],
@@ -12918,25 +12899,9 @@
     },
     "5490": {
       "fetchHealthy": true,
-      "assessment": "review_required",
-      "flags": [
-        "recent_attention"
-      ],
-      "events": [
-        {
-          "kind": "attention",
-          "announcedDate": "2026-12-23",
-          "detail": "最近六個營業日(含當日)累積之最後成交價漲幅達28.65%，當日週轉率達19.47%(第四款)",
-          "code": "5490",
-          "name": "同亨",
-          "market": "TPEX",
-          "source": "tpex_attention",
-          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
-          "id": "f7b5a5f8f70c89ca02e4d8b80f8e2ebc9147a85674e349d51e3ec7fd3469d291",
-          "payloadFirstSeenAt": "2026-12-24T12:37:00.345005+00:00",
-          "sourceFresh": true
-        }
-      ],
+      "assessment": "unknown",
+      "flags": [],
+      "events": [],
       "issues": [],
       "tradabilityVerified": false,
       "pointInTimeVerified": false
@@ -13833,19 +13798,6 @@
       "events": [
         {
           "kind": "attention",
-          "announcedDate": "2026-12-23",
-          "detail": "最近六個營業日(含當日)之累積週轉率為171.19%，當日週轉率達40.86%(第十款)",
-          "code": "6148",
-          "name": "驊宏資",
-          "market": "TPEX",
-          "source": "tpex_attention",
-          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
-          "id": "943c06c91dcb3cb5099898cbac23b5e3f49e81791a9e223f82617d38b37b8004",
-          "payloadFirstSeenAt": "2026-12-24T12:37:00.345005+00:00",
-          "sourceFresh": true
-        },
-        {
-          "kind": "attention",
           "announcedDate": "2026-12-24",
           "detail": "最近六個營業日(自當日之前一個營業日起)之當日沖銷成交量占總成交量比率達76.96%，當日之前一個營業日當日沖銷成交量占總成交量達72.89%（第十三款)",
           "code": "6148",
@@ -13854,7 +13806,7 @@
           "source": "tpex_attention",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
           "id": "c289957846e5b7a811d8ea9aac0147995560c93be23bdabdf4147e7dcd70e3a7",
-          "payloadFirstSeenAt": "2026-12-24T12:37:00.345005+00:00",
+          "payloadFirstSeenAt": "2026-12-28T13:01:20.008914+00:00",
           "sourceFresh": true
         }
       ],
@@ -13960,25 +13912,9 @@
     },
     "6163": {
       "fetchHealthy": true,
-      "assessment": "review_required",
-      "flags": [
-        "recent_attention"
-      ],
-      "events": [
-        {
-          "kind": "attention",
-          "announcedDate": "2026-12-23",
-          "detail": "最近六個營業日(自當日之前一個營業日起)之當日沖銷成交量占總成交量比率達64.4%，當日之前一個營業日當日沖銷成交量占總成交量達66.27%（第十三款)",
-          "code": "6163",
-          "name": "華電網",
-          "market": "TPEX",
-          "source": "tpex_attention",
-          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
-          "id": "589a944098128e6f21df9e4635cf65a3cdc6c3a2eee23e674e308765e74c94fc",
-          "payloadFirstSeenAt": "2026-12-24T12:37:00.345005+00:00",
-          "sourceFresh": true
-        }
-      ],
+      "assessment": "unknown",
+      "flags": [],
+      "events": [],
       "issues": [],
       "tradabilityVerified": false,
       "pointInTimeVerified": false
@@ -14290,25 +14226,9 @@
     },
     "6199": {
       "fetchHealthy": true,
-      "assessment": "review_required",
-      "flags": [
-        "recent_attention"
-      ],
-      "events": [
-        {
-          "kind": "attention",
-          "announcedDate": "2026-12-23",
-          "detail": "最近六個營業日(含當日)之累積週轉率為87.59%，當日週轉率達16.02%(第十款)",
-          "code": "6199",
-          "name": "天品",
-          "market": "TPEX",
-          "source": "tpex_attention",
-          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
-          "id": "7528622d308d9ba8cac51869e30ea9faf739a7afaaa9e20274de0b5e5430fe7e",
-          "payloadFirstSeenAt": "2026-12-24T12:37:00.345005+00:00",
-          "sourceFresh": true
-        }
-      ],
+      "assessment": "unknown",
+      "flags": [],
+      "events": [],
       "issues": [],
       "tradabilityVerified": false,
       "pointInTimeVerified": false
@@ -14522,25 +14442,9 @@
     },
     "6223": {
       "fetchHealthy": true,
-      "assessment": "review_required",
-      "flags": [
-        "recent_attention"
-      ],
-      "events": [
-        {
-          "kind": "attention",
-          "announcedDate": "2026-12-23",
-          "detail": "最近六個營業日(含當日)起迄兩個營業日之最後成交價價差達新臺幣840元(第十一款)",
-          "code": "6223",
-          "name": "旺矽",
-          "market": "TPEX",
-          "source": "tpex_attention",
-          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
-          "id": "d629531f99f30ce387a6b43b4c564406dedaddb52b34a72ccfe7bcf5a4663ccc",
-          "payloadFirstSeenAt": "2026-12-24T12:37:00.345005+00:00",
-          "sourceFresh": true
-        }
-      ],
+      "assessment": "unknown",
+      "flags": [],
+      "events": [],
       "issues": [],
       "tradabilityVerified": false,
       "pointInTimeVerified": false
@@ -14618,25 +14522,9 @@
     },
     "6231": {
       "fetchHealthy": true,
-      "assessment": "review_required",
-      "flags": [
-        "recent_attention"
-      ],
-      "events": [
-        {
-          "kind": "attention",
-          "announcedDate": "2026-12-23",
-          "detail": "最近六個營業日(含當日)累積之最後成交價漲幅達37.72%，當日之成交量較最近六十個營業日日平均成交量放大5.14倍(第三款)",
-          "code": "6231",
-          "name": "系微",
-          "market": "TPEX",
-          "source": "tpex_attention",
-          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
-          "id": "f50d7527b4a9ba48dce4ea3798de330132dfcdec616673316a691d0cde3988cd",
-          "payloadFirstSeenAt": "2026-12-24T12:37:00.345005+00:00",
-          "sourceFresh": true
-        }
-      ],
+      "assessment": "unknown",
+      "flags": [],
+      "events": [],
       "issues": [],
       "tradabilityVerified": false,
       "pointInTimeVerified": false
@@ -14717,22 +14605,6 @@
       "events": [
         {
           "kind": "disposal",
-          "announcedDate": "2026-12-17",
-          "startDate": "2026-12-18",
-          "endDate": "2026-12-24",
-          "detail": "* 公布日期：115/12/17* 證券代號：6241* 證券名稱：鑫永洋科技股份有限公司* 處置原因：連續3個營業日達本中心「公布注意交易資訊」標準。* 處置起訖期間：自115年12月18日起5個營業日(115年12月18日至115年12月24日)，如遇：(1)有價證券最後交易日在處置期間，僅處置至其最後交易日；(2)休市、有價證券停止買賣、全日暫停交易，則順延執行。* 處置措施：(1)以人工管制之撮合終端機執行撮合作業(約每2分鐘撮合一次)；(2)證券商應就投資人每日已委託買賣該有價證券之數量單筆達10交易單位或多筆累積達30交易單位以上時，向該投資人收取全部之買進價金或賣出證券；(3)信用交易部分，則收足融資自備款或融券保證金。但信用交易了結及違約專戶委託買賣該有價證券時，不在此限。",
-          "code": "6241",
-          "name": "鑫永洋",
-          "market": "TPEX",
-          "source": "tpex_disposal",
-          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_disposal_information",
-          "id": "c917d21227b5cee76f2f2a5c0c8e2efc05586f649903c94ea330282f7a707e44",
-          "payloadFirstSeenAt": "2026-12-24T06:57:49.804178+00:00",
-          "sourceFresh": true,
-          "phase": "announced_period"
-        },
-        {
-          "kind": "disposal",
           "announcedDate": "2026-12-22",
           "startDate": "2026-12-23",
           "endDate": "2026-12-30",
@@ -14743,7 +14615,7 @@
           "source": "tpex_disposal",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_disposal_information",
           "id": "8dcd4a107132167cf5ce4388b4dc2b35209343e7f7afcbdb8856d7955a486f10",
-          "payloadFirstSeenAt": "2026-12-24T06:57:49.804178+00:00",
+          "payloadFirstSeenAt": "2026-12-28T13:01:19.586231+00:00",
           "sourceFresh": true,
           "phase": "announced_period"
         }
@@ -14790,15 +14662,15 @@
       "events": [
         {
           "kind": "attention",
-          "announcedDate": "2026-12-23",
-          "detail": "最近六個營業日(含當日)之累積週轉率為60.26%，當日週轉率達21.95%(第十款)",
+          "announcedDate": "2026-12-28",
+          "detail": "最近六個營業日(自當日之前一個營業日起)之當日沖銷成交量占總成交量比率達60.86%，當日之前一個營業日當日沖銷成交量占總成交量達71.79%（第十三款)",
           "code": "6245",
           "name": "立端",
           "market": "TPEX",
           "source": "tpex_attention",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
-          "id": "1b59fa8d3bbf9dc3c049e114f13e15ca7b5cce3f071f14c5b517669bc0ac560c",
-          "payloadFirstSeenAt": "2026-12-24T12:37:00.345005+00:00",
+          "id": "3ce990e97d3540eb9c7d3e67fcdf88276faab19dc30e29e12706ba0817ef5ada",
+          "payloadFirstSeenAt": "2026-12-28T13:01:20.008914+00:00",
           "sourceFresh": true
         }
       ],
@@ -14855,25 +14727,9 @@
     },
     "6263": {
       "fetchHealthy": true,
-      "assessment": "review_required",
-      "flags": [
-        "recent_attention"
-      ],
-      "events": [
-        {
-          "kind": "attention",
-          "announcedDate": "2026-12-23",
-          "detail": "最近六個營業日(含當日)累積之最後成交價漲幅達33.34%，當日之成交量較最近六十個營業日日平均成交量放大16.04倍(第三款)當日週轉率達17.03%(第四款)",
-          "code": "6263",
-          "name": "普萊德",
-          "market": "TPEX",
-          "source": "tpex_attention",
-          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
-          "id": "bce8658251fc40bd4689f7265069435a938bc15b540979be41b541d678fa7593",
-          "payloadFirstSeenAt": "2026-12-24T12:37:00.345005+00:00",
-          "sourceFresh": true
-        }
-      ],
+      "assessment": "unknown",
+      "flags": [],
+      "events": [],
       "issues": [],
       "tradabilityVerified": false,
       "pointInTimeVerified": false
@@ -15400,9 +15256,25 @@
     },
     "6470": {
       "fetchHealthy": true,
-      "assessment": "unknown",
-      "flags": [],
-      "events": [],
+      "assessment": "review_required",
+      "flags": [
+        "recent_attention"
+      ],
+      "events": [
+        {
+          "kind": "attention",
+          "announcedDate": "2026-12-28",
+          "detail": "最近六個營業日(含當日)累積之最後成交價漲幅達30.86%，當日之成交量較最近六十個營業日日平均成交量放大29.97倍(第三款)當日週轉率達10.43%(第四款)",
+          "code": "6470",
+          "name": "宇智",
+          "market": "TPEX",
+          "source": "tpex_attention",
+          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
+          "id": "b4122c26720c93a3a5d97b444e3a63973b37aec3267e85212cee782fcb2c7af1",
+          "payloadFirstSeenAt": "2026-12-28T13:01:20.008914+00:00",
+          "sourceFresh": true
+        }
+      ],
       "issues": [],
       "tradabilityVerified": false,
       "pointInTimeVerified": false
@@ -15597,25 +15469,9 @@
     },
     "6510": {
       "fetchHealthy": true,
-      "assessment": "review_required",
-      "flags": [
-        "recent_attention"
-      ],
-      "events": [
-        {
-          "kind": "attention",
-          "announcedDate": "2026-12-23",
-          "detail": "最近六個營業日(含當日)起迄兩個營業日之最後成交價價差達新臺幣395元(第十一款)",
-          "code": "6510",
-          "name": "精測",
-          "market": "TPEX",
-          "source": "tpex_attention",
-          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
-          "id": "de06e5a82777e68441bbfe7e81e46c4733d069cc22c5f3ba625d280978e0ebc9",
-          "payloadFirstSeenAt": "2026-12-24T12:37:00.345005+00:00",
-          "sourceFresh": true
-        }
-      ],
+      "assessment": "unknown",
+      "flags": [],
+      "events": [],
       "issues": [],
       "tradabilityVerified": false,
       "pointInTimeVerified": false
@@ -16025,19 +15881,6 @@
         },
         {
           "kind": "attention",
-          "announcedDate": "2026-12-23",
-          "detail": "最近六個營業日(含當日)累積之最後成交價漲幅達27.32%，當日之成交量較最近六十個營業日日平均成交量放大8.37倍(第三款)當日週轉率達19.75%(第四款)",
-          "code": "6588",
-          "name": "東典光電",
-          "market": "TPEX",
-          "source": "tpex_attention",
-          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
-          "id": "c24e99eada35ce62a7446a5d537a0bd144c8c15dcf9d8c8e5b6bfb462fb37a86",
-          "payloadFirstSeenAt": "2026-12-24T12:37:00.345005+00:00",
-          "sourceFresh": true
-        },
-        {
-          "kind": "attention",
           "announcedDate": "2026-12-24",
           "detail": "最近六個營業日(含當日)累積之最後成交價漲幅達39.99%(第一款)當日之成交量較最近六十個營業日日平均成交量放大11.11倍(第三款)當日週轉率達30.72%(第四款)",
           "code": "6588",
@@ -16046,7 +15889,20 @@
           "source": "tpex_attention",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
           "id": "5018d4f29f8d08666a634ed91f69de6b43e3d25af69b4e68d4325489b896eedf",
-          "payloadFirstSeenAt": "2026-12-24T12:37:00.345005+00:00",
+          "payloadFirstSeenAt": "2026-12-28T13:01:20.008914+00:00",
+          "sourceFresh": true
+        },
+        {
+          "kind": "attention",
+          "announcedDate": "2026-12-28",
+          "detail": "最近六個營業日(含當日)累積之最後成交價漲幅達28.72%，當日之成交量較最近六十個營業日日平均成交量放大7.79倍(第三款)當日週轉率達24.49%(第四款)最近六個營業日(自當日之前一個營業日起)之當日沖銷成交量占總成交量比率達67.6%，當日之前一個營業日當日沖銷成交量占總成交量達70.91%（第十三款)",
+          "code": "6588",
+          "name": "東典光電",
+          "market": "TPEX",
+          "source": "tpex_attention",
+          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
+          "id": "85c1cc72a5f3642ab980cc59666f7a3222395e18ab3f06bd3390100294ed72dd",
+          "payloadFirstSeenAt": "2026-12-28T13:01:20.008914+00:00",
           "sourceFresh": true
         }
       ],
@@ -16084,7 +15940,7 @@
           "source": "tpex_disposal",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_disposal_information",
           "id": "b0e54a4984e3c01e06fb4841f1d886418162381b1883a11b52297b4a79ecd74b",
-          "payloadFirstSeenAt": "2026-12-24T06:57:49.804178+00:00",
+          "payloadFirstSeenAt": "2026-12-28T13:01:19.586231+00:00",
           "sourceFresh": true,
           "phase": "announced_period"
         }
@@ -16239,7 +16095,7 @@
           "source": "twse_disposal",
           "sourceUrl": "https://openapi.twse.com.tw/v1/announcement/punish",
           "id": "1138b62b4a53e9aa15c1612afd089a10c972a6a966de4484e4d44c95a92ab859",
-          "payloadFirstSeenAt": "2026-12-24T06:57:49.803644+00:00",
+          "payloadFirstSeenAt": "2026-12-28T13:01:19.585717+00:00",
           "sourceFresh": true,
           "phase": "announced_period"
         }
@@ -16602,19 +16458,6 @@
       "events": [
         {
           "kind": "attention",
-          "announcedDate": "2026-12-23",
-          "detail": "最近六個營業日(含當日)之累積週轉率為169.9%，當日週轉率達41.46%(第十款)",
-          "code": "6690",
-          "name": "安碁資訊",
-          "market": "TPEX",
-          "source": "tpex_attention",
-          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
-          "id": "dc6466138b315355f6790d93a0a9ae34f8a35762892e56e3ed9268d385a58b1f",
-          "payloadFirstSeenAt": "2026-12-24T12:37:00.345005+00:00",
-          "sourceFresh": true
-        },
-        {
-          "kind": "attention",
           "announcedDate": "2026-12-24",
           "detail": "最近六個營業日(自當日之前一個營業日起)之當日沖銷成交量占總成交量比率達72.69%，當日之前一個營業日當日沖銷成交量占總成交量達81.84%（第十三款)",
           "code": "6690",
@@ -16623,7 +16466,7 @@
           "source": "tpex_attention",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
           "id": "a7ff539c20671f1238adcc83f0688d48366031dfdc6f072c260ce66f3c77ae74",
-          "payloadFirstSeenAt": "2026-12-24T12:37:00.345005+00:00",
+          "payloadFirstSeenAt": "2026-12-28T13:01:20.008914+00:00",
           "sourceFresh": true
         }
       ],
@@ -16918,7 +16761,7 @@
           "source": "tpex_attention",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
           "id": "84ae265a9cfd36c43418e2da7fb1bbbdf3bf517e72b80926fc963b59ce64356e",
-          "payloadFirstSeenAt": "2026-12-24T12:37:00.345005+00:00",
+          "payloadFirstSeenAt": "2026-12-28T13:01:20.008914+00:00",
           "sourceFresh": true
         }
       ],
@@ -17430,19 +17273,6 @@
       "events": [
         {
           "kind": "attention",
-          "announcedDate": "2026-12-23",
-          "detail": "最近六個營業日(含當日)累積之最後成交價漲幅達39.66%(第一款)最近六十個營業日(含當日)起迄兩個營業日之最後成交價漲幅達135.65%(第二款)最近九十個營業日(含當日)起迄兩個營業日之最後成交價漲幅達161.26%(第二款)",
-          "code": "6865",
-          "name": "偉康科技",
-          "market": "TPEX",
-          "source": "tpex_attention",
-          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
-          "id": "35bd18c2588e6ba635715a31dddbd08c9aa8f19b71f8404232413155d5848e37",
-          "payloadFirstSeenAt": "2026-12-24T12:37:00.345005+00:00",
-          "sourceFresh": true
-        },
-        {
-          "kind": "attention",
           "announcedDate": "2026-12-24",
           "detail": "最近六個營業日(含當日)累積之最後成交價漲幅達53.06%(第一款)最近六十個營業日(含當日)起迄兩個營業日之最後成交價漲幅達159.64%(第二款)最近九十個營業日(含當日)起迄兩個營業日之最後成交價漲幅達169.75%(第二款)",
           "code": "6865",
@@ -17451,7 +17281,7 @@
           "source": "tpex_attention",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
           "id": "0392e36b2ee560024dc910b4f4e2d3bf92de45aab65ff8d532431c0e07f9d2fe",
-          "payloadFirstSeenAt": "2026-12-24T12:37:00.345005+00:00",
+          "payloadFirstSeenAt": "2026-12-28T13:01:20.008914+00:00",
           "sourceFresh": true
         }
       ],
@@ -17467,6 +17297,15 @@
       "issues": [
         "證交所注意公告：尚未取得今日注意公告，不能判定今日沒有注意股票"
       ],
+      "tradabilityVerified": false,
+      "pointInTimeVerified": false
+    },
+    "6870": {
+      "fetchHealthy": true,
+      "assessment": "unknown",
+      "flags": [],
+      "events": [],
+      "issues": [],
       "tradabilityVerified": false,
       "pointInTimeVerified": false
     },
@@ -17528,9 +17367,25 @@
     },
     "6884": {
       "fetchHealthy": true,
-      "assessment": "unknown",
-      "flags": [],
-      "events": [],
+      "assessment": "review_required",
+      "flags": [
+        "recent_attention"
+      ],
+      "events": [
+        {
+          "kind": "attention",
+          "announcedDate": "2026-12-28",
+          "detail": "最近六個營業日(含當日)之日平均成交量較最近六十個營業日日平均成交量放大為6.18倍，當日成交量較最近六十個營業日之日平均成交量放大為22.27倍(第九款)",
+          "code": "6884",
+          "name": "海柏特",
+          "market": "TPEX",
+          "source": "tpex_attention",
+          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
+          "id": "412f7f860b74e8e62d37b5f4cce26c99b5de74912865c27a9b919d4c786a913f",
+          "payloadFirstSeenAt": "2026-12-28T13:01:20.008914+00:00",
+          "sourceFresh": true
+        }
+      ],
       "issues": [],
       "tradabilityVerified": false,
       "pointInTimeVerified": false
@@ -17688,25 +17543,9 @@
     },
     "6910": {
       "fetchHealthy": true,
-      "assessment": "review_required",
-      "flags": [
-        "recent_attention"
-      ],
-      "events": [
-        {
-          "kind": "attention",
-          "announcedDate": "2026-12-23",
-          "detail": "最近六個營業日(含當日)之日平均成交量較最近六十個營業日日平均成交量放大為5.77倍，當日成交量較最近六十個營業日之日平均成交量放大為11.36倍(第九款)",
-          "code": "6910",
-          "name": "德鴻",
-          "market": "TPEX",
-          "source": "tpex_attention",
-          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
-          "id": "0905ffbb7234d07d8735bbb8c97fed1e27e529fcb4aae1db1873e87ce3bb6ed8",
-          "payloadFirstSeenAt": "2026-12-24T12:37:00.345005+00:00",
-          "sourceFresh": true
-        }
-      ],
+      "assessment": "unknown",
+      "flags": [],
+      "events": [],
       "issues": [],
       "tradabilityVerified": false,
       "pointInTimeVerified": false
@@ -17823,7 +17662,20 @@
           "source": "tpex_attention",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
           "id": "956593a627c72b84d818916e32a61c425c82d12d0c810b477b0e3790a81df59a",
-          "payloadFirstSeenAt": "2026-12-24T12:37:00.345005+00:00",
+          "payloadFirstSeenAt": "2026-12-28T13:01:20.008914+00:00",
+          "sourceFresh": true
+        },
+        {
+          "kind": "attention",
+          "announcedDate": "2026-12-28",
+          "detail": "最近六個營業日(自當日之前一個營業日起)之當日沖銷成交量占總成交量比率達73.2%，當日之前一個營業日當日沖銷成交量占總成交量達78.53%（第十三款)",
+          "code": "6925",
+          "name": "意藍",
+          "market": "TPEX",
+          "source": "tpex_attention",
+          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
+          "id": "eb1520d4531f8c347fb663e8da149d3e3ddbd1c52ed601b344813c5ccadeba10",
+          "payloadFirstSeenAt": "2026-12-28T13:01:20.008914+00:00",
           "sourceFresh": true
         }
       ],
@@ -18191,19 +18043,6 @@
       "events": [
         {
           "kind": "attention",
-          "announcedDate": "2026-12-23",
-          "detail": "最近六個營業日(含當日)累積之最後成交價漲幅達33.92%，當日之成交量較最近六十個營業日日平均成交量放大12.6倍(第三款)",
-          "code": "7547",
-          "name": "碩網",
-          "market": "TPEX",
-          "source": "tpex_attention",
-          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
-          "id": "45ca7a533720bcf93c768b3deb37253d500c89862586e4c4a8ea832b484c43f9",
-          "payloadFirstSeenAt": "2026-12-24T12:37:00.345005+00:00",
-          "sourceFresh": true
-        },
-        {
-          "kind": "attention",
           "announcedDate": "2026-12-24",
           "detail": "最近六個營業日(含當日)累積之最後成交價漲幅達31.96%，當日之成交量較最近六十個營業日日平均成交量放大19.91倍(第三款)當日週轉率達17.29%(第四款)",
           "code": "7547",
@@ -18212,7 +18051,7 @@
           "source": "tpex_attention",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
           "id": "c3b17fc25b5d95d1da6ab0b4eedf831e2cf8f26925e066532c30044db4cdc847",
-          "payloadFirstSeenAt": "2026-12-24T12:37:00.345005+00:00",
+          "payloadFirstSeenAt": "2026-12-28T13:01:20.008914+00:00",
           "sourceFresh": true
         }
       ],
@@ -18373,7 +18212,7 @@
           "source": "tpex_attention",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
           "id": "92a6e15ae8dcce5c127726e33846c358facc7e138970809fbb7d2790fbc0e24b",
-          "payloadFirstSeenAt": "2026-12-24T12:37:00.345005+00:00",
+          "payloadFirstSeenAt": "2026-12-28T13:01:20.008914+00:00",
           "sourceFresh": true
         }
       ],
@@ -18418,7 +18257,7 @@
           "source": "tpex_disposal",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_disposal_information",
           "id": "e06868dc4ffedadf615fc87bc2dafbaf662fd6a0268dadf57ad7eaa96230b418",
-          "payloadFirstSeenAt": "2026-12-24T06:57:49.804178+00:00",
+          "payloadFirstSeenAt": "2026-12-28T13:01:19.586231+00:00",
           "sourceFresh": true,
           "phase": "announced_period"
         }
@@ -18884,19 +18723,6 @@
       "events": [
         {
           "kind": "attention",
-          "announcedDate": "2026-12-23",
-          "detail": "最近六個營業日(含當日)累積之最後成交價漲幅達48.04%(第一款)",
-          "code": "7819",
-          "name": "精誠金融",
-          "market": "TPEX",
-          "source": "tpex_attention",
-          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
-          "id": "48abcc84d9a858b864ea8526fb0ff9e77ad4c459118685001ded404b9b7ef4d8",
-          "payloadFirstSeenAt": "2026-12-24T12:37:00.345005+00:00",
-          "sourceFresh": true
-        },
-        {
-          "kind": "attention",
           "announcedDate": "2026-12-24",
           "detail": "最近六個營業日(含當日)累積之最後成交價漲幅達49.61%(第一款)",
           "code": "7819",
@@ -18905,7 +18731,7 @@
           "source": "tpex_attention",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
           "id": "31efe64f63739e47354c99dbf99636408645d3b3e20aa15865a64e7404d99e96",
-          "payloadFirstSeenAt": "2026-12-24T12:37:00.345005+00:00",
+          "payloadFirstSeenAt": "2026-12-28T13:01:20.008914+00:00",
           "sourceFresh": true
         },
         {
@@ -18920,7 +18746,7 @@
           "source": "tpex_disposal",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_disposal_information",
           "id": "d98877f7a57cca952334e969cf2d0e197e9f480805a516e111d2e90a8e11315a",
-          "payloadFirstSeenAt": "2026-12-24T06:57:49.804178+00:00",
+          "payloadFirstSeenAt": "2026-12-28T13:01:19.586231+00:00",
           "sourceFresh": true,
           "phase": "announced_period"
         }
@@ -19874,7 +19700,7 @@
           "source": "tpex_attention",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
           "id": "0adbc32952107493e065130800ebcc4c2281fe07b59a2429c4818fb51453a648",
-          "payloadFirstSeenAt": "2026-12-24T12:37:00.345005+00:00",
+          "payloadFirstSeenAt": "2026-12-28T13:01:20.008914+00:00",
           "sourceFresh": true
         }
       ],
@@ -19953,22 +19779,9 @@
           "source": "tpex_disposal",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_disposal_information",
           "id": "2c0240fcd3ed4b83fcb254cd45eb674a72e541fc6ee04c0c866f7d913359577c",
-          "payloadFirstSeenAt": "2026-12-24T06:57:49.804178+00:00",
+          "payloadFirstSeenAt": "2026-12-28T13:01:19.586231+00:00",
           "sourceFresh": true,
           "phase": "announced_period"
-        },
-        {
-          "kind": "attention",
-          "announcedDate": "2026-12-23",
-          "detail": "最近六個營業日(含當日)累積之最後成交價漲幅達54.46%(第一款)最近三十個營業日(含當日)起迄兩個營業日之最後成交價漲幅達121.6%(第二款)最近六十個營業日(含當日)起迄兩個營業日之最後成交價漲幅達247.24%(第二款)最近九十個營業日(含當日)起迄兩個營業日之最後成交價漲幅達240.27%(第二款)",
-          "code": "8272",
-          "name": "全景軟體",
-          "market": "TPEX",
-          "source": "tpex_attention",
-          "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
-          "id": "c6ab6d5d441bd3b147696e7fc7006c4f6ae6039f6e2caa84a10fa061d7fa0fc9",
-          "payloadFirstSeenAt": "2026-12-24T12:37:00.345005+00:00",
-          "sourceFresh": true
         },
         {
           "kind": "attention",
@@ -19980,7 +19793,7 @@
           "source": "tpex_attention",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
           "id": "42130534127a6e5a8a4f24671680c362c053925c23b5532a81591aa3ed73a045",
-          "payloadFirstSeenAt": "2026-12-24T12:37:00.345005+00:00",
+          "payloadFirstSeenAt": "2026-12-28T13:01:20.008914+00:00",
           "sourceFresh": true
         }
       ],
@@ -20741,7 +20554,7 @@
           "source": "tpex_disposal",
           "sourceUrl": "https://www.tpex.org.tw/openapi/v1/tpex_disposal_information",
           "id": "d26d51c7cc2179ead0d0cc942114ca2ed6bd47fbce04a23694aa1de4917c8f50",
-          "payloadFirstSeenAt": "2026-12-24T06:57:49.804178+00:00",
+          "payloadFirstSeenAt": "2026-12-28T13:01:19.586231+00:00",
           "sourceFresh": true,
           "phase": "announced_period"
         }
