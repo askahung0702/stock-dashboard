@@ -2,33 +2,32 @@
   "schemaVersion": 1,
   "status": "warning",
   "date": "20261228",
-  "count": 1988,
+  "count": 1987,
   "errors": [],
   "warnings": [
     "EPS 加速值：26 檔資料不足，不應解讀為零成長",
     "內部人轉讓近 30 日查詢不完整，不能判定沒有轉讓",
-    "連續三個月營收：1762 檔尚未備齊，不以單月代替三個月",
+    "連續三個月營收：1772 檔尚未備齊，不以單月代替三個月",
     "資料完整度分數不是勝率；2～8 週策略仍需用還原行情及公告時間驗證",
-    "41 檔缺少可用的當日逐日行情；需區分停牌、無成交與抓取缺漏",
+    "40 檔缺少可用的當日逐日行情；需區分停牌、無成交與抓取缺漏",
     "OHLCV 與還原因子已開始保存；公司行動仍待官方核對，尚非可交易回測",
-    "三大法人當日覆蓋率 89.7% 低於 95%：缺漏股票仍沿用舊值或無值，須查來源失敗原因",
-    "主力買賣超當日覆蓋率 63.5% 低於 85%：缺漏股票仍沿用舊值或無值，須查來源失敗原因",
-    "41 檔實際行情日不同於快照標示，需查明停牌、無成交或漏抓",
-    "已接入官方處置、注意及停復牌公告；未列出不代表可正常交易",
-    "最新夜間作業日期早於行情日期；本行情日的完整分析尚未確認"
+    "三大法人當日覆蓋率 89.8% 低於 95%：缺漏股票仍沿用舊值或無值，須查來源失敗原因",
+    "主力買賣超當日覆蓋率 63.6% 低於 85%：缺漏股票仍沿用舊值或無值，須查來源失敗原因",
+    "40 檔實際行情日不同於快照標示，需查明停牌、無成交或漏抓",
+    "已接入官方處置、注意及停復牌公告；未列出不代表可正常交易"
   ],
   "readiness": {
     "techReady": 1947,
-    "marketReady": 1988,
+    "marketReady": 1987,
     "financialReady": 0,
     "institutionalReady": 1784,
-    "newsReady": 0
+    "newsReady": 1987
   },
-  "epsAccelerationReadyCount": 1962,
+  "epsAccelerationReadyCount": 1961,
   "insiderTransferCompleteCount": 0,
-  "revenueThreeMonthReadyCount": 226,
+  "revenueThreeMonthReadyCount": 215,
   "stageCounts": {
-    "official-chip": 1988
+    "full": 1987
   },
   "swingValidation": {
     "horizonTradingDays": [
@@ -46,23 +45,23 @@
   },
   "ohlcv": {
     "date": "20261228",
-    "capturedCount": 1988,
+    "capturedCount": 1987,
     "availableCount": 1947,
     "complete40DayCount": 1724,
-    "universeCount": 1988
+    "universeCount": 1987
   },
   "sourceEvidence": {
     "date": "20261228",
-    "count": 1988,
+    "count": 1987,
     "priceStatusCounts": {
       "current": 1947,
-      "carried": 41
+      "carried": 40
     },
     "legacyScoreCount": 0
   },
   "verifiedReadiness": {
     "techReady": 1947,
-    "financialReady": 1925,
+    "financialReady": 1924,
     "institutionalReady": 1784,
     "brokerReady": 1263
   },
@@ -70,59 +69,60 @@
     "price": {
       "status": {
         "current": 1947,
-        "carried": 41
+        "carried": 40
       },
-      "currentRatio": 0.9794
+      "currentRatio": 0.9799
     },
     "institutional": {
       "status": {
         "current": 1784,
-        "carried": 204
+        "carried": 203
       },
-      "currentRatio": 0.8974
+      "currentRatio": 0.8978
     },
     "broker": {
       "status": {
         "current": 1263,
-        "missing": 723,
+        "missing": 722,
         "carried": 2
       },
-      "currentRatio": 0.6353
+      "currentRatio": 0.6356
     },
     "news": {
       "status": {
-        "missing_or_deferred": 1988
+        "received_date_requires_review": 1982,
+        "missing_or_deferred": 5
       },
       "currentRatio": 0.0
     },
     "financial": {
       "income": {
-        "complete": 1987,
+        "complete": 1986,
         "incomplete": 0
       },
       "revenue": {
-        "complete": 1988,
-        "incomplete": 0
-      },
-      "balance": {
         "complete": 1987,
         "incomplete": 0
       },
+      "balance": {
+        "complete": 1986,
+        "incomplete": 0
+      },
       "profile": {
-        "complete": 1446,
+        "complete": 1445,
         "incomplete": 0
       },
       "eps": {
-        "complete": 1972,
+        "complete": 1971,
         "incomplete": 0
       },
       "epsTtm": {
-        "complete": 1925,
+        "complete": 1924,
         "incomplete": 47
       },
       "revenueHistory": {
         "complete": 215,
-        "incomplete": 1773
+        "incomplete": 1772
       }
     }
   },
@@ -134,10 +134,10 @@
     "reviewRequiredCount": 31
   },
   "nightlyFull": {
-    "dataDate": "20261224",
+    "dataDate": "20261228",
     "status": "completed",
-    "startedAt": "2026-12-24T13:00:02.528087+00:00",
-    "finishedAt": "2026-12-24T14:44:05.554887+00:00",
+    "startedAt": "2026-12-28T13:14:28.544740+00:00",
+    "finishedAt": "2026-12-28T15:27:13.944216+00:00",
     "fullExitCode": 0,
     "insiderExitCode": 0,
     "futuresExitCode": 0,
@@ -146,7 +146,7 @@
     "reportsExitCode": 0,
     "publicationExitCode": null,
     "failurePhase": null,
-    "fullRunId": "20261224-210013-aa0a9751"
+    "fullRunId": "20261228-211441-79ef4fe3"
   },
   "swingBacktest": {
     "status": "validated_sample_available",
@@ -161,5 +161,5 @@
     ]
   },
   "earlyBreakoutDate": "20261228",
-  "generatedAt": "2026-12-28T13:12:18.852753+00:00"
+  "generatedAt": "2026-12-28T15:27:43.087112+00:00"
 }
