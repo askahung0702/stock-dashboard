@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T23:26:34.472797+08:00",
+  "generatedAt": "2026-12-29T21:06:41.609984+08:00",
   "status": "validated_sample_available",
   "signalDefinition": "full stage likely=true; same-code signals separated by at least 10 trading sessions",
   "signalCount": 868,
   "independentSignalCount": 334,
-  "tradeCount": 789,
-  "pointInTimeConsistentTradeCount": 446,
+  "tradeCount": 797,
+  "pointInTimeConsistentTradeCount": 448,
   "horizons": [
     10,
     20,
@@ -22,20 +22,20 @@
       "stopHitRatePct": 64.8
     },
     "20": {
-      "sampleCount": 272,
-      "winRatePct": 26.1,
-      "averageNetReturnPct": 0.1412,
+      "sampleCount": 274,
+      "winRatePct": 25.91,
+      "averageNetReturnPct": 0.0903,
       "medianNetReturnPct": -6.8291,
-      "averageMaxIntradayDrawdownPct": -6.9558,
-      "stopHitRatePct": 69.85
+      "averageMaxIntradayDrawdownPct": -6.9521,
+      "stopHitRatePct": 70.07
     },
     "40": {
-      "sampleCount": 213,
-      "winRatePct": 25.35,
-      "averageNetReturnPct": 2.2962,
+      "sampleCount": 219,
+      "winRatePct": 24.66,
+      "averageNetReturnPct": 1.995,
       "medianNetReturnPct": -6.8291,
-      "averageMaxIntradayDrawdownPct": -7.0651,
-      "stopHitRatePct": 74.18
+      "averageMaxIntradayDrawdownPct": -7.1322,
+      "stopHitRatePct": 74.89
     }
   },
   "pointInTimeConsistentSummary": {
@@ -48,12 +48,12 @@
       "stopHitRatePct": 70.0
     },
     "20": {
-      "sampleCount": 147,
-      "winRatePct": 22.45,
-      "averageNetReturnPct": -0.3463,
+      "sampleCount": 149,
+      "winRatePct": 22.15,
+      "averageNetReturnPct": -0.4333,
       "medianNetReturnPct": -6.8291,
-      "averageMaxIntradayDrawdownPct": -7.4102,
-      "stopHitRatePct": 75.51
+      "averageMaxIntradayDrawdownPct": -7.3973,
+      "stopHitRatePct": 75.84
     },
     "40": {
       "sampleCount": 129,
@@ -66,7 +66,7 @@
   },
   "rejected": {
     "missing_or_invalid_bar": 171,
-    "insufficient_future_sessions": 42
+    "insufficient_future_sessions": 34
   },
   "assumptions": {
     "entry": "next verified trading-session adjusted open",
